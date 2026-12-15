@@ -6143,6 +6143,33 @@
       Object.assign(COPY[lang], window.AlertLinkGuardProductCopy.getCopy(lang));
     });
 
+    // Ways people actually type the name: spaced, lower case, two of the three
+    // words, common slips, and the name written by ear in other scripts.
+    // Listed as alternate names and keywords; never as hidden page text.
+    const NAME_VARIANTS_LATIN = [
+      "Alert Link Guard", "alertlinkguard", "alert link guard", "Alertlinkguard",
+      "AlertLink Guard", "Alert LinkGuard", "Alert Link", "Link Guard", "Alert Guard",
+      "AlertLinkGard", "Alert Link Gard", "AlertLinkGaurd", "Alert Link Gaurd",
+      "AlertLinkGuard app", "Alert Link Guard scam scanner"
+    ];
+    const NAME_VARIANTS_BY_LANG = {
+      ru: ["Алерт Линк Гард", "АлертЛинкГард", "алерт линк гард", "Алерт Линк Гуард", "Алерт Линк", "Линк Гард"],
+      uk: ["Алерт Лінк Гард", "АлертЛінкГард", "алерт лінк гард", "Алерт Лінк", "Лінк Гард"],
+      bg: ["Алърт Линк Гард", "Алерт Линк Гард", "алерт линк гард", "Линк Гард"],
+      ar: ["أليرت لينك جارد", "اليرت لينك غارد", "لينك جارد"],
+      fa: ["الرت لینک گارد", "الرت‌لینک‌گارد", "لینک گارد"],
+      hi: ["अलर्ट लिंक गार्ड", "अलर्टलिंकगार्ड", "लिंक गार्ड"],
+      ja: ["アラートリンクガード", "アラート リンク ガード", "リンクガード"],
+      ko: ["얼러트링크가드", "얼럿 링크 가드", "알럿링크가드", "링크가드"],
+      th: ["อเลิร์ทลิงก์การ์ด", "อเลิร์ท ลิงก์ การ์ด", "ลิงก์การ์ด"],
+      zh: ["Alert Link Guard 链接卫士", "警报链接卫士", "链接卫士"]
+    };
+    const NAME_VARIANTS_ALL = NAME_VARIANTS_LATIN.concat(...Object.values(NAME_VARIANTS_BY_LANG));
+    APP_LANGS.forEach((lang) => {
+      const extra = NAME_VARIANTS_LATIN.concat(NAME_VARIANTS_BY_LANG[lang] || []);
+      COPY[lang].keywords = [COPY[lang].keywords || COPY.en.keywords].concat(extra).join(", ");
+    });
+
     function applyLang(lang) {
       const selectedLang = normalizeLang(lang);
       const dict = COPY[selectedLang] || COPY.en;
@@ -6211,6 +6238,7 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         name: "AlertLinkGuard",
+        alternateName: NAME_VARIANTS_ALL,
         applicationCategory: "SecurityApplication",
         applicationSubCategory: dict.f2,
         operatingSystem: "iOS, Android",
