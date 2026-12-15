@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "complete": true,
-  "generatedAt": "2026-12-15T14:57:45.361Z",
+  "generatedAt": "2026-12-15T19:49:33.680Z",
   "requiredEntries": [
     {
       "source": "landing/github-pages/index.html",
@@ -108,8 +108,8 @@
     {
       "source": "landing/github-pages/privacy-copy.js",
       "destination": "privacy-copy.js",
-      "bytes": 411045,
-      "sha256": "e090505e598a9b80d3b0bcd0ce5271f39be126648a6041c32f0e318ba931c933"
+      "bytes": 422198,
+      "sha256": "e73994f418e200bd02356df9f96a6e09fb7294bceb5fc778c8ea96c0eddf9d45"
     },
     {
       "source": "landing/github-pages/privacy.js",
@@ -120,8 +120,8 @@
     {
       "source": "privacy-policy.html",
       "destination": "privacy-policy.html",
-      "bytes": 20497,
-      "sha256": "1d7c413cf9d8be7d288591c1b0b061d4daf6f112ea7af758b846b9a41761fdf2"
+      "bytes": 20714,
+      "sha256": "167ae80d15d5020b4d792509e4785b5ddef572eb293e02474dd000f1f5f80e38"
     },
     {
       "source": "adaptive-icon.png",

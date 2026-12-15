@@ -300,15 +300,11 @@
         <img class="logo" src="./icon.png" alt="AlertLinkGuard icon" onerror="this.style.display='none'" />
         <div>
           <h1>AlertLinkGuard Privacy Policy</h1>
-          <p class="hero-meta">Effective date: September 27, 2026</p>
+          <p class="hero-meta">Effective date: December 15, 2026</p>
         </div>
       </div>
       <p class="hero-copy">
-        AlertLinkGuard is an offline-first mobile app that helps people inspect suspicious links, domains, QR content,
-        text, and files before opening them. Core character and text analysis runs locally on the device. When a user
-        asks for online threat intelligence or reputation checks, the app may send limited request data to AlertLinkGuard
-        services and, when the final AI second-opinion stage is enabled, to an AI service provider selected by
-        AlertLinkGuard so the check can complete.
+        AlertLinkGuard is an offline-first mobile app that helps people inspect suspicious links, domains, QR content, text, and files before opening them. Core character and text analysis runs locally on the device. When a user runs an online check, the app sends limited request data to AlertLinkGuard services, which consult threat-intelligence, domain-reputation, and AI service providers selected by AlertLinkGuard so the check can complete.
       </p>
 
       <div class="summary-grid">
@@ -318,7 +314,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title">Online only when needed</p>
-          <p>Some URL, domain, reputation, abuse-protection, and optional AI second-opinion stages use AlertLinkGuard network services or service providers.</p>
+          <p>Online URL and domain checks, abuse protection, and the AI review stages use AlertLinkGuard network services and the service providers named in this policy.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title">No ad tracking</p>
@@ -345,9 +341,7 @@
     <article class="panel">
       <h2>2. Data We Process</h2>
       <div class="notice">
-        We try to minimize what leaves the device. However, AlertLinkGuard is not a zero-network app when a user runs
-        online threat checks, downloads threat updates, triggers abuse-protection reporting, reaches the optional
-        AI second-opinion stage, or triggers the IPQS fallback after an uncertain AI result.
+        We try to minimize what leaves the device. However, AlertLinkGuard is not a zero-network app when a user runs an online check, downloads threat updates, or triggers abuse-protection reporting. During an online check our server may also open the checked public page itself, without the address parameters, to read its title, visible text, and form fields.
       </div>
       <table class="table" aria-label="Data processing summary">
         <thead>
@@ -365,8 +359,8 @@
           </tr>
           <tr>
             <td>Online check requests</td>
-            <td>Domain or URL submitted for a reputation or threat lookup, plus redacted URL metadata and selected explanation language tag used for AI second-opinion review</td>
-            <td>Sent to AlertLinkGuard threat services and, when needed, to configured providers such as Google Web Risk, VirusTotal, an AI provider, or IPQS acting on our behalf</td>
+            <td>Domain or URL submitted for an online check, with the values of address parameters removed; the title, visible text, and form facts of the checked public page as loaded by our server; and the language tag selected for the explanation</td>
+            <td>Sent to AlertLinkGuard threat services and, when needed, to providers acting on our behalf: threat-list services, AI analysis services, and domain-reputation services. Domain registration and DNS services receive only the domain name</td>
           </tr>
           <tr>
             <td>App-scoped identifier</td>
@@ -412,7 +406,7 @@
       <ul>
         <li>To perform local text, character, file, and QR analysis on the device.</li>
         <li>To run online threat intelligence, domain reputation, and URL safety checks when requested by the app flow.</li>
-        <li>To ask a configured AI provider for a final second opinion on borderline URL or domain cases.</li>
+        <li>To have the configured AI providers review the checked address and the public page behind it as part of an online check.</li>
         <li>To download and refresh threat data used by the app.</li>
         <li>To enforce quotas, detect bypass attempts, investigate abuse, and keep the lookup service reliable.</li>
         <li>To verify purchases, restore entitlements, and credit one-time check packs exactly once.</li>
@@ -443,7 +437,7 @@
       <p>Data may leave the device in the following situations:</p>
       <ul>
         <li>You run an online URL, domain, or reputation check.</li>
-        <li>The app reaches the optional AI second-opinion stage for a borderline online check.</li>
+        <li>An online check reaches the AI review stage, where the address without parameter values and facts about the public page are sent to the AI providers.</li>
         <li>The app refreshes required threat snapshots or manifests.</li>
         <li>The app sends abuse-prevention or over-limit telemetry.</li>
         <li>The app reports a confirmed dangerous URL or domain to AlertLinkGuard services.</li>
