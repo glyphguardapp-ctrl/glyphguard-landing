@@ -4,16 +4,45 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AlertLinkGuard - Confidence before you open a link</title>
-  <meta id="metaDescription" name="description" content="Check suspicious links, text, QR codes, files, text comparisons, document comparisons, and code before opening. Download AlertLinkGuard on App Store and Google Play." />
+  <meta id="metaDescription" name="description" content="Check before you open. Spot suspicious characters and review online link risks with AlertLinkGuard. Results are not a guarantee of safety." />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
   <meta id="metaKeywords" name="keywords" content="AlertLinkGuard, phishing protection, suspicious link checker, QR code scanner, homoglyph detector, text comparison, document comparison, text editor, code editor, cybersecurity app" />
   <link id="canonicalLink" rel="canonical" href="https://alertlinkguard.com/" />
+  <link rel="alternate" hreflang="en" href="https://alertlinkguard.com/?lang=en" />
+  <link rel="alternate" hreflang="ru" href="https://alertlinkguard.com/?lang=ru" />
+  <link rel="alternate" hreflang="uk" href="https://alertlinkguard.com/?lang=uk" />
+  <link rel="alternate" hreflang="bg" href="https://alertlinkguard.com/?lang=bg" />
+  <link rel="alternate" hreflang="zh" href="https://alertlinkguard.com/?lang=zh" />
+  <link rel="alternate" hreflang="es" href="https://alertlinkguard.com/?lang=es" />
+  <link rel="alternate" hreflang="fr" href="https://alertlinkguard.com/?lang=fr" />
+  <link rel="alternate" hreflang="ar" href="https://alertlinkguard.com/?lang=ar" />
+  <link rel="alternate" hreflang="pt" href="https://alertlinkguard.com/?lang=pt" />
+  <link rel="alternate" hreflang="de" href="https://alertlinkguard.com/?lang=de" />
+  <link rel="alternate" hreflang="hi" href="https://alertlinkguard.com/?lang=hi" />
+  <link rel="alternate" hreflang="ko" href="https://alertlinkguard.com/?lang=ko" />
+  <link rel="alternate" hreflang="ja" href="https://alertlinkguard.com/?lang=ja" />
+  <link rel="alternate" hreflang="it" href="https://alertlinkguard.com/?lang=it" />
+  <link rel="alternate" hreflang="tr" href="https://alertlinkguard.com/?lang=tr" />
+  <link rel="alternate" hreflang="id" href="https://alertlinkguard.com/?lang=id" />
+  <link rel="alternate" hreflang="vi" href="https://alertlinkguard.com/?lang=vi" />
+  <link rel="alternate" hreflang="th" href="https://alertlinkguard.com/?lang=th" />
+  <link rel="alternate" hreflang="pl" href="https://alertlinkguard.com/?lang=pl" />
+  <link rel="alternate" hreflang="nl" href="https://alertlinkguard.com/?lang=nl" />
+  <link rel="alternate" hreflang="sv" href="https://alertlinkguard.com/?lang=sv" />
+  <link rel="alternate" hreflang="no" href="https://alertlinkguard.com/?lang=no" />
+  <link rel="alternate" hreflang="da" href="https://alertlinkguard.com/?lang=da" />
+  <link rel="alternate" hreflang="cs" href="https://alertlinkguard.com/?lang=cs" />
+  <link rel="alternate" hreflang="ro" href="https://alertlinkguard.com/?lang=ro" />
+  <link rel="alternate" hreflang="hu" href="https://alertlinkguard.com/?lang=hu" />
+  <link rel="alternate" hreflang="fa" href="https://alertlinkguard.com/?lang=fa" />
+  <link rel="alternate" hreflang="ms" href="https://alertlinkguard.com/?lang=ms" />
+  <link rel="alternate" hreflang="x-default" href="https://alertlinkguard.com/" />
   <meta property="og:title" content="AlertLinkGuard" />
-  <meta id="metaOgDescription" property="og:description" content="Check suspicious links, text, QR codes, files, document comparisons, and code before opening. Download AlertLinkGuard." />
+  <meta id="metaOgDescription" property="og:description" content="Check before you open. Spot suspicious characters and review online link risks with AlertLinkGuard. Results are not a guarantee of safety." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="./icon-512.png?v=5" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta id="metaTwitterDescription" name="twitter:description" content="Check suspicious links, text, QR codes, files, document comparisons, and code before opening. Download AlertLinkGuard." />
+  <meta id="metaTwitterDescription" name="twitter:description" content="Check before you open. Spot suspicious characters and review online link risks with AlertLinkGuard. Results are not a guarantee of safety." />
   <meta name="twitter:image" content="./icon-512.png?v=5" />
   <meta name="theme-color" content="#0f1629" />
   <link id="faviconPng" rel="icon" type="image/png" href="./icon-512.png?v=5" />
@@ -766,6 +795,7 @@
     }
 
     .gallery-controls {
+      direction: ltr;
       position: absolute;
       top: 50%;
       inset-inline: 0;
@@ -781,7 +811,7 @@
 
     .gallery-nav {
       width: 46px;
-      height: 56px;
+      height: 64px;
       display: inline-grid;
       place-items: center;
       border: 1px solid rgba(247, 198, 78, 0.42);
@@ -819,6 +849,7 @@
     }
 
     .gallery-track {
+      direction: ltr;
       --card-width: min(66vw, 278px);
       display: flex;
       gap: 12px;
@@ -850,6 +881,7 @@
     }
 
     .shot-card {
+      direction: inherit;
       flex: 0 0 var(--card-width);
       display: flex;
       flex-direction: column;
@@ -938,6 +970,7 @@
     }
 
     .shot-title {
+      direction: var(--gallery-copy-direction, ltr);
       margin: 10px 0 4px;
       font-size: 14px;
       line-height: 1.45;
@@ -947,6 +980,7 @@
     }
 
     .shot-note {
+      direction: var(--gallery-copy-direction, ltr);
       margin: 0;
       font-size: 12px;
       line-height: 1.5;
@@ -966,8 +1000,8 @@
       position: fixed;
       inset: 0;
       z-index: 1001;
-      padding: 24px;
-      background: rgba(3, 8, 20, 0.94);
+      padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+      background: #030814;
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       place-items: center;
@@ -979,43 +1013,144 @@
 
     .gallery-lightbox-dialog {
       position: relative;
-      width: min(980px, 100%);
-      max-height: 92vh;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
       display: grid;
-      grid-template-columns: auto minmax(0, 1fr) auto;
+      grid-template-rows: auto minmax(0, 1fr);
+      gap: 8px;
+    }
+
+    .gallery-lightbox-toolbar {
+      display: flex;
       align-items: center;
-      gap: 12px;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .gallery-lightbox-tools {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      flex-wrap: wrap;
+    }
+
+    .gallery-lightbox-counter {
+      font-size: 13px;
+      color: var(--text-dim);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .gallery-lightbox-zoom {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 8px 12px;
+      border: 1px solid rgba(247, 198, 78, 0.48);
+      border-radius: 12px;
+      color: #fff8d8;
+      background: #1b3155;
+      font: inherit;
+      cursor: pointer;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    .gallery-lightbox-zoom:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+
+    .gallery-lightbox-zoom:focus-visible {
+      outline: 3px solid #f7c64e;
+      outline-offset: 2px;
     }
 
     .gallery-lightbox-figure {
       min-width: 0;
+      min-height: 0;
       margin: 0;
       display: grid;
-      justify-items: center;
-      gap: 12px;
+      grid-template-rows: minmax(0, 1fr) auto;
+      gap: 8px;
+    }
+
+    .gallery-lightbox-description {
+      min-width: 0;
+      min-height: 0;
+      max-height: min(30vh, 170px);
+      overflow: auto;
+      overscroll-behavior: contain;
+      display: grid;
+      align-content: start;
+      gap: 8px;
+      margin: 0;
+    }
+
+    .gallery-lightbox-description:focus-visible {
+      outline: 3px solid #f7c64e;
+      outline-offset: -3px;
+      border-radius: 8px;
+    }
+
+    .gallery-lightbox-stage {
+      position: relative;
+      min-height: 0;
+      overflow: hidden;
+      touch-action: none;
+      user-select: none;
+      cursor: grab;
+      direction: ltr;
+    }
+
+    .gallery-lightbox-stage.is-panning {
+      cursor: grabbing;
     }
 
     .gallery-lightbox-image {
       display: block;
-      width: auto;
-      height: auto;
-      max-width: 100%;
-      max-height: calc(92vh - 86px);
+      position: absolute;
+      max-width: none;
+      max-height: none;
       object-fit: contain;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 16px;
+      border-radius: 10px;
       background: #0d1326;
       box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+      transform-origin: center;
+      user-select: none;
+      -webkit-user-drag: none;
+      pointer-events: none;
     }
 
     .gallery-lightbox-caption {
-      width: min(680px, 100%);
+      width: min(900px, 100%);
       margin: 0;
+      justify-self: center;
       color: #f7f9ff;
-      font-size: 15px;
+      font-size: 14px;
       line-height: 1.45;
       font-weight: 700;
       text-align: center;
+      overflow-wrap: anywhere;
+    }
+
+    .gallery-lightbox-image[hidden] { display: none; }
+
+    .gallery-nav:disabled,
+    .gallery-lightbox-nav:disabled { opacity: 0.45; cursor: default; }
+
+    .gallery-nav,
+    .gallery-lightbox-nav,
+    .gallery-lightbox-close,
+    .gallery-lightbox-zoom { touch-action: manipulation; }
+
+    .gallery-lightbox-help {
+      margin: 0;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--text-dim);
     }
 
     .gallery-lightbox-nav,
@@ -1031,18 +1166,23 @@
     }
 
     .gallery-lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
       width: 46px;
-      height: 54px;
+      height: 64px;
       border-radius: 14px;
       font: 800 30px/1 "Manrope", "Segoe UI", Arial, sans-serif;
+      z-index: 2;
     }
 
+    .gallery-lightbox-prev { left: 0; }
+    .gallery-lightbox-next { right: 0; }
+
     .gallery-lightbox-close {
-      position: absolute;
-      top: -6px;
-      inset-inline-end: 0;
-      width: 40px;
-      height: 40px;
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
       font: 800 24px/1 "Manrope", "Segoe UI", Arial, sans-serif;
       z-index: 2;
@@ -1052,10 +1192,10 @@
     .gallery-lightbox-nav:focus-visible,
     .gallery-lightbox-close:hover,
     .gallery-lightbox-close:focus-visible {
-      transform: translateY(-1px);
       border-color: rgba(255, 221, 128, 0.95);
       background: #2b4b7b;
       outline: none;
+      box-shadow: 0 0 0 3px #f7c64e;
     }
 
     .footer {
@@ -1127,42 +1267,55 @@
 
       .gallery-nav {
         width: 44px;
-        height: 52px;
-      }
-
-      .gallery-lightbox {
-        padding: 16px;
-      }
-
-      .gallery-lightbox-dialog {
-        grid-template-columns: 1fr 1fr;
-        grid-template-areas:
-          "figure figure"
-          "previous next";
-        gap: 10px;
-      }
-
-      .gallery-lightbox-figure {
-        grid-area: figure;
+        height: 64px;
       }
 
       .gallery-lightbox-nav {
-        width: 100%;
-        height: 42px;
+        width: 44px;
+        height: 64px;
       }
 
-      .gallery-lightbox-prev {
-        grid-area: previous;
+      .gallery-lightbox-caption {
+        font-size: 12px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      /* Keep the close control in the top corner even with long translations
+         or the phone's enlarged display setting. Zoom tools use their own row. */
+      .gallery-lightbox-toolbar {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 44px;
       }
 
-      .gallery-lightbox-next {
-        grid-area: next;
+      .gallery-lightbox-counter { grid-column: 1; grid-row: 1; }
+      .gallery-lightbox-close { grid-column: 2; grid-row: 1; }
+      .gallery-lightbox-tools {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+
+    @media (orientation: landscape) and (max-height: 520px) and (min-width: 560px) {
+      /* Put the complete, scrollable description beside the image rather than
+         spending the short viewport height on several caption/help rows. */
+      .gallery-lightbox-figure {
+        grid-template-columns: minmax(0, 1fr) minmax(160px, 32%);
+        grid-template-rows: minmax(0, 1fr);
       }
 
-      .gallery-lightbox-close {
-        top: -12px;
-        inset-inline-end: -4px;
+      .gallery-lightbox-description {
+        max-height: none;
+        padding: 8px 10px;
+        border: 1px solid #2c4162;
+        border-radius: 10px;
+        background: #0d1628;
       }
+
+      .gallery-lightbox-caption,
+      .gallery-lightbox-help { text-align: start; }
     }
 
     @keyframes fadeSlide {
@@ -1181,7 +1334,7 @@
         </label>
       </div>
 
-      <img class="logo" id="logoImage" src="./icon-512.png" alt="AlertLinkGuard app icon" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='./icon.png'; return; } this.onerror=null;" />
+      <img class="logo" id="logoImage" src="./icon-512.png" data-i18n-alt="appIcon" alt="AlertLinkGuard app icon" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='./icon.png'; return; } this.onerror=null;" />
       <h1 data-i18n="title">AlertLinkGuard</h1>
       <p class="subtitle" data-i18n="subtitle"></p>
 
@@ -1227,51 +1380,55 @@
           <span class="pricing-chip" data-i18n="pricingFreeBadge">Free start</span>
           <h3 class="pricing-plan" data-i18n="pricingFreePlan">Free</h3>
           <p class="pricing-price" data-i18n="pricingFreePrice">$0</p>
-          <p class="pricing-subprice" data-i18n="pricingFreeSubprice">1 full cloud check per day</p>
+          <p class="pricing-subprice" data-i18n="pricingFreeSubprice">Up to 2 full checks per 24 hours, subject to availability</p>
           <p class="pricing-description" data-i18n="pricingFreeDesc">Best for trying AlertLinkGuard before upgrading.</p>
           <ul class="pricing-list">
-            <li data-i18n="pricingFreeFeature1">1 full check / day</li>
+            <li data-i18n="pricingFreeFeature1">Up to 2 full checks per 24 hours, subject to availability</li>
             <li data-i18n="pricingFreeFeature2">Offline symbol analysis</li>
-            <li data-i18n="pricingFreeFeature3">Basic threat history</li>
+            <li data-i18n="pricingFreeFeature3">Local symbol checks do not use cloud quota</li>
+            <li data-i18n="pricingFreeFeature4">QR scanner</li>
           </ul>
         </article>
 
         <article class="pricing-card">
           <span class="pricing-chip" data-i18n="pricingProBadge">Smart start</span>
           <h3 class="pricing-plan" data-i18n="pricingProPlan">PRO</h3>
-          <p class="pricing-price" data-i18n="pricingProPrice">$14.99 / mo</p>
-          <p class="pricing-subprice" data-i18n="pricingProSubprice">$99.99 / year</p>
+          <p class="pricing-price" data-i18n="pricingProPrice">Price in store</p>
+          <p class="pricing-subprice" data-i18n="pricingProSubprice">Monthly or annual subscription</p>
           <p class="pricing-description" data-i18n="pricingProDesc">For personal daily protection without overspending on deep checks.</p>
           <ul class="pricing-list">
             <li data-i18n="pricingProFeature1">Up to 5 full checks / day</li>
             <li data-i18n="pricingProFeature2">QR and clipboard checks</li>
-            <li data-i18n="pricingProFeature3">File analysis up to 3 / day</li>
+            <li data-i18n="pricingProFeature3">File analysis; extracted URLs use the check quota</li>
+            <li data-i18n="pricingMaxTopup">Optional packs of 10 additional checks, with repeat purchases where available. Price in store.</li>
           </ul>
         </article>
 
         <article class="pricing-card featured">
           <span class="pricing-chip" data-i18n="pricingPlusBadge">Best value</span>
           <h3 class="pricing-plan" data-i18n="pricingPlusPlan">PRO+</h3>
-          <p class="pricing-price" data-i18n="pricingPlusPrice">$29.99 / mo</p>
-          <p class="pricing-subprice" data-i18n="pricingPlusSubprice">$199.99 / year</p>
+          <p class="pricing-price" data-i18n="pricingPlusPrice">Price in store</p>
+          <p class="pricing-subprice" data-i18n="pricingPlusSubprice">Monthly or annual subscription</p>
           <p class="pricing-description" data-i18n="pricingPlusDesc">The main launch plan for active users who check links every day.</p>
           <ul class="pricing-list">
             <li data-i18n="pricingPlusFeature1">Up to 15 full checks / day</li>
             <li data-i18n="pricingPlusFeature2">PDF, detector, batch tools</li>
             <li data-i18n="pricingPlusFeature3">Unlimited local file analysis</li>
+            <li data-i18n="pricingMaxTopup">Optional packs of 10 additional checks, with repeat purchases where available. Price in store.</li>
           </ul>
         </article>
 
         <article class="pricing-card">
-          <span class="pricing-chip" data-i18n="pricingMaxBadge">For teams</span>
+          <span class="pricing-chip" data-i18n="pricingMaxBadge">Largest allowance</span>
           <h3 class="pricing-plan" data-i18n="pricingMaxPlan">PRO MAX</h3>
-          <p class="pricing-price" data-i18n="pricingMaxPrice">$59.99 / mo</p>
-          <p class="pricing-subprice" data-i18n="pricingMaxSubprice">$399.99 / year</p>
-          <p class="pricing-description" data-i18n="pricingMaxDesc">For power users and small teams that need a wider daily reserve.</p>
+          <p class="pricing-price" data-i18n="pricingMaxPrice">Price in store</p>
+          <p class="pricing-subprice" data-i18n="pricingMaxSubprice">Monthly or annual subscription</p>
+          <p class="pricing-description" data-i18n="pricingMaxDesc">A larger daily allowance with optional extra check packs</p>
           <ul class="pricing-list">
             <li data-i18n="pricingMaxFeature1">Up to 30 full checks / day</li>
-            <li data-i18n="pricingMaxFeature2">Priority handling</li>
+            <li data-i18n="pricingMaxFeature2">QR scanner</li>
             <li data-i18n="pricingMaxFeature3">Unlimited local file analysis</li>
+            <li data-i18n="pricingMaxTopup">Optional packs of 10 additional checks, with repeat purchases where available. Price in store.</li>
           </ul>
         </article>
       </div>
@@ -1284,12 +1441,13 @@
         <div class="gallery-head-copy">
           <h2 data-i18n="galleryTitle"></h2>
           <p class="muted" data-i18n="gallerySubtitle"></p>
+          <p class="muted gallery-preview-note" data-i18n="shotHint"></p>
           <p class="muted gallery-help" data-i18n="galleryHelp"></p>
         </div>
       </div>
 
       <div class="gallery-carousel">
-        <div class="gallery-controls" role="group" aria-label="Gallery controls">
+        <div class="gallery-controls" role="group" data-i18n-aria="galleryTitle" aria-label="Gallery controls">
           <button class="gallery-nav" id="galleryPrev" type="button" data-i18n-aria="galleryPrev" aria-label="Previous screenshot">‹</button>
           <button class="gallery-nav" id="galleryNext" type="button" data-i18n-aria="galleryNext" aria-label="Next screenshot">›</button>
         </div>
@@ -1358,14 +1516,27 @@
     </section>
 
     <div class="gallery-lightbox" id="galleryLightbox" aria-hidden="true">
-      <div class="gallery-lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="galleryLightboxCaption">
-        <button class="gallery-lightbox-close" id="galleryLightboxClose" type="button" data-i18n-aria="galleryClose" aria-label="Close screenshot">×</button>
-        <button class="gallery-lightbox-nav gallery-lightbox-prev" id="galleryLightboxPrev" type="button" data-i18n-aria="galleryPrev" aria-label="Previous screenshot">‹</button>
+      <div class="gallery-lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="galleryLightboxCaption" aria-describedby="galleryLightboxHelp">
+        <div class="gallery-lightbox-toolbar">
+          <span class="gallery-lightbox-counter" id="galleryLightboxCounter" aria-live="polite" aria-atomic="true"></span>
+          <div class="gallery-lightbox-tools">
+            <button class="gallery-lightbox-zoom" id="galleryZoomOut" type="button" data-i18n-aria="galleryZoomOut" aria-label="Zoom out">−</button>
+            <button class="gallery-lightbox-zoom" id="galleryZoomIn" type="button" data-i18n-aria="galleryZoomIn" aria-label="Zoom in">+</button>
+            <button class="gallery-lightbox-zoom" id="galleryZoomReset" type="button" data-i18n="galleryZoomReset" data-i18n-aria="galleryZoomReset" aria-label="Fit to screen">Fit to screen</button>
+          </div>
+          <button class="gallery-lightbox-close" id="galleryLightboxClose" type="button" data-i18n-aria="galleryClose" aria-label="Close screenshot">×</button>
+        </div>
         <figure class="gallery-lightbox-figure">
-          <img class="gallery-lightbox-image" id="galleryLightboxImage" alt="" decoding="async" />
-          <figcaption class="gallery-lightbox-caption" id="galleryLightboxCaption"></figcaption>
+          <div class="gallery-lightbox-stage" id="galleryLightboxStage">
+            <img class="gallery-lightbox-image" id="galleryLightboxImage" alt="" decoding="async" draggable="false" />
+            <button class="gallery-lightbox-nav gallery-lightbox-prev" id="galleryLightboxPrev" type="button" data-i18n-aria="galleryPrev" aria-label="Previous screenshot">‹</button>
+            <button class="gallery-lightbox-nav gallery-lightbox-next" id="galleryLightboxNext" type="button" data-i18n-aria="galleryNext" aria-label="Next screenshot">›</button>
+          </div>
+          <figcaption class="gallery-lightbox-description" id="galleryLightboxDescription" tabindex="0" aria-labelledby="galleryLightboxCaption">
+            <p class="gallery-lightbox-caption" id="galleryLightboxCaption"></p>
+            <p class="gallery-lightbox-help" id="galleryLightboxHelp" data-i18n="galleryViewerHelp"></p>
+          </figcaption>
         </figure>
-        <button class="gallery-lightbox-nav gallery-lightbox-next" id="galleryLightboxNext" type="button" data-i18n-aria="galleryNext" aria-label="Next screenshot">›</button>
       </div>
     </div>
 
@@ -1379,6 +1550,11 @@
           <li data-i18n="f4"></li>
           <li data-i18n="f5"></li>
           <li data-i18n="f6"></li>
+          <li data-i18n="adv1"></li>
+          <li data-i18n="adv2"></li>
+          <li data-i18n="adv3"></li>
+          <li data-i18n="adv4"></li>
+          <li data-i18n="adv5"></li>
         </ul>
       </article>
 
@@ -1399,7 +1575,7 @@
             </div>
             <button class="donate-button donate-button-with-logo" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria">
               <span data-i18n="donateCryptoDonateLead"></span>
-              <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="Cryptocurrency donation button by NovaPay / NOWPayments" loading="lazy" decoding="async" />
+              <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async" />
             </button>
           </div>
         </div>
@@ -1463,7 +1639,7 @@
           <a class="donate-button stripe-button" id="donateCardFooterLink" href="#" target="_blank" rel="noopener noreferrer" data-i18n="donateCard"></a>
           <button class="donate-button donate-button-with-logo" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria">
             <span data-i18n="donateCryptoDonateLead"></span>
-            <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="Cryptocurrency donation button by NovaPay / NOWPayments" loading="lazy" decoding="async" />
+            <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async" />
           </button>
         </div>
       </div>
@@ -1475,15 +1651,17 @@
       <button class="modal-close" id="donateModalClose" type="button" aria-label="Close">×</button>
       <h3 id="donateModalTitle"></h3>
       <div class="modal-actions">
-        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" href="#" target="_blank" rel="noopener noreferrer">
+        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" href="#" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria">
           <span data-i18n="donateCryptoDonateLead"></span>
-          <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="Nova Payments" loading="lazy" decoding="async" />
+          <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async" />
         </a>
         <a class="donate-wallet-link" id="donateCryptoSignupModalLink" href="#" target="_blank" rel="noopener noreferrer" data-i18n="donateCryptoSignup"></a>
       </div>
     </div>
   </div>
 
+  <script src="./gallery.js?v=20261003-circular"></script>
+  <script src="./product-copy.js"></script>
   <script>
     const STORE_LINKS = {
       appStore: "https://apps.apple.com/app/alertlinkguard/id6760777059",
@@ -1568,24 +1746,24 @@
       pricingFreeFeature3: "Basic threat history",
       pricingProBadge: "Smart start",
       pricingProPlan: "PRO",
-      pricingProPrice: "$14.99 / mo",
-      pricingProSubprice: "$99.99 / year",
+      pricingProPrice: "$9.99 / mo",
+      pricingProSubprice: "$107.99 / year",
       pricingProDesc: "For personal daily protection without overspending on deep checks.",
       pricingProFeature1: "Up to 5 full checks / day",
       pricingProFeature2: "QR and clipboard checks",
       pricingProFeature3: "File analysis up to 3 / day",
       pricingPlusBadge: "Best value",
       pricingPlusPlan: "PRO+",
-      pricingPlusPrice: "$29.99 / mo",
-      pricingPlusSubprice: "$199.99 / year",
+      pricingPlusPrice: "$19.99 / mo",
+      pricingPlusSubprice: "$215.99 / year",
       pricingPlusDesc: "The main launch plan for active users who check links every day.",
       pricingPlusFeature1: "Up to 15 full checks / day",
       pricingPlusFeature2: "Unlimited QR and clipboard insert",
       pricingPlusFeature3: "Text, document, and code review tools",
       pricingMaxBadge: "For teams",
       pricingMaxPlan: "PRO MAX",
-      pricingMaxPrice: "$59.99 / mo",
-      pricingMaxSubprice: "$399.99 / year",
+      pricingMaxPrice: "$39.99 / mo",
+      pricingMaxSubprice: "$431.99 / year",
       pricingMaxDesc: "For power users and small teams that need a wider daily reserve.",
       pricingMaxFeature1: "Up to 30 full checks / day",
       pricingMaxFeature2: "Unlimited QR and clipboard insert",
@@ -1670,24 +1848,24 @@
         pricingFreeFeature3: "Базовая история угроз",
         pricingProBadge: "Умный старт",
         pricingProPlan: "PRO",
-        pricingProPrice: "$14.99 / мес",
-        pricingProSubprice: "$99.99 / год",
+        pricingProPrice: "$9.99 / мес",
+        pricingProSubprice: "$107.99 / год",
         pricingProDesc: "Для личной ежедневной защиты без лишних затрат на глубокие проверки.",
         pricingProFeature1: "До 5 полных проверок в день",
         pricingProFeature2: "QR и проверки из буфера",
         pricingProFeature3: "Анализ файлов до 3 в день",
         pricingPlusBadge: "Лучший баланс",
         pricingPlusPlan: "PRO+",
-        pricingPlusPrice: "$29.99 / мес",
-        pricingPlusSubprice: "$199.99 / год",
+        pricingPlusPrice: "$19.99 / мес",
+        pricingPlusSubprice: "$215.99 / год",
         pricingPlusDesc: "Главный тариф на запуск: для тех, кто проверяет ссылки каждый день.",
         pricingPlusFeature1: "До 15 полных проверок в день",
         pricingPlusFeature2: "Безлимитная вставка QR и буфера",
         pricingPlusFeature3: "Сравнение текстов, документов и редактор кода",
         pricingMaxBadge: "Для команды",
         pricingMaxPlan: "PRO MAX",
-        pricingMaxPrice: "$59.99 / мес",
-        pricingMaxSubprice: "$399.99 / год",
+        pricingMaxPrice: "$39.99 / мес",
+        pricingMaxSubprice: "$431.99 / год",
         pricingMaxDesc: "Для power users и небольших команд, которым нужен большой дневной запас.",
         pricingMaxFeature1: "До 30 полных проверок в день",
         pricingMaxFeature2: "Безлимитная вставка QR и буфера",
@@ -2524,12 +2702,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Ежедневно создаются тысячи фишинговых сайтов с подменой символов. Мошенники используют невидимые символы в ссылках, крипто-адресах и документах. AlertLinkGuard — ваш постоянный щит: проверяйте каждую ссылку перед тем, как нажать.",
                 "storeHint": "Уверенность до открытия ссылки",
                 "whyTitle": "Выберите уровень защиты",
@@ -2624,12 +2802,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Щодня створюються тисячі фішингових сайтів із підміною символів. Шахраї використовують невидимі символи в посиланнях, крипто-адресах і документах. AlertLinkGuard — ваш постійний щит: перевіряйте кожне посилання перед тим, як натиснути.",
                 "storeHint": "Впевненість перед відкриттям посилання",
                 "whyTitle": "Оберіть рівень захисту",
@@ -2724,12 +2902,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Хиляди фишинг сайтове със замяна на символи се създават ежедневно. Измамниците използват невидими символи в линкове, крипто адреси и документи. AlertLinkGuard е вашият постоянен щит: проверете всеки линк преди кликване.",
                 "storeHint": "Увереност преди отваряне на линк",
                 "whyTitle": "Изберете ниво на защита",
@@ -2824,12 +3002,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "每天都会出现数千个利用字符替换的钓鱼网站。骗子会在链接、加密地址和文档里使用不可见字符。AlertLinkGuard 是你的持续护盾：点击前先检查每一个链接。",
                 "storeHint": "打开链接前先确认安全",
                 "whyTitle": "选择保护级别",
@@ -2924,12 +3102,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Se crean miles de sitios de phishing con sustitución de caracteres diariamente. Los estafadores usan caracteres invisibles en enlaces, direcciones cripto y documentos. AlertLinkGuard es tu escudo constante: verifica cada enlace antes de hacer clic.",
                 "storeHint": "Confianza antes de abrir un enlace",
                 "whyTitle": "Elige tu nivel de protección",
@@ -3024,12 +3202,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Des milliers de sites de phishing avec substitution sont créés quotidiennement. Les escrocs utilisent des caractères invisibles dans les liens, adresses crypto et documents. AlertLinkGuard est votre bouclier constant: vérifiez chaque lien avant de cliquer.",
                 "storeHint": "Confiance avant d’ouvrir un lien",
                 "whyTitle": "Choisissez votre niveau de protection",
@@ -3124,12 +3302,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "يتم إنشاء آلاف مواقع التصيد باستبدال الأحرف يوميًا. يستخدم المحتالون أحرفًا غير مرئية في الروابط وعناوين العملات الرقمية والمستندات. AlertLinkGuard هو درعك الدائم: افحص كل رابط قبل الضغط.",
                 "storeHint": "ثقة قبل فتح الرابط",
                 "whyTitle": "اختر مستوى الحماية",
@@ -3224,12 +3402,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Milhares de sites de phishing com substituição de caracteres são criados diariamente. Golpistas usam caracteres invisíveis em links, endereços cripto e documentos. AlertLinkGuard é seu escudo constante: verifique cada link antes de clicar.",
                 "storeHint": "Confiança antes de abrir um link",
                 "whyTitle": "Escolha seu nível de proteção",
@@ -3324,12 +3502,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Täglich werden Tausende Phishing-Websites mit Zeichenersetzung erstellt. Betrüger verwenden unsichtbare Zeichen in Links, Krypto-Adressen und Dokumenten. AlertLinkGuard ist Ihr ständiger Schild: prüfen Sie jeden Link, bevor Sie klicken.",
                 "storeHint": "Sicherheit vor dem Öffnen eines Links",
                 "whyTitle": "Wählen Sie Ihr Schutzniveau",
@@ -3424,12 +3602,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "हर दिन अक्षर-प्रतिस्थापन वाले हजारों फ़िशिंग साइट बनते हैं। ठग लिंक, क्रिप्टो पते और दस्तावेज़ों में अदृश्य अक्षर इस्तेमाल करते हैं। AlertLinkGuard आपकी स्थायी ढाल है: क्लिक करने से पहले हर लिंक जाँचें।",
                 "storeHint": "लिंक खोलने से पहले भरोसा",
                 "whyTitle": "अपना सुरक्षा स्तर चुनें",
@@ -3524,12 +3702,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "문자 치환을 사용하는 피싱 사이트가 매일 수천 개씩 만들어집니다. 사기범은 링크, 암호화폐 주소, 문서에 보이지 않는 문자를 사용합니다. AlertLinkGuard는 항상 당신을 지켜줍니다: 클릭 전 모든 링크를 확인하세요.",
                 "storeHint": "링크를 열기 전 확신",
                 "whyTitle": "보호 수준 선택",
@@ -3624,12 +3802,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "文字置換を使ったフィッシングサイトは毎日何千件も作られています。詐欺師はリンク、暗号資産アドレス、文書に見えない文字を使います。AlertLinkGuardは常時あなたを守ります。クリック前に必ずリンクを確認しましょう。",
                 "storeHint": "リンクを開く前に安心を",
                 "whyTitle": "保護レベルを選択",
@@ -3724,12 +3902,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Migliaia di siti phishing con sostituzione caratteri vengono creati ogni giorno. I truffatori usano caratteri invisibili in link, indirizzi crypto e documenti. AlertLinkGuard è il tuo scudo costante: verifica ogni link prima di cliccare.",
                 "storeHint": "Sicurezza prima di aprire un link",
                 "whyTitle": "Scegli il livello di protezione",
@@ -3824,12 +4002,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Karakter değişimi kullanan binlerce oltalama sitesi her gün oluşturuluyor. Dolandırıcılar bağlantılarda, kripto adreslerinde ve belgelerde görünmez karakterler kullanıyor. AlertLinkGuard sizin sürekli kalkanınız: tıklamadan önce her bağlantıyı kontrol edin.",
                 "storeHint": "Bağlantıyı açmadan önce güven",
                 "whyTitle": "Koruma seviyeni seç",
@@ -3924,12 +4102,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Ribuan situs phishing dengan substitusi karakter dibuat setiap hari. Penipu menggunakan karakter tak terlihat di tautan, alamat kripto, dan dokumen. AlertLinkGuard adalah perisai Anda: periksa setiap tautan sebelum mengklik.",
                 "storeHint": "Yakin sebelum membuka tautan",
                 "whyTitle": "Pilih tingkat perlindungan",
@@ -4024,12 +4202,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Hàng nghìn trang lừa đảo với sự thay thế ký tự được tạo ra mỗi ngày. Kẻ lừa dùng ký tự vô hình trong liên kết, địa chỉ crypto và tài liệu. AlertLinkGuard là lá chắn thường trực: kiểm tra mọi liên kết trước khi nhấp.",
                 "storeHint": "Tự tin trước khi mở liên kết",
                 "whyTitle": "Chọn mức bảo vệ",
@@ -4124,12 +4302,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "เว็บไซต์ฟิชชิ่งที่มีการสลับอักษรถูกสร้างขึ้นหลายพันแห่งทุกวัน มิจฉาชีพใช้อักษรที่มองไม่เห็นในลิงก์ ที่อยู่คริปโต และเอกสาร AlertLinkGuard เป็นโล่ห์ของคุณ: ตรวจสอบทุกลิงก์ก่อนคลิก",
                 "storeHint": "มั่นใจก่อนเปิดลิงก์",
                 "whyTitle": "เลือกระดับการป้องกัน",
@@ -4224,12 +4402,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Codziennie powstają tysiące stron phishingowych z podmianą znaków. Oszuści używają niewidocznych znaków w linkach, adresach krypto i dokumentach. AlertLinkGuard to Twoja stała tarcza: sprawdzaj każdy link przed kliknięciem.",
                 "storeHint": "Pewność przed otwarciem linku",
                 "whyTitle": "Wybierz poziom ochrony",
@@ -4324,12 +4502,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Dagelijks worden duizenden phishingsites met tekenvervanging gemaakt. Oplichters gebruiken onzichtbare tekens in links, crypto-adressen en documenten. AlertLinkGuard is je constante schild: controleer elke link vóór je klikt.",
                 "storeHint": "Zekerheid voordat je een link opent",
                 "whyTitle": "Kies je beschermingsniveau",
@@ -4424,12 +4602,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Tusentals phishing-sidor med teckenbyte skapas varje dag. Bedragare använder osynliga tecken i länkar, kryptoadresser och dokument. AlertLinkGuard är ditt ständiga skydd: kontrollera varje länk innan du klickar.",
                 "storeHint": "Trygghet innan du öppnar en länk",
                 "whyTitle": "Välj skyddsnivå",
@@ -4524,12 +4702,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Tusenvis av phishing-nettsteder med tegnbytte opprettes hver dag. Svindlere bruker usynlige tegn i lenker, kryptoadresser og dokumenter. AlertLinkGuard er ditt faste skjold: sjekk hver lenke før du klikker.",
                 "storeHint": "Trygghet før du åpner en lenke",
                 "whyTitle": "Velg beskyttelsesnivå",
@@ -4624,12 +4802,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Tusindvis af phishing-sider med tegnudskiftning oprettes hver dag. Svindlere bruger usynlige tegn i links, kryptoadresser og dokumenter. AlertLinkGuard er dit faste skjold: tjek hvert link før du klikker.",
                 "storeHint": "Tryghed før du åbner et link",
                 "whyTitle": "Vælg beskyttelsesniveau",
@@ -4724,12 +4902,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Každý den vznikají tisíce phishingových stránek se záměnou znaků. Podvodníci používají neviditelné znaky v odkazech, krypto adresách a dokumentech. AlertLinkGuard je váš stálý štít: zkontrolujte každý odkaz, než na něj kliknete.",
                 "storeHint": "Jistota před otevřením odkazu",
                 "whyTitle": "Vyberte úroveň ochrany",
@@ -4824,12 +5002,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Mii de site-uri de phishing cu substituire de caractere sunt create zilnic. Escrocii folosesc caractere invizibile în linkuri, adrese cripto și documente. AlertLinkGuard este scutul tău constant: verifică fiecare link înainte să dai clic.",
                 "storeHint": "Încredere înainte de a deschide un link",
                 "whyTitle": "Alege nivelul de protecție",
@@ -4924,12 +5102,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Naponta több ezer adathalász oldal jön létre karaktercserével. A csalók láthatatlan karaktereket használnak linkekben, kriptocímekben és dokumentumokban. A AlertLinkGuard az állandó pajzsod: ellenőrizz minden linket kattintás előtt.",
                 "storeHint": "Biztonság link megnyitása előtt",
                 "whyTitle": "Válassz védelmi szintet",
@@ -5024,12 +5202,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "هزاران سایت فیشینگ با جایگزینی کاراکتر روزانه ساخته می‌شوند. کلاهبرداران از کاراکترهای نامرئی در لینک‌ها، آدرس‌های کریپتو و اسناد استفاده می‌کنند. AlertLinkGuard سپر دائمی شماست: هر لینک را قبل از کلیک بررسی کنید.",
                 "storeHint": "اطمینان پیش از باز کردن لینک",
                 "whyTitle": "سطح حفاظت را انتخاب کنید",
@@ -5124,12 +5302,12 @@
                 "shotEmerald": "Emerald Vault",
                 "footer": "© 2026 AlertLinkGuard · AlertLinkGuard",
                 "pricingFreePrice": "$0",
-                "pricingProPrice": "$14.99 / mo",
-                "pricingProSubprice": "$99.99 / year",
-                "pricingPlusPrice": "$29.99 / mo",
-                "pricingPlusSubprice": "$199.99 / year",
-                "pricingMaxPrice": "$59.99 / mo",
-                "pricingMaxSubprice": "$399.99 / year",
+                "pricingProPrice": "$9.99 / mo",
+                "pricingProSubprice": "$107.99 / year",
+                "pricingPlusPrice": "$19.99 / mo",
+                "pricingPlusSubprice": "$215.99 / year",
+                "pricingMaxPrice": "$39.99 / mo",
+                "pricingMaxSubprice": "$431.99 / year",
                 "subtitle": "Beribu-ribu laman phishing dengan penggantian aksara dicipta setiap hari. Penipu menggunakan aksara tidak kelihatan dalam pautan, alamat kripto dan dokumen. AlertLinkGuard adalah perisai anda: semak setiap pautan sebelum klik.",
                 "storeHint": "Yakin sebelum membuka pautan",
                 "whyTitle": "Pilih tahap perlindungan",
@@ -5220,169 +5398,169 @@
         galleryTitle: "See AlertLinkGuard in action",
         gallerySubtitle: "Short previews of safe results, threat warnings, plans, navigation, and privacy-first checks.",
         shotChipDark: "Safe", shotChipLight: "Safe", shotChipRoyal: "Plan", shotChipRobot: "Menu", shotChipObsidian: "Danger", shotChipEmerald: "Analysis",
-        shotDark: "A calm, clear result", shotLight: "Safe check at a glance", shotRoyal: "Choose a plan and language", shotRobot: "Everything in one friendly menu", shotObsidian: "Dangerous link detected", shotEmerald: "Detailed threat analysis"
+        shotDark: "Example result in the dark theme", shotLight: "Result and counters in the light theme", shotRoyal: "Check screen in the gold theme", shotRobot: "Warning about a dangerous link", shotObsidian: "Menu: plan, language, history and settings", shotEmerald: "Flagged link and analysis details"
       },
       ru: {
         galleryTitle: "AlertLinkGuard в действии",
         gallerySubtitle: "Короткие примеры безопасного результата, предупреждения об угрозе, тарифов, меню и приватной проверки.",
         shotChipDark: "Безопасно", shotChipLight: "Безопасно", shotChipRoyal: "Тариф", shotChipRobot: "Меню", shotChipObsidian: "Опасно", shotChipEmerald: "Анализ",
-        shotDark: "Спокойный и понятный итог", shotLight: "Безопасный результат с первого взгляда", shotRoyal: "Выбор тарифа и языка", shotRobot: "Все функции в одном меню", shotObsidian: "Обнаружена опасная ссылка", shotEmerald: "Подробный анализ угроз"
+        shotDark: "Пример результата в тёмной теме", shotLight: "Результат и счётчики в светлой теме", shotRoyal: "Экран проверки в золотой теме", shotRobot: "Предупреждение об опасной ссылке", shotObsidian: "Меню: тариф, язык, история и настройки", shotEmerald: "Отмеченная ссылка и подробности анализа"
       },
       uk: {
         galleryTitle: "AlertLinkGuard у дії",
         gallerySubtitle: "Короткі приклади безпечного результату, попередження про загрозу, тарифів, меню та приватної перевірки.",
         shotChipDark: "Безпечно", shotChipLight: "Безпечно", shotChipRoyal: "Тариф", shotChipRobot: "Меню", shotChipObsidian: "Небезпечно", shotChipEmerald: "Аналіз",
-        shotDark: "Спокійний і зрозумілий результат", shotLight: "Безпечний результат з першого погляду", shotRoyal: "Вибір тарифу та мови", shotRobot: "Усі функції в одному меню", shotObsidian: "Виявлено небезпечне посилання", shotEmerald: "Детальний аналіз загроз"
+        shotDark: "Приклад результату в темній темі", shotLight: "Результат і лічильники у світлій темі", shotRoyal: "Екран перевірки в золотій темі", shotRobot: "Попередження про небезпечне посилання", shotObsidian: "Меню: тариф, мова, історія та налаштування", shotEmerald: "Позначене посилання та подробиці аналізу"
       },
       bg: {
         galleryTitle: "AlertLinkGuard в действие",
         gallerySubtitle: "Кратки примери за безопасен резултат, предупреждение за заплаха, планове, меню и поверителна проверка.",
         shotChipDark: "Безопасно", shotChipLight: "Безопасно", shotChipRoyal: "План", shotChipRobot: "Меню", shotChipObsidian: "Опасност", shotChipEmerald: "Анализ",
-        shotDark: "Спокоен и ясен резултат", shotLight: "Безопасен резултат от пръв поглед", shotRoyal: "Избор на план и език", shotRobot: "Всички функции в едно меню", shotObsidian: "Открита опасна връзка", shotEmerald: "Подробен анализ на заплахата"
+        shotDark: "Примерен резултат в тъмната тема", shotLight: "Резултат и броячи в светлата тема", shotRoyal: "Екран за проверка в златната тема", shotRobot: "Предупреждение за опасна връзка", shotObsidian: "Меню: план, език, история и настройки", shotEmerald: "Маркирана връзка и подробности за анализа"
       },
       zh: {
         galleryTitle: "查看 AlertLinkGuard 的实际效果",
         gallerySubtitle: "用简短预览了解安全结果、威胁提醒、套餐、导航和隐私优先的检查。",
         shotChipDark: "安全", shotChipLight: "安全", shotChipRoyal: "套餐", shotChipRobot: "菜单", shotChipObsidian: "危险", shotChipEmerald: "分析",
-        shotDark: "平静清晰的检查结果", shotLight: "一眼看懂安全结果", shotRoyal: "选择套餐和语言", shotRobot: "所有功能集中在一个菜单", shotObsidian: "发现危险链接", shotEmerald: "详细威胁分析"
+        shotDark: "深色主题下的结果示例", shotLight: "浅色主题下的结果和统计", shotRoyal: "金色主题下的检查界面", shotRobot: "危险链接警告", shotObsidian: "菜单：套餐、语言、历史和设置", shotEmerald: "标记的链接及分析详情"
       },
       es: {
         galleryTitle: "AlertLinkGuard en acción",
         gallerySubtitle: "Vistas breves de resultados seguros, alertas de riesgo, planes, navegación y comprobaciones privadas.",
         shotChipDark: "Seguro", shotChipLight: "Seguro", shotChipRoyal: "Plan", shotChipRobot: "Menú", shotChipObsidian: "Peligro", shotChipEmerald: "Análisis",
-        shotDark: "Resultado claro y tranquilo", shotLight: "Resultado seguro de un vistazo", shotRoyal: "Elige plan e idioma", shotRobot: "Todas las funciones en un menú", shotObsidian: "Enlace peligroso detectado", shotEmerald: "Análisis detallado de amenazas"
+        shotDark: "Ejemplo de resultado con el tema oscuro", shotLight: "Resultado y contadores con el tema claro", shotRoyal: "Pantalla de comprobación con el tema dorado", shotRobot: "Advertencia sobre un enlace peligroso", shotObsidian: "Menú: plan, idioma, historial y ajustes", shotEmerald: "Enlace señalado y detalles del análisis"
       },
       fr: {
         galleryTitle: "AlertLinkGuard en action",
         gallerySubtitle: "Aperçus rapides des résultats sûrs, alertes de risque, forfaits, navigation et contrôles privés.",
         shotChipDark: "Sûr", shotChipLight: "Sûr", shotChipRoyal: "Forfait", shotChipRobot: "Menu", shotChipObsidian: "Danger", shotChipEmerald: "Analyse",
-        shotDark: "Un résultat clair et rassurant", shotLight: "Résultat sûr en un coup d’œil", shotRoyal: "Choisir un forfait et une langue", shotRobot: "Toutes les fonctions dans un menu", shotObsidian: "Lien dangereux détecté", shotEmerald: "Analyse détaillée des menaces"
+        shotDark: "Exemple de résultat avec le thème sombre", shotLight: "Résultat et compteurs avec le thème clair", shotRoyal: "Écran de vérification avec le thème doré", shotRobot: "Avertissement concernant un lien dangereux", shotObsidian: "Menu : forfait, langue, historique et réglages", shotEmerald: "Lien signalé et détails de l’analyse"
       },
       ar: {
         galleryTitle: "شاهد AlertLinkGuard أثناء العمل",
         gallerySubtitle: "لمحات قصيرة عن النتائج الآمنة وتحذيرات التهديدات والخطط والتنقل والفحص الذي يضع الخصوصية أولاً.",
         shotChipDark: "آمن", shotChipLight: "آمن", shotChipRoyal: "خطة", shotChipRobot: "القائمة", shotChipObsidian: "خطر", shotChipEmerald: "تحليل",
-        shotDark: "نتيجة هادئة وواضحة", shotLight: "نتيجة آمنة بنظرة واحدة", shotRoyal: "اختر الخطة واللغة", shotRobot: "كل الوظائف في قائمة واحدة", shotObsidian: "تم اكتشاف رابط خطير", shotEmerald: "تحليل مفصل للتهديدات"
+        shotDark: "مثال للنتيجة بالمظهر الداكن", shotLight: "النتيجة والعدادات بالمظهر الفاتح", shotRoyal: "شاشة الفحص بالمظهر الذهبي", shotRobot: "تحذير بشأن رابط خطير", shotObsidian: "القائمة: الخطة واللغة والسجل والإعدادات", shotEmerald: "الرابط الذي تم الإبلاغ عنه وتفاصيل التحليل"
       },
       pt: {
         galleryTitle: "Veja o AlertLinkGuard em ação",
         gallerySubtitle: "Pré-visualizações de resultados seguros, alertas de risco, planos, navegação e verificações com privacidade.",
         shotChipDark: "Seguro", shotChipLight: "Seguro", shotChipRoyal: "Plano", shotChipRobot: "Menu", shotChipObsidian: "Perigo", shotChipEmerald: "Análise",
-        shotDark: "Resultado claro e tranquilo", shotLight: "Resultado seguro num relance", shotRoyal: "Escolha o plano e o idioma", shotRobot: "Tudo num menu simples", shotObsidian: "Ligação perigosa detetada", shotEmerald: "Análise detalhada de ameaças"
+        shotDark: "Exemplo de resultado no tema escuro", shotLight: "Resultado e contadores no tema claro", shotRoyal: "Ecrã de verificação no tema dourado", shotRobot: "Aviso sobre uma ligação perigosa", shotObsidian: "Menu: plano, idioma, histórico e definições", shotEmerald: "Ligação sinalizada e detalhes da análise"
       },
       de: {
         galleryTitle: "AlertLinkGuard in Aktion",
         gallerySubtitle: "Kurze Einblicke in sichere Ergebnisse, Warnungen, Tarife, Navigation und datensparsame Prüfungen.",
         shotChipDark: "Sicher", shotChipLight: "Sicher", shotChipRoyal: "Tarif", shotChipRobot: "Menü", shotChipObsidian: "Gefahr", shotChipEmerald: "Analyse",
-        shotDark: "Ruhiges, klares Ergebnis", shotLight: "Sicheres Ergebnis auf einen Blick", shotRoyal: "Tarif und Sprache wählen", shotRobot: "Alle Funktionen in einem Menü", shotObsidian: "Gefährlicher Link erkannt", shotEmerald: "Detaillierte Bedrohungsanalyse"
+        shotDark: "Beispielergebnis im dunklen Design", shotLight: "Ergebnis und Zähler im hellen Design", shotRoyal: "Prüfansicht im goldenen Design", shotRobot: "Warnung vor einem gefährlichen Link", shotObsidian: "Menü: Tarif, Sprache, Verlauf und Einstellungen", shotEmerald: "Markierter Link und Analysedetails"
       },
       hi: {
         galleryTitle: "AlertLinkGuard को काम करते देखें",
         gallerySubtitle: "सुरक्षित परिणाम, खतरे की चेतावनी, प्लान, नेविगेशन और प्राइवेसी-केंद्रित जाँच के छोटे पूर्वावलोकन।",
         shotChipDark: "सुरक्षित", shotChipLight: "सुरक्षित", shotChipRoyal: "प्लान", shotChipRobot: "मेन्यू", shotChipObsidian: "खतरा", shotChipEmerald: "विश्लेषण",
-        shotDark: "शांत और स्पष्ट परिणाम", shotLight: "एक नज़र में सुरक्षित परिणाम", shotRoyal: "प्लान और भाषा चुनें", shotRobot: "सभी सुविधाएँ एक मेन्यू में", shotObsidian: "खतरनाक लिंक मिला", shotEmerald: "खतरे का विस्तृत विश्लेषण"
+        shotDark: "डार्क थीम में परिणाम का उदाहरण", shotLight: "लाइट थीम में परिणाम और काउंटर", shotRoyal: "गोल्ड थीम में जाँच स्क्रीन", shotRobot: "खतरनाक लिंक की चेतावनी", shotObsidian: "मेन्यू: प्लान, भाषा, इतिहास और सेटिंग", shotEmerald: "चिह्नित लिंक और विश्लेषण का विवरण"
       },
       ko: {
         galleryTitle: "AlertLinkGuard를 직접 확인하세요",
         gallerySubtitle: "안전한 결과, 위협 경고, 요금제, 탐색과 개인정보 중심 검사를 한눈에 보여 줍니다.",
         shotChipDark: "안전", shotChipLight: "안전", shotChipRoyal: "요금제", shotChipRobot: "메뉴", shotChipObsidian: "위험", shotChipEmerald: "분석",
-        shotDark: "차분하고 분명한 결과", shotLight: "한눈에 보는 안전 결과", shotRoyal: "요금제와 언어 선택", shotRobot: "모든 기능을 한 메뉴에서", shotObsidian: "위험한 링크 감지", shotEmerald: "상세 위협 분석"
+        shotDark: "다크 테마의 결과 예시", shotLight: "라이트 테마의 결과와 통계", shotRoyal: "골드 테마의 검사 화면", shotRobot: "위험한 링크 경고", shotObsidian: "메뉴: 요금제, 언어, 기록과 설정", shotEmerald: "표시된 링크와 분석 세부 정보"
       },
       ja: {
         galleryTitle: "AlertLinkGuardの動作を見る",
         gallerySubtitle: "安全な結果、脅威警告、プラン、ナビゲーション、プライバシー重視の検査を短く紹介します。",
         shotChipDark: "安全", shotChipLight: "安全", shotChipRoyal: "プラン", shotChipRobot: "メニュー", shotChipObsidian: "危険", shotChipEmerald: "分析",
-        shotDark: "落ち着いた明快な結果", shotLight: "ひと目で分かる安全な結果", shotRoyal: "プランと言語を選択", shotRobot: "すべての機能を一つのメニューに", shotObsidian: "危険なリンクを検出", shotEmerald: "詳細な脅威分析"
+        shotDark: "ダークテーマでの結果の例", shotLight: "ライトテーマでの結果とカウンター", shotRoyal: "ゴールドテーマの検査画面", shotRobot: "危険なリンクについての警告", shotObsidian: "メニュー：プラン、言語、履歴、設定", shotEmerald: "マークされたリンクと分析の詳細"
       },
       it: {
         galleryTitle: "AlertLinkGuard in azione",
         gallerySubtitle: "Anteprime rapide di risultati sicuri, avvisi di rischio, piani, navigazione e controlli attenti alla privacy.",
         shotChipDark: "Sicuro", shotChipLight: "Sicuro", shotChipRoyal: "Piano", shotChipRobot: "Menu", shotChipObsidian: "Pericolo", shotChipEmerald: "Analisi",
-        shotDark: "Risultato chiaro e sereno", shotLight: "Risultato sicuro a colpo d’occhio", shotRoyal: "Scegli piano e lingua", shotRobot: "Tutte le funzioni in un menu", shotObsidian: "Rilevato link pericoloso", shotEmerald: "Analisi dettagliata delle minacce"
+        shotDark: "Esempio di risultato nel tema scuro", shotLight: "Risultato e contatori nel tema chiaro", shotRoyal: "Schermata di verifica nel tema dorato", shotRobot: "Avviso su un link pericoloso", shotObsidian: "Menu: piano, lingua, cronologia e impostazioni", shotEmerald: "Link segnalato e dettagli dell’analisi"
       },
       tr: {
         galleryTitle: "AlertLinkGuard iş başında",
         gallerySubtitle: "Güvenli sonuçları, tehdit uyarılarını, planları, menüyü ve gizlilik odaklı kontrolleri kısa önizlemelerle görün.",
         shotChipDark: "Güvenli", shotChipLight: "Güvenli", shotChipRoyal: "Plan", shotChipRobot: "Menü", shotChipObsidian: "Tehlike", shotChipEmerald: "Analiz",
-        shotDark: "Sakin ve net sonuç", shotLight: "Bir bakışta güvenli sonuç", shotRoyal: "Plan ve dil seçimi", shotRobot: "Tüm özellikler tek menüde", shotObsidian: "Tehlikeli bağlantı bulundu", shotEmerald: "Ayrıntılı tehdit analizi"
+        shotDark: "Koyu temada örnek sonuç", shotLight: "Açık temada sonuç ve sayaçlar", shotRoyal: "Altın temada kontrol ekranı", shotRobot: "Tehlikeli bağlantı uyarısı", shotObsidian: "Menü: plan, dil, geçmiş ve ayarlar", shotEmerald: "İşaretlenen bağlantı ve analiz ayrıntıları"
       },
       id: {
         galleryTitle: "Lihat AlertLinkGuard bekerja",
         gallerySubtitle: "Pratinjau singkat hasil aman, peringatan ancaman, paket, navigasi, dan pemeriksaan yang mengutamakan privasi.",
         shotChipDark: "Aman", shotChipLight: "Aman", shotChipRoyal: "Paket", shotChipRobot: "Menu", shotChipObsidian: "Bahaya", shotChipEmerald: "Analisis",
-        shotDark: "Hasil yang tenang dan jelas", shotLight: "Hasil aman dalam sekejap", shotRoyal: "Pilih paket dan bahasa", shotRobot: "Semua fitur dalam satu menu", shotObsidian: "Tautan berbahaya terdeteksi", shotEmerald: "Analisis ancaman terperinci"
+        shotDark: "Contoh hasil dengan tema gelap", shotLight: "Hasil dan penghitung dengan tema terang", shotRoyal: "Layar pemeriksaan dengan tema emas", shotRobot: "Peringatan tentang tautan berbahaya", shotObsidian: "Menu: paket, bahasa, riwayat dan pengaturan", shotEmerald: "Tautan yang ditandai dan detail analisis"
       },
       vi: {
         galleryTitle: "Xem AlertLinkGuard hoạt động",
         gallerySubtitle: "Xem nhanh kết quả an toàn, cảnh báo nguy cơ, gói bảo vệ, điều hướng và kiểm tra ưu tiên riêng tư.",
         shotChipDark: "An toàn", shotChipLight: "An toàn", shotChipRoyal: "Gói", shotChipRobot: "Menu", shotChipObsidian: "Nguy hiểm", shotChipEmerald: "Phân tích",
-        shotDark: "Kết quả rõ ràng, yên tâm", shotLight: "Kết quả an toàn trong nháy mắt", shotRoyal: "Chọn gói và ngôn ngữ", shotRobot: "Mọi tính năng trong một menu", shotObsidian: "Phát hiện liên kết nguy hiểm", shotEmerald: "Phân tích mối đe dọa chi tiết"
+        shotDark: "Ví dụ kết quả với giao diện tối", shotLight: "Kết quả và bộ đếm với giao diện sáng", shotRoyal: "Màn hình kiểm tra với giao diện vàng", shotRobot: "Cảnh báo về liên kết nguy hiểm", shotObsidian: "Menu: gói, ngôn ngữ, lịch sử và cài đặt", shotEmerald: "Liên kết được đánh dấu và chi tiết phân tích"
       },
       th: {
         galleryTitle: "ดู AlertLinkGuard ทำงาน",
         gallerySubtitle: "ตัวอย่างสั้น ๆ ของผลลัพธ์ที่ปลอดภัย คำเตือนภัยคุกคาม แพ็กเกจ เมนู และการตรวจที่ให้ความสำคัญกับความเป็นส่วนตัว",
         shotChipDark: "ปลอดภัย", shotChipLight: "ปลอดภัย", shotChipRoyal: "แพ็กเกจ", shotChipRobot: "เมนู", shotChipObsidian: "อันตราย", shotChipEmerald: "วิเคราะห์",
-        shotDark: "ผลลัพธ์ชัดเจนและสบายใจ", shotLight: "เห็นผลปลอดภัยได้ในพริบตา", shotRoyal: "เลือกแพ็กเกจและภาษา", shotRobot: "ทุกฟังก์ชันในเมนูเดียว", shotObsidian: "ตรวจพบลิงก์อันตราย", shotEmerald: "วิเคราะห์ภัยคุกคามอย่างละเอียด"
+        shotDark: "ตัวอย่างผลลัพธ์ในธีมมืด", shotLight: "ผลลัพธ์และตัวนับในธีมสว่าง", shotRoyal: "หน้าจอตรวจสอบในธีมสีทอง", shotRobot: "คำเตือนเกี่ยวกับลิงก์อันตราย", shotObsidian: "เมนู: แพ็กเกจ ภาษา ประวัติ และการตั้งค่า", shotEmerald: "ลิงก์ที่ถูกทำเครื่องหมายและรายละเอียดการวิเคราะห์"
       },
       pl: {
         galleryTitle: "Zobacz AlertLinkGuard w działaniu",
         gallerySubtitle: "Krótkie podglądy bezpiecznych wyników, ostrzeżeń, planów, nawigacji i kontroli prywatności.",
         shotChipDark: "Bezpiecznie", shotChipLight: "Bezpiecznie", shotChipRoyal: "Plan", shotChipRobot: "Menu", shotChipObsidian: "Niebezpieczeństwo", shotChipEmerald: "Analiza",
-        shotDark: "Spokojny i czytelny wynik", shotLight: "Bezpieczny wynik na pierwszy rzut oka", shotRoyal: "Wybierz plan i język", shotRobot: "Wszystkie funkcje w jednym menu", shotObsidian: "Wykryto niebezpieczny link", shotEmerald: "Szczegółowa analiza zagrożenia"
+        shotDark: "Przykładowy wynik w ciemnym motywie", shotLight: "Wynik i liczniki w jasnym motywie", shotRoyal: "Ekran sprawdzania w złotym motywie", shotRobot: "Ostrzeżenie o niebezpiecznym linku", shotObsidian: "Menu: plan, język, historia i ustawienia", shotEmerald: "Oznaczony link i szczegóły analizy"
       },
       nl: {
         galleryTitle: "AlertLinkGuard in actie",
         gallerySubtitle: "Korte voorbeelden van veilige resultaten, waarschuwingen, plannen, navigatie en privacygerichte controles.",
         shotChipDark: "Veilig", shotChipLight: "Veilig", shotChipRoyal: "Plan", shotChipRobot: "Menu", shotChipObsidian: "Gevaar", shotChipEmerald: "Analyse",
-        shotDark: "Een rustig, duidelijk resultaat", shotLight: "Veilig resultaat in één oogopslag", shotRoyal: "Kies plan en taal", shotRobot: "Alle functies in één menu", shotObsidian: "Gevaarlijke link gevonden", shotEmerald: "Gedetailleerde dreigingsanalyse"
+        shotDark: "Voorbeeldresultaat in het donkere thema", shotLight: "Resultaat en tellers in het lichte thema", shotRoyal: "Controlescherm in het gouden thema", shotRobot: "Waarschuwing voor een gevaarlijke link", shotObsidian: "Menu: plan, taal, geschiedenis en instellingen", shotEmerald: "Gemarkeerde link en analysedetails"
       },
       sv: {
         galleryTitle: "Se AlertLinkGuard i aktion",
         gallerySubtitle: "Korta förhandsvisningar av säkra resultat, varningar, planer, navigering och integritetsfokuserade kontroller.",
         shotChipDark: "Säkert", shotChipLight: "Säkert", shotChipRoyal: "Plan", shotChipRobot: "Meny", shotChipObsidian: "Fara", shotChipEmerald: "Analys",
-        shotDark: "Ett lugnt och tydligt resultat", shotLight: "Säkert resultat på ett ögonblick", shotRoyal: "Välj plan och språk", shotRobot: "Alla funktioner i en meny", shotObsidian: "Farlig länk upptäckt", shotEmerald: "Detaljerad hotanalys"
+        shotDark: "Exempelresultat i mörkt tema", shotLight: "Resultat och räknare i ljust tema", shotRoyal: "Kontrollskärm i gyllene tema", shotRobot: "Varning för en farlig länk", shotObsidian: "Meny: plan, språk, historik och inställningar", shotEmerald: "Markerad länk och analysdetaljer"
       },
       no: {
         galleryTitle: "Se AlertLinkGuard i bruk",
         gallerySubtitle: "Korte forhåndsvisninger av trygge resultater, varsler, planer, navigasjon og personvernfokuserte kontroller.",
         shotChipDark: "Trygt", shotChipLight: "Trygt", shotChipRoyal: "Plan", shotChipRobot: "Meny", shotChipObsidian: "Fare", shotChipEmerald: "Analyse",
-        shotDark: "Et rolig og tydelig resultat", shotLight: "Trygt resultat på et øyeblikk", shotRoyal: "Velg plan og språk", shotRobot: "Alle funksjoner i én meny", shotObsidian: "Farlig lenke oppdaget", shotEmerald: "Detaljert trusselanalyse"
+        shotDark: "Eksempelresultat i mørkt tema", shotLight: "Resultat og tellere i lyst tema", shotRoyal: "Kontrollskjerm i gyllent tema", shotRobot: "Advarsel om en farlig lenke", shotObsidian: "Meny: plan, språk, historikk og innstillinger", shotEmerald: "Merket lenke og analysedetaljer"
       },
       da: {
         galleryTitle: "Se AlertLinkGuard i aktion",
         gallerySubtitle: "Korte forhåndsvisninger af sikre resultater, advarsler, planer, navigation og privatlivsfokuserede tjek.",
         shotChipDark: "Sikkert", shotChipLight: "Sikkert", shotChipRoyal: "Plan", shotChipRobot: "Menu", shotChipObsidian: "Fare", shotChipEmerald: "Analyse",
-        shotDark: "Et roligt og tydeligt resultat", shotLight: "Sikkert resultat på et øjeblik", shotRoyal: "Vælg plan og sprog", shotRobot: "Alle funktioner i én menu", shotObsidian: "Farligt link fundet", shotEmerald: "Detaljeret trusselsanalyse"
+        shotDark: "Eksempelresultat i mørkt tema", shotLight: "Resultat og tællere i lyst tema", shotRoyal: "Kontrolskærm i gyldent tema", shotRobot: "Advarsel om et farligt link", shotObsidian: "Menu: plan, sprog, historik og indstillinger", shotEmerald: "Markeret link og analysedetaljer"
       },
       cs: {
         galleryTitle: "Podívejte se na AlertLinkGuard v akci",
         gallerySubtitle: "Krátké ukázky bezpečných výsledků, varování, plánů, navigace a kontrol zaměřených na soukromí.",
         shotChipDark: "Bezpečné", shotChipLight: "Bezpečné", shotChipRoyal: "Plán", shotChipRobot: "Menu", shotChipObsidian: "Nebezpečí", shotChipEmerald: "Analýza",
-        shotDark: "Klidný a jasný výsledek", shotLight: "Bezpečný výsledek na první pohled", shotRoyal: "Vyberte plán a jazyk", shotRobot: "Všechny funkce v jednom menu", shotObsidian: "Nalezen nebezpečný odkaz", shotEmerald: "Podrobná analýza hrozeb"
+        shotDark: "Ukázkový výsledek v tmavém motivu", shotLight: "Výsledek a počítadla ve světlém motivu", shotRoyal: "Obrazovka kontroly ve zlatém motivu", shotRobot: "Varování před nebezpečným odkazem", shotObsidian: "Menu: plán, jazyk, historie a nastavení", shotEmerald: "Označený odkaz a podrobnosti analýzy"
       },
       ro: {
         galleryTitle: "Vezi AlertLinkGuard în acțiune",
         gallerySubtitle: "Previzualizări scurte ale rezultatelor sigure, alertelor, planurilor, navigării și verificărilor axate pe confidențialitate.",
         shotChipDark: "Sigur", shotChipLight: "Sigur", shotChipRoyal: "Plan", shotChipRobot: "Meniu", shotChipObsidian: "Pericol", shotChipEmerald: "Analiză",
-        shotDark: "Un rezultat clar și liniștitor", shotLight: "Rezultat sigur dintr-o privire", shotRoyal: "Alege planul și limba", shotRobot: "Toate funcțiile într-un singur meniu", shotObsidian: "Link periculos detectat", shotEmerald: "Analiză detaliată a amenințării"
+        shotDark: "Exemplu de rezultat în tema întunecată", shotLight: "Rezultat și contoare în tema deschisă", shotRoyal: "Ecran de verificare în tema aurie", shotRobot: "Avertizare despre un link periculos", shotObsidian: "Meniu: plan, limbă, istoric și setări", shotEmerald: "Link semnalat și detaliile analizei"
       },
       hu: {
         galleryTitle: "Nézd meg az AlertLinkGuardot működés közben",
         gallerySubtitle: "Rövid előnézetek biztonságos eredményekről, figyelmeztetésekről, csomagokról, navigációról és adatvédelmi ellenőrzésekről.",
         shotChipDark: "Biztonságos", shotChipLight: "Biztonságos", shotChipRoyal: "Csomag", shotChipRobot: "Menü", shotChipObsidian: "Veszély", shotChipEmerald: "Elemzés",
-        shotDark: "Nyugodt és érthető eredmény", shotLight: "Biztonságos eredmény egy pillantásra", shotRoyal: "Csomag és nyelv választása", shotRobot: "Minden funkció egy menüben", shotObsidian: "Veszélyes link található", shotEmerald: "Részletes fenyegetéselemzés"
+        shotDark: "Példaeredmény sötét témában", shotLight: "Eredmény és számlálók világos témában", shotRoyal: "Ellenőrző képernyő arany témában", shotRobot: "Figyelmeztetés veszélyes hivatkozásra", shotObsidian: "Menü: csomag, nyelv, előzmények és beállítások", shotEmerald: "Megjelölt hivatkozás és az elemzés részletei"
       },
       fa: {
         galleryTitle: "AlertLinkGuard را در عمل ببینید",
         gallerySubtitle: "پیش‌نمایش کوتاه نتیجه‌های امن، هشدارهای تهدید، طرح‌ها، ناوبری و بررسی‌های حریم‌خصوصی‌محور.",
         shotChipDark: "ایمن", shotChipLight: "ایمن", shotChipRoyal: "طرح", shotChipRobot: "منو", shotChipObsidian: "خطر", shotChipEmerald: "تحلیل",
-        shotDark: "نتیجه‌ای آرام و روشن", shotLight: "نتیجه امن در یک نگاه", shotRoyal: "انتخاب طرح و زبان", shotRobot: "همه امکانات در یک منو", shotObsidian: "لینک خطرناک شناسایی شد", shotEmerald: "تحلیل دقیق تهدید"
+        shotDark: "نمونهٔ نتیجه در پوستهٔ تیره", shotLight: "نتیجه و شمارنده‌ها در پوستهٔ روشن", shotRoyal: "صفحهٔ بررسی در پوستهٔ طلایی", shotRobot: "هشدار دربارهٔ پیوند خطرناک", shotObsidian: "منو: طرح، زبان، تاریخچه و تنظیمات", shotEmerald: "پیوند علامت‌گذاری‌شده و جزئیات تحلیل"
       },
       ms: {
         galleryTitle: "Lihat AlertLinkGuard beraksi",
         gallerySubtitle: "Pratonton ringkas keputusan selamat, amaran ancaman, pelan, navigasi dan semakan berfokuskan privasi.",
         shotChipDark: "Selamat", shotChipLight: "Selamat", shotChipRoyal: "Pelan", shotChipRobot: "Menu", shotChipObsidian: "Bahaya", shotChipEmerald: "Analisis",
-        shotDark: "Keputusan yang tenang dan jelas", shotLight: "Keputusan selamat sepintas lalu", shotRoyal: "Pilih pelan dan bahasa", shotRobot: "Semua fungsi dalam satu menu", shotObsidian: "Pautan berbahaya dikesan", shotEmerald: "Analisis ancaman terperinci"
+        shotDark: "Contoh keputusan dalam tema gelap", shotLight: "Keputusan dan pembilang dalam tema cerah", shotRoyal: "Skrin semakan dalam tema emas", shotRobot: "Amaran tentang pautan berbahaya", shotObsidian: "Menu: pelan, bahasa, sejarah dan tetapan", shotEmerald: "Pautan bertanda dan butiran analisis"
       }
     };
     Object.entries(GALLERY_COPY).forEach(([lang, values]) => {
@@ -5538,7 +5716,7 @@
       const normalized = raw.trim().toLowerCase();
       if (!normalized) return "en";
       if (APP_LANGS.includes(normalized)) return normalized;
-      const base = normalized.split("-")[0];
+      const base = normalized.split(/[-_]/)[0];
       return APP_LANGS.includes(base) ? base : "en";
     }
 
@@ -5571,7 +5749,15 @@
       setHref("donateCardFooterLink", STORE_LINKS.donate);
       setHref("donateCryptoDonateModalLink", STORE_LINKS.donateCrypto);
       setHref("donateCryptoSignupModalLink", STORE_LINKS.donateCryptoSignup);
-      setHref("privacyPolicyLink", STORE_LINKS.privacyPolicy);
+      applyPrivacyPolicyLink();
+    }
+
+    function applyPrivacyPolicyLink() {
+      // Keep local preview local, and carry the selected language to the
+      // policy. A delayed service-link refresh must not discard this choice.
+      const policy = new URL("./privacy-policy.html", window.location.href);
+      policy.searchParams.set("lang", normalizeLang(document.documentElement.lang));
+      setHref("privacyPolicyLink", policy.toString());
     }
 
     function syncStripeFallback() {
@@ -5661,9 +5847,307 @@
       }
     }
 
+    // Store prices have not been verified for every storefront. Do not publish
+    // stale fallback prices as a confirmed offer, or advertise obsolete limits.
+    // Fields: store price, period, free quota, local check, file analysis,
+    // PRO MAX inclusion, actual 3-second input delay, database coverage label.
+    const VERIFIED_PRODUCT_COPY = {
+      en: ["Price in store", "Monthly or annual subscription", "Up to 2 full checks per 24 hours, subject to availability", "Local symbol checks do not use cloud quota", "File analysis; extracted URLs use the check quota", "All PRO+ features", "Automatic checking starts 3 seconds after your last edit; a full check can take longer", "Online + offline"],
+      ru: ["Цена в магазине", "Месячная или годовая подписка", "До 2 полных проверок за 24 часа при доступности", "Локальная проверка символов без расхода облачной квоты", "Анализ файлов; найденные URL используют квоту проверок", "Все возможности PRO+", "Автопроверка начинается через 3 секунды после последнего изменения; полная проверка может занять больше времени", "Онлайн + офлайн"],
+      uk: ["Ціна в магазині", "Місячна або річна підписка", "До 2 повних перевірок за 24 години за доступності", "Локальна перевірка символів без витрат хмарної квоти", "Аналіз файлів; знайдені URL використовують квоту перевірок", "Усі можливості PRO+", "Автоперевірка починається через 3 секунди після останньої зміни; повна перевірка може тривати довше", "Онлайн + офлайн"],
+      bg: ["Цена в магазина", "Месечен или годишен абонамент", "До 2 пълни проверки за 24 часа при наличност", "Локалните проверки на символи не използват облачната квота", "Анализ на файлове; намерените URL използват квотата", "Всички функции на PRO+", "Автоматичната проверка започва 3 секунди след последната промяна; пълната проверка може да отнеме повече време", "Онлайн + офлайн"],
+      zh: ["价格以商店为准", "按月或按年订阅", "在服务可用时，每 24 小时最多 2 次完整检查", "本地字符检查不消耗云端额度", "分析文件；提取的 URL 使用检查额度", "包含 PRO+ 的全部功能", "最后一次编辑后 3 秒启动自动检查；完整检查可能需要更长时间", "在线 + 离线"],
+      es: ["Precio en la tienda", "Suscripción mensual o anual", "Hasta 2 comprobaciones completas cada 24 horas, según disponibilidad", "La revisión local de caracteres no usa cuota en la nube", "Análisis de archivos; las URL extraídas usan la cuota", "Todas las funciones de PRO+", "La revisión automática comienza 3 segundos después de la última edición; una revisión completa puede tardar más", "En línea + sin conexión"],
+      fr: ["Prix dans la boutique", "Abonnement mensuel ou annuel", "Jusqu’à 2 vérifications complètes par 24 heures, selon disponibilité", "L’analyse locale des caractères n’utilise pas le quota cloud", "Analyse de fichiers ; les URL extraites utilisent le quota", "Toutes les fonctions PRO+", "La vérification automatique démarre 3 secondes après la dernière modification ; une vérification complète peut durer plus longtemps", "En ligne + hors ligne"],
+      ar: ["السعر في المتجر", "اشتراك شهري أو سنوي", "حتى فحصين كاملين كل 24 ساعة حسب التوفر", "فحص الأحرف محليًا لا يستهلك الحصة السحابية", "تحليل الملفات؛ الروابط المستخرجة تستخدم حصة الفحص", "جميع ميزات PRO+", "يبدأ الفحص التلقائي بعد 3 ثوانٍ من آخر تعديل؛ قد يستغرق الفحص الكامل وقتًا أطول", "متصل + دون اتصال"],
+      pt: ["Preço na loja", "Assinatura mensal ou anual", "Até 2 verificações completas por 24 horas, conforme disponibilidade", "A análise local de caracteres não usa a quota na nuvem", "Análise de arquivos; URLs extraídas usam a quota", "Todas as funções PRO+", "A verificação automática começa 3 segundos após a última edição; uma verificação completa pode demorar mais", "Online + offline"],
+      de: ["Preis im Store", "Monats- oder Jahresabo", "Bis zu 2 vollständige Prüfungen pro 24 Stunden, je nach Verfügbarkeit", "Lokale Zeichenprüfungen verbrauchen kein Cloud-Kontingent", "Dateianalyse; extrahierte URLs verbrauchen Prüfkontingent", "Alle PRO+-Funktionen", "Die automatische Prüfung beginnt 3 Sekunden nach der letzten Eingabe; eine vollständige Prüfung kann länger dauern", "Online + offline"],
+      hi: ["स्टोर में कीमत", "मासिक या वार्षिक सदस्यता", "उपलब्धता के अनुसार हर 24 घंटे में 2 तक पूरी जाँच", "स्थानीय अक्षर जाँच में क्लाउड कोटा नहीं लगता", "फ़ाइल विश्लेषण; निकाले गए URL जाँच कोटा इस्तेमाल करते हैं", "PRO+ की सभी सुविधाएँ", "अंतिम बदलाव के 3 सेकंड बाद स्वचालित जाँच शुरू होती है; पूरी जाँच में अधिक समय लग सकता है", "ऑनलाइन + ऑफलाइन"],
+      ko: ["스토어에서 가격 확인", "월간 또는 연간 구독", "서비스 이용 가능 시 24시간마다 최대 2회 전체 검사", "로컬 문자 검사는 클라우드 할당량을 사용하지 않음", "파일 분석; 추출한 URL은 검사 할당량 사용", "모든 PRO+ 기능", "마지막 편집 후 3초 뒤 자동 검사가 시작됩니다. 전체 검사는 더 오래 걸릴 수 있습니다", "온라인 + 오프라인"],
+      ja: ["価格はストアで確認", "月額または年額サブスクリプション", "利用可能な場合、24時間ごとに最大2回の完全チェック", "ローカル文字チェックはクラウド枠を消費しません", "ファイル分析。抽出されたURLはチェック枠を使用", "PRO+の全機能", "最後の編集から3秒後に自動チェックが開始します。完全チェックはさらに時間がかかる場合があります", "オンライン + オフライン"],
+      it: ["Prezzo nello store", "Abbonamento mensile o annuale", "Fino a 2 controlli completi ogni 24 ore, secondo disponibilità", "Il controllo locale dei caratteri non usa la quota cloud", "Analisi dei file; gli URL estratti usano la quota", "Tutte le funzioni PRO+", "Il controllo automatico inizia 3 secondi dopo l’ultima modifica; un controllo completo può richiedere più tempo", "Online + offline"],
+      tr: ["Fiyat mağazada", "Aylık veya yıllık abonelik", "Kullanılabilirliğe bağlı olarak 24 saatte en fazla 2 tam kontrol", "Yerel karakter kontrolleri bulut kotasını kullanmaz", "Dosya analizi; çıkarılan URL’ler kontrol kotasını kullanır", "Tüm PRO+ özellikleri", "Otomatik kontrol son düzenlemeden 3 saniye sonra başlar; tam kontrol daha uzun sürebilir", "Çevrimiçi + çevrimdışı"],
+      id: ["Harga di toko", "Langganan bulanan atau tahunan", "Hingga 2 pemeriksaan lengkap per 24 jam, sesuai ketersediaan", "Pemeriksaan karakter lokal tidak menggunakan kuota cloud", "Analisis berkas; URL yang ditemukan menggunakan kuota", "Semua fitur PRO+", "Pemeriksaan otomatis dimulai 3 detik setelah perubahan terakhir; pemeriksaan lengkap dapat memerlukan waktu lebih lama", "Daring + luring"],
+      vi: ["Giá trong cửa hàng", "Đăng ký theo tháng hoặc năm", "Tối đa 2 lần kiểm tra đầy đủ mỗi 24 giờ, tùy khả năng cung cấp", "Kiểm tra ký tự cục bộ không dùng hạn mức đám mây", "Phân tích tệp; URL trích xuất dùng hạn mức kiểm tra", "Tất cả tính năng PRO+", "Tự động kiểm tra bắt đầu 3 giây sau chỉnh sửa cuối; kiểm tra đầy đủ có thể lâu hơn", "Trực tuyến + ngoại tuyến"],
+      th: ["ราคาในร้านค้า", "สมัครสมาชิกรายเดือนหรือรายปี", "ตรวจสอบเต็มรูปแบบได้สูงสุด 2 ครั้งต่อ 24 ชั่วโมงเมื่อบริการพร้อมใช้งาน", "ตรวจอักขระในเครื่องไม่ใช้โควตาคลาวด์", "วิเคราะห์ไฟล์; URL ที่พบใช้โควตาตรวจสอบ", "ทุกฟีเจอร์ของ PRO+", "เริ่มตรวจอัตโนมัติ 3 วินาทีหลังแก้ไขครั้งล่าสุด การตรวจเต็มรูปแบบอาจใช้เวลานานกว่า", "ออนไลน์ + ออฟไลน์"],
+      pl: ["Cena w sklepie", "Subskrypcja miesięczna lub roczna", "Do 2 pełnych kontroli na 24 godziny, zależnie od dostępności", "Lokalna kontrola znaków nie zużywa limitu chmurowego", "Analiza plików; wyodrębnione URL zużywają limit kontroli", "Wszystkie funkcje PRO+", "Automatyczna kontrola zaczyna się 3 sekundy po ostatniej zmianie; pełna kontrola może potrwać dłużej", "Online + offline"],
+      nl: ["Prijs in de winkel", "Maand- of jaarabonnement", "Tot 2 volledige controles per 24 uur, afhankelijk van beschikbaarheid", "Lokale tekencontrole gebruikt geen cloudtegoed", "Bestandsanalyse; gevonden URL’s gebruiken controletegoed", "Alle PRO+-functies", "Automatische controle start 3 seconden na de laatste wijziging; een volledige controle kan langer duren", "Online + offline"],
+      sv: ["Pris i butiken", "Månads- eller årsabonnemang", "Upp till 2 fullständiga kontroller per 24 timmar, beroende på tillgänglighet", "Lokal teckenkontroll använder inte molnkvoten", "Filanalys; hittade URL:er använder kontrollkvoten", "Alla PRO+-funktioner", "Automatisk kontroll startar 3 sekunder efter senaste ändringen; en fullständig kontroll kan ta längre tid", "Online + offline"],
+      no: ["Pris i butikken", "Måneds- eller årsabonnement", "Opptil 2 fullstendige kontroller per 24 timer, avhengig av tilgjengelighet", "Lokal tegnkontroll bruker ikke skykvoten", "Filanalyse; URL-er som finnes bruker kontrollkvoten", "Alle PRO+-funksjoner", "Automatisk kontroll starter 3 sekunder etter siste endring; en fullstendig kontroll kan ta lengre tid", "Online + offline"],
+      da: ["Pris i butikken", "Måneds- eller årsabonnement", "Op til 2 fulde kontroller pr. 24 timer, afhængigt af tilgængelighed", "Lokal tegnkontrol bruger ikke cloudkvoten", "Filanalyse; fundne URL’er bruger kontrolkvoten", "Alle PRO+-funktioner", "Automatisk kontrol starter 3 sekunder efter seneste ændring; en fuld kontrol kan tage længere tid", "Online + offline"],
+      cs: ["Cena v obchodě", "Měsíční nebo roční předplatné", "Až 2 úplné kontroly za 24 hodin podle dostupnosti", "Místní kontrola znaků nespotřebovává cloudovou kvótu", "Analýza souborů; nalezené URL využívají kvótu kontrol", "Všechny funkce PRO+", "Automatická kontrola začne 3 sekundy po poslední úpravě; úplná kontrola může trvat déle", "Online + offline"],
+      ro: ["Preț în magazin", "Abonament lunar sau anual", "Până la 2 verificări complete la 24 de ore, în funcție de disponibilitate", "Verificarea locală a caracterelor nu consumă cota cloud", "Analiza fișierelor; URL-urile extrase consumă cota", "Toate funcțiile PRO+", "Verificarea automată începe la 3 secunde după ultima editare; o verificare completă poate dura mai mult", "Online + offline"],
+      hu: ["Ár az áruházban", "Havi vagy éves előfizetés", "Legfeljebb 2 teljes ellenőrzés 24 óránként, elérhetőségtől függően", "A helyi karakterellenőrzés nem fogyaszt felhőkvótát", "Fájlelemzés; a kinyert URL-ek ellenőrzési kvótát használnak", "A PRO+ összes funkciója", "Az automatikus ellenőrzés 3 másodperccel az utolsó módosítás után indul; a teljes ellenőrzés tovább tarthat", "Online + offline"],
+      fa: ["قیمت در فروشگاه", "اشتراک ماهانه یا سالانه", "تا ۲ بررسی کامل در هر ۲۴ ساعت، بسته به دسترس‌پذیری", "بررسی محلی نویسه‌ها سهمیهٔ ابری را مصرف نمی‌کند", "تحلیل فایل؛ نشانی‌های استخراج‌شده از سهمیهٔ بررسی استفاده می‌کنند", "همهٔ قابلیت‌های PRO+", "بررسی خودکار ۳ ثانیه پس از آخرین ویرایش شروع می‌شود؛ بررسی کامل ممکن است بیشتر طول بکشد", "آنلاین + آفلاین"],
+      ms: ["Harga di kedai", "Langganan bulanan atau tahunan", "Sehingga 2 semakan penuh setiap 24 jam, tertakluk pada ketersediaan", "Semakan aksara setempat tidak menggunakan kuota awan", "Analisis fail; URL yang ditemui menggunakan kuota semakan", "Semua ciri PRO+", "Semakan automatik bermula 3 saat selepas suntingan terakhir; semakan penuh mungkin mengambil masa lebih lama", "Dalam talian + luar talian"]
+    };
+    // Owner-selected target is USD9.99, not yet confirmed in all live stores.
+    // Describe the repeatable consumable honestly without publishing a false
+    // worldwide price or promising payment support in an unverified store.
+    const MAX_TOPUP_COPY = {
+      en: "Optional packs of 10 additional checks, with repeat purchases where available. Price in store.",
+      ru: "Дополнительные пакеты по 10 проверок можно покупать повторно, если они доступны. Цена — в магазине.",
+      uk: "Додаткові пакети по 10 перевірок можна купувати повторно, якщо вони доступні. Ціна — у магазині.",
+      bg: "Допълнителни пакети от 10 проверки могат да се купуват многократно, когато са налични. Цената е в магазина.",
+      zh: "可选购每包 10 次额外检查，支持时可重复购买。价格以商店为准。",
+      es: "Paquetes opcionales de 10 comprobaciones adicionales, con compras repetidas donde estén disponibles. Precio en la tienda.",
+      fr: "Packs optionnels de 10 vérifications supplémentaires, achetables plusieurs fois lorsqu’ils sont disponibles. Prix dans la boutique.",
+      ar: "حزم اختيارية من 10 فحوصات إضافية، يمكن شراؤها مرارًا حيث تتوفر. السعر في المتجر.",
+      pt: "Pacotes opcionais de 10 verificações adicionais, com compras repetidas onde disponíveis. Preço na loja.",
+      de: "Optionale Pakete mit 10 zusätzlichen Prüfungen können bei Verfügbarkeit wiederholt gekauft werden. Preis im Store.",
+      hi: "10 अतिरिक्त जाँच वाले वैकल्पिक पैक उपलब्ध होने पर बार-बार खरीद सकते हैं। कीमत स्टोर में देखें।",
+      ko: "추가 검사 10회 팩은 제공되는 경우 반복 구매할 수 있습니다. 가격은 스토어에서 확인하세요.",
+      ja: "追加チェック10回のパックは、提供されている場合に繰り返し購入できます。価格はストアで確認できます。",
+      it: "Pacchetti opzionali di 10 controlli aggiuntivi, acquistabili più volte dove disponibili. Prezzo nello store.",
+      tr: "10 ek kontrol içeren isteğe bağlı paketler, sunulduğu yerlerde tekrar satın alınabilir. Fiyat mağazada.",
+      id: "Paket opsional berisi 10 pemeriksaan tambahan dapat dibeli berulang kali jika tersedia. Harga di toko.",
+      vi: "Gói tùy chọn gồm 10 lượt kiểm tra bổ sung có thể mua nhiều lần khi được cung cấp. Giá trong cửa hàng.",
+      th: "แพ็กเสริม 10 ครั้งสามารถซื้อซ้ำได้เมื่อมีให้บริการ ดูราคาในร้านค้า",
+      pl: "Opcjonalne pakiety 10 dodatkowych kontroli można kupować wielokrotnie, gdy są dostępne. Cena w sklepie.",
+      nl: "Optionele pakketten met 10 extra controles kunnen waar beschikbaar herhaaldelijk worden gekocht. Prijs in de winkel.",
+      sv: "Valfria paket med 10 extra kontroller kan köpas flera gånger där de finns tillgängliga. Pris i butiken.",
+      no: "Valgfrie pakker med 10 ekstra kontroller kan kjøpes flere ganger der de er tilgjengelige. Pris i butikken.",
+      da: "Valgfrie pakker med 10 ekstra kontroller kan købes flere gange, hvor de er tilgængelige. Pris i butikken.",
+      cs: "Volitelné balíčky 10 dodatečných kontrol lze opakovaně zakoupit, pokud jsou dostupné. Cena v obchodě.",
+      ro: "Pachetele opționale de 10 verificări suplimentare pot fi cumpărate repetat unde sunt disponibile. Preț în magazin.",
+      hu: "A 10 további ellenőrzést tartalmazó opcionális csomagok többször megvásárolhatók, ahol elérhetők. Ár az áruházban.",
+      fa: "بسته‌های اختیاری ۱۰ بررسی اضافه را در صورت دسترس‌پذیری می‌توان چند بار خرید. قیمت در فروشگاه است.",
+      ms: "Pakej pilihan 10 semakan tambahan boleh dibeli berulang kali jika tersedia. Harga di kedai."
+    };
+    // Catalog prices in US dollars, monthly / yearly, as set in
+    // src/utils/SubscriptionManager.js. The store shows the buyer's local price.
+    const CATALOG_USD_PRICES = {
+      Pro: ["$9.99", "$107.99"],
+      Plus: ["$19.99", "$215.99"],
+      Max: ["$39.99", "$431.99"]
+    };
+    // What sets the product apart, without describing how the checks work.
+    const ADVANTAGE_COPY = {
+      "en": [
+        "Several independent checks in a row, not a single opinion",
+        "AI is only one of the stages, and its answer is cross-checked",
+        "Built for one job: telling a genuine address from a fake one",
+        "An honest answer: when it cannot be sure, it says so instead of guessing",
+        "Private parts of your link stay on your phone"
+      ],
+      "ru": [
+        "Несколько независимых проверок подряд, а не одно мнение",
+        "ИИ — лишь один из этапов, и его ответ перепроверяется",
+        "Создано для одной задачи: отличить настоящий адрес от поддельного",
+        "Честный ответ: если уверенности нет, приложение так и скажет, а не станет гадать",
+        "Личные части ссылки остаются на вашем телефоне"
+      ],
+      "uk": [
+        "Кілька незалежних перевірок поспіль, а не одна думка",
+        "ШІ — лише один з етапів, і його відповідь перевіряється повторно",
+        "Створено для одного завдання: відрізнити справжню адресу від підробленої",
+        "Чесна відповідь: якщо певності немає, застосунок так і скаже, а не вгадуватиме",
+        "Особисті частини посилання залишаються на вашому телефоні"
+      ],
+      "bg": [
+        "Няколко независими проверки една след друга, а не едно мнение",
+        "ИИ е само един от етапите и отговорът му се проверява повторно",
+        "Създадено за една задача: да различи истинския адрес от фалшивия",
+        "Честен отговор: когато няма сигурност, приложението го казва, вместо да гадае",
+        "Личните части на връзката остават на телефона ви"
+      ],
+      "zh": [
+        "连续多项独立检查，而不是单一意见",
+        "AI 只是其中一个环节，其结论会被交叉核对",
+        "只为一件事而生：分辨真实地址与伪造地址",
+        "诚实的回答：无法确定时会直接说明，而不是猜测",
+        "链接中的私密部分保留在您的手机上"
+      ],
+      "es": [
+        "Varias comprobaciones independientes seguidas, no una sola opinión",
+        "La IA es solo una de las etapas y su respuesta se contrasta",
+        "Creada para una tarea: distinguir una dirección auténtica de una falsa",
+        "Una respuesta honesta: si no está segura, lo dice en lugar de adivinar",
+        "Las partes privadas de tu enlace se quedan en tu teléfono"
+      ],
+      "fr": [
+        "Plusieurs vérifications indépendantes à la suite, pas un seul avis",
+        "L’IA n’est qu’une des étapes, et sa réponse est recoupée",
+        "Conçue pour une seule tâche : distinguer une vraie adresse d’une fausse",
+        "Une réponse honnête : en cas de doute, elle le dit au lieu de deviner",
+        "Les parties privées de votre lien restent sur votre téléphone"
+      ],
+      "ar": [
+        "عدة فحوص مستقلة متتالية، لا رأي واحد",
+        "الذكاء الاصطناعي مجرد مرحلة واحدة، وإجابته تُراجَع",
+        "صُمم لمهمة واحدة: تمييز العنوان الحقيقي من المزيف",
+        "إجابة صادقة: عند عدم التأكد يقول ذلك بدل التخمين",
+        "الأجزاء الخاصة من رابطك تبقى على هاتفك"
+      ],
+      "pt": [
+        "Várias verificações independentes em sequência, não uma única opinião",
+        "A IA é apenas uma das etapas, e a resposta dela é conferida",
+        "Feito para uma tarefa: distinguir um endereço verdadeiro de um falso",
+        "Uma resposta honesta: quando não tem certeza, diz isso em vez de adivinhar",
+        "As partes privadas do seu link ficam no seu telefone"
+      ],
+      "de": [
+        "Mehrere unabhängige Prüfungen nacheinander statt einer einzelnen Einschätzung",
+        "KI ist nur eine der Stufen, und ihre Antwort wird gegengeprüft",
+        "Für eine Aufgabe gebaut: echte Adressen von gefälschten zu unterscheiden",
+        "Eine ehrliche Antwort: Ist sie nicht sicher, sagt sie es, statt zu raten",
+        "Private Teile Ihres Links bleiben auf Ihrem Telefon"
+      ],
+      "hi": [
+        "एक राय नहीं, बल्कि लगातार कई स्वतंत्र जाँचें",
+        "AI केवल एक चरण है, और उसके जवाब की दोबारा जाँच होती है",
+        "एक ही काम के लिए बना: असली पते को नकली से अलग पहचानना",
+        "ईमानदार जवाब: भरोसा न हो तो अनुमान लगाने के बजाय साफ़ बताता है",
+        "आपके लिंक के निजी हिस्से आपके फ़ोन पर ही रहते हैं"
+      ],
+      "ko": [
+        "하나의 의견이 아니라 여러 독립적인 검사를 차례로 수행",
+        "AI는 단계 중 하나일 뿐이며, 그 답은 교차 확인됩니다",
+        "한 가지 목적: 진짜 주소와 가짜 주소를 구별하는 것",
+        "정직한 답변: 확신이 없으면 추측하지 않고 그렇게 알려 줍니다",
+        "링크의 개인적인 부분은 휴대폰에 남습니다"
+      ],
+      "ja": [
+        "ひとつの意見ではなく、複数の独立したチェックを順に実施",
+        "AIは段階のひとつにすぎず、その回答は照合されます",
+        "目的はひとつ：本物のアドレスと偽物を見分けること",
+        "正直な回答：確信がないときは推測せず、そう伝えます",
+        "リンクの個人的な部分はお使いの端末に残ります"
+      ],
+      "it": [
+        "Più controlli indipendenti in sequenza, non un solo parere",
+        "L’IA è solo una delle fasi e la sua risposta viene verificata",
+        "Creata per un solo compito: distinguere un indirizzo autentico da uno falso",
+        "Una risposta onesta: se non è sicura, lo dice invece di tirare a indovinare",
+        "Le parti private del tuo link restano sul tuo telefono"
+      ],
+      "tr": [
+        "Tek bir görüş değil, art arda birkaç bağımsız kontrol",
+        "Yapay zekâ aşamalardan yalnızca biridir ve yanıtı çapraz kontrol edilir",
+        "Tek bir iş için tasarlandı: gerçek adresi sahtesinden ayırmak",
+        "Dürüst yanıt: emin değilse tahmin etmek yerine bunu söyler",
+        "Bağlantınızın özel kısımları telefonunuzda kalır"
+      ],
+      "id": [
+        "Beberapa pemeriksaan independen berurutan, bukan satu pendapat saja",
+        "AI hanya salah satu tahap, dan jawabannya diperiksa silang",
+        "Dibuat untuk satu tugas: membedakan alamat asli dari yang palsu",
+        "Jawaban jujur: jika tidak yakin, aplikasi mengatakannya, bukan menebak",
+        "Bagian pribadi tautan Anda tetap di ponsel Anda"
+      ],
+      "vi": [
+        "Nhiều bước kiểm tra độc lập liên tiếp, không chỉ một ý kiến",
+        "AI chỉ là một trong các bước, và câu trả lời của AI được kiểm tra chéo",
+        "Được tạo ra cho một việc: phân biệt địa chỉ thật với địa chỉ giả",
+        "Câu trả lời trung thực: khi không chắc chắn, ứng dụng nói rõ thay vì đoán",
+        "Phần riêng tư của liên kết vẫn nằm trên điện thoại của bạn"
+      ],
+      "th": [
+        "ตรวจสอบอิสระหลายขั้นตอนต่อเนื่องกัน ไม่ใช่ความเห็นเดียว",
+        "AI เป็นเพียงหนึ่งในขั้นตอน และคำตอบของ AI จะถูกตรวจทานซ้ำ",
+        "สร้างมาเพื่องานเดียว: แยกที่อยู่จริงออกจากที่อยู่ปลอม",
+        "คำตอบที่ตรงไปตรงมา: เมื่อไม่แน่ใจ แอปจะบอกตามจริงแทนการเดา",
+        "ส่วนที่เป็นส่วนตัวของลิงก์จะอยู่บนโทรศัพท์ของคุณ"
+      ],
+      "pl": [
+        "Kilka niezależnych kontroli z rzędu, a nie jedna opinia",
+        "AI to tylko jeden z etapów, a jej odpowiedź jest weryfikowana",
+        "Stworzona do jednego zadania: odróżnić prawdziwy adres od fałszywego",
+        "Uczciwa odpowiedź: gdy nie ma pewności, mówi o tym, zamiast zgadywać",
+        "Prywatne części linku zostają na Twoim telefonie"
+      ],
+      "nl": [
+        "Meerdere onafhankelijke controles achter elkaar, niet één mening",
+        "AI is slechts een van de stappen en het antwoord wordt nagecontroleerd",
+        "Gemaakt voor één taak: een echt adres van een vals onderscheiden",
+        "Een eerlijk antwoord: bij twijfel zegt de app dat, in plaats van te gokken",
+        "Privédelen van je link blijven op je telefoon"
+      ],
+      "sv": [
+        "Flera oberoende kontroller i rad, inte en enda bedömning",
+        "AI är bara ett av stegen, och dess svar dubbelkontrolleras",
+        "Byggd för en uppgift: att skilja en äkta adress från en falsk",
+        "Ett ärligt svar: när den inte är säker säger den det i stället för att gissa",
+        "Privata delar av din länk stannar på din telefon"
+      ],
+      "no": [
+        "Flere uavhengige kontroller etter hverandre, ikke én enkelt vurdering",
+        "KI er bare ett av trinnene, og svaret blir kryssjekket",
+        "Laget for én oppgave: å skille en ekte adresse fra en falsk",
+        "Et ærlig svar: når den ikke er sikker, sier den det i stedet for å gjette",
+        "Private deler av lenken blir på telefonen din"
+      ],
+      "da": [
+        "Flere uafhængige kontroller i træk, ikke én enkelt vurdering",
+        "AI er kun ét af trinene, og dens svar bliver krydstjekket",
+        "Bygget til én opgave: at skelne en ægte adresse fra en falsk",
+        "Et ærligt svar: når den ikke er sikker, siger den det i stedet for at gætte",
+        "Private dele af dit link bliver på din telefon"
+      ],
+      "cs": [
+        "Několik nezávislých kontrol za sebou, ne jediný názor",
+        "AI je jen jednou z fází a její odpověď se ověřuje",
+        "Vytvořeno pro jediný úkol: rozeznat pravou adresu od falešné",
+        "Poctivá odpověď: když si není jistá, řekne to a nehádá",
+        "Soukromé části odkazu zůstávají ve vašem telefonu"
+      ],
+      "ro": [
+        "Mai multe verificări independente la rând, nu o singură părere",
+        "IA este doar una dintre etape, iar răspunsul ei este verificat încrucișat",
+        "Creată pentru o singură sarcină: să deosebească o adresă reală de una falsă",
+        "Un răspuns cinstit: când nu este sigură, spune asta în loc să ghicească",
+        "Părțile private ale linkului rămân pe telefonul tău"
+      ],
+      "hu": [
+        "Több független ellenőrzés egymás után, nem egyetlen vélemény",
+        "Az MI csak az egyik lépés, és a válaszát újra ellenőrizzük",
+        "Egyetlen feladatra készült: megkülönböztetni a valódi címet a hamistól",
+        "Őszinte válasz: ha nem biztos, megmondja, és nem találgat",
+        "A link privát részei a telefonján maradnak"
+      ],
+      "fa": [
+        "چند بررسی مستقل پشت سر هم، نه فقط یک نظر",
+        "هوش مصنوعی تنها یکی از مراحل است و پاسخ آن دوباره سنجیده می‌شود",
+        "ساخته‌شده برای یک کار: تشخیص نشانی واقعی از جعلی",
+        "پاسخ صادقانه: اگر مطمئن نباشد، همین را می‌گوید و حدس نمی‌زند",
+        "بخش‌های خصوصی پیوند شما روی تلفنتان می‌ماند"
+      ],
+      "ms": [
+        "Beberapa semakan bebas berturut-turut, bukan satu pendapat sahaja",
+        "AI hanyalah salah satu peringkat, dan jawapannya disemak silang",
+        "Dibina untuk satu tugas: membezakan alamat tulen daripada yang palsu",
+        "Jawapan jujur: jika tidak pasti, ia memberitahu dan tidak meneka",
+        "Bahagian peribadi pautan anda kekal pada telefon anda"
+      ]
+    };
+    Object.entries(MAX_TOPUP_COPY).forEach(([lang, text]) => { COPY[lang].pricingMaxTopup = text; });
+    Object.entries(VERIFIED_PRODUCT_COPY).forEach(([lang, values]) => {
+      const dict = COPY[lang];
+      ["Pro", "Plus", "Max"].forEach((plan) => {
+        dict[`pricing${plan}Price`] = CATALOG_USD_PRICES[plan].join(" / ");
+        dict[`pricing${plan}Subprice`] = values[1];
+      });
+      ADVANTAGE_COPY[lang].forEach((text, index) => { dict[`adv${index + 1}`] = text; });
+      dict.pricingFreeSubprice = dict.pricingFreeFeature1 = values[2];
+      dict.pricingFreeFeature3 = values[3];
+      dict.pricingProFeature3 = values[4];
+      dict.pricingMaxFeature3 = values[5];
+      dict.factLabel1 = values[6];
+      dict.factValue3 = values[7];
+    });
+
+    // Final public claims take precedence over historical/generated copy.
+    // This static local asset makes every supported language use the same
+    // product policy; it never calls a paid API or a translation service.
+    APP_LANGS.forEach((lang) => {
+      Object.assign(COPY[lang], window.AlertLinkGuardProductCopy.getCopy(lang));
+    });
+
     function applyLang(lang) {
       const selectedLang = normalizeLang(lang);
       const dict = COPY[selectedLang] || COPY.en;
+
+      Object.assign(dict, window.AlertLinkGuardGallery?.getCopy(selectedLang) || {});
 
       const langSelect = document.getElementById("langSelect");
       if (langSelect) {
@@ -5702,11 +6186,19 @@
         if (value) node.setAttribute("aria-label", value);
       });
 
+      document.querySelectorAll("[data-i18n-alt]").forEach((node) => {
+        const key = node.getAttribute("data-i18n-alt");
+        const value = dict[key] || COPY.en[key];
+        if (value) node.setAttribute("alt", value);
+      });
+
       updateDonateModalCopy(selectedLang);
 
       const next = new URL(window.location.href);
       next.searchParams.set("lang", selectedLang);
       window.history.replaceState({}, "", next.toString());
+      applyPrivacyPolicyLink();
+      window.__alertLinkGuardGallery?.refreshCopy();
     }
 
     function updateStructuredData(lang, dict) {
@@ -5720,13 +6212,12 @@
         "@type": "SoftwareApplication",
         name: "AlertLinkGuard",
         applicationCategory: "SecurityApplication",
-        applicationSubCategory: "Phishing protection, suspicious link checker, QR code scanner, text comparison, document comparison, code editor",
-        operatingSystem: "iOS, Android, HarmonyOS",
+        applicationSubCategory: dict.f2,
+        operatingSystem: "iOS, Android",
         inLanguage: lang,
         description: dict.subtitle,
         url: baseUrl,
         image: LANDING_ICON_ABS,
-        softwareVersion: "3.2.0",
         sameAs,
         downloadUrl: [STORE_LINKS.appStore, STORE_LINKS.googlePlay, STORE_LINKS.appGallery].filter(Boolean),
         keywords: dict.keywords || COPY.en.keywords,
@@ -5734,7 +6225,7 @@
           "@type": "Offer",
           price: "0",
           priceCurrency: "USD",
-          description: "Free download with optional premium plans"
+          description: dict.pricingFreeDesc
         },
         featureList: [
           dict.f1,
@@ -5743,6 +6234,7 @@
           dict.f4,
           dict.f5 || COPY.en.f5,
           dict.f6 || COPY.en.f6,
+          dict.adv1, dict.adv2, dict.adv3, dict.adv4, dict.adv5,
           dict.factLabel1,
           dict.factLabel2,
           dict.factLabel3,
@@ -5767,17 +6259,17 @@
         potentialAction: [
           {
             "@type": "DonateAction",
-            name: "Stripe donation",
+            name: dict.donateCard,
             target: STORE_LINKS.donate
           },
           {
             "@type": "DonateAction",
-            name: "NovaPay / NOWPayments crypto donation",
+            name: dict.donateCryptoAria,
             target: STORE_LINKS.donateCrypto
           },
           {
             "@type": "RegisterAction",
-            name: "Create a Nova Payments wallet",
+            name: dict.donateCryptoSignup,
             target: STORE_LINKS.donateCryptoSignup
           }
         ].filter((item) => item.target)
@@ -5821,368 +6313,9 @@
     }
 
     function initGalleryCarousel() {
-      const track = document.getElementById("galleryTrack");
-      if (!track) return;
-
-      const sourceCards = Array.from(track.querySelectorAll(".shot-card"));
-      if (sourceCards.length === 0) return;
-
-      // Clone a complete set on both sides. When the visible card reaches a
-      // clone, we can move to the matching real card at the same visual
-      // position, so the carousel never appears to jump back to the start.
-      const cloneSet = (side) => sourceCards.map((sourceCard) => {
-        const clone = sourceCard.cloneNode(true);
-        clone.dataset.clone = side;
-        return clone;
+      window.AlertLinkGuardGallery?.init({
+        translate: (key) => COPY[document.documentElement.lang]?.[key] || COPY.en[key]
       });
-      const beforeClones = cloneSet("before");
-      const afterClones = cloneSet("after");
-      beforeClones.slice().reverse().forEach((clone) => track.insertBefore(clone, track.firstChild));
-      afterClones.forEach((clone) => track.appendChild(clone));
-
-      const cards = Array.from(track.querySelectorAll(".shot-card"));
-      const sourceCount = sourceCards.length;
-      const cloneCount = sourceCount;
-      const firstRealIndex = cloneCount;
-      const lastRealIndex = cloneCount + sourceCount - 1;
-      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      let activeIndex = firstRealIndex;
-      let autoTimer = null;
-      let resumeTimer = null;
-      let rafId = null;
-      let inertiaRafId = null;
-      let programmaticTargetIndex = null;
-      let dragState = null;
-      let suppressClickUntil = 0;
-      let lastPointerType = "mouse";
-      let lightboxIndex = 0;
-
-      const modulo = (value, size) => ((value % size) + size) % size;
-      const realIndexFor = (index) => modulo(index - cloneCount, sourceCount);
-      const loopIndexFor = (realIndex) => cloneCount + modulo(realIndex, sourceCount);
-
-      function positionGalleryControls() {
-        const controls = document.querySelector(".gallery-controls");
-        const carousel = document.querySelector(".gallery-carousel");
-        const visual = cards[firstRealIndex]?.querySelector(".shot-visual");
-        if (!controls || !carousel || !visual) return;
-        const carouselRect = carousel.getBoundingClientRect();
-        const visualRect = visual.getBoundingClientRect();
-        controls.style.top = `${visualRect.top - carouselRect.top + (visualRect.height / 2)}px`;
-      }
-
-      function updateActiveCard() {
-        const rect = track.getBoundingClientRect();
-        const centerX = rect.left + rect.width / 2;
-        let nearestIndex = firstRealIndex;
-        let nearestDistance = Number.POSITIVE_INFINITY;
-
-        cards.forEach((card, index) => {
-          const cardRect = card.getBoundingClientRect();
-          const cardCenter = cardRect.left + cardRect.width / 2;
-          const distance = Math.abs(cardCenter - centerX);
-          if (distance < nearestDistance) {
-            nearestDistance = distance;
-            nearestIndex = index;
-          }
-        });
-
-        activeIndex = nearestIndex;
-        const activeRealIndex = realIndexFor(nearestIndex);
-        cards.forEach((card, index) => {
-          card.classList.toggle("is-active", realIndexFor(index) === activeRealIndex);
-        });
-      }
-
-      function scrollToCard(index, behavior = "smooth") {
-        const target = cards[index];
-        if (!target) return;
-        const left = target.offsetLeft - (track.clientWidth - target.offsetWidth) / 2;
-        const nextLeft = Math.max(0, left);
-        if (behavior === "smooth") {
-          track.classList.add("is-programmatic");
-          programmaticTargetIndex = index;
-          animateScrollTo(nextLeft, 540, () => {
-            activeIndex = index;
-            programmaticTargetIndex = null;
-            updateActiveCard();
-            settleLoopEdges();
-            window.requestAnimationFrame(() => track.classList.remove("is-programmatic"));
-          });
-          return;
-        }
-        if (inertiaRafId) {
-          window.cancelAnimationFrame(inertiaRafId);
-          inertiaRafId = null;
-        }
-        programmaticTargetIndex = null;
-        track.scrollTo({ left: nextLeft, behavior: "auto" });
-        activeIndex = index;
-      }
-
-      function settleLoopEdges() {
-        if (activeIndex >= firstRealIndex && activeIndex <= lastRealIndex) return;
-        const equivalentIndex = loopIndexFor(realIndexFor(activeIndex));
-        activeIndex = equivalentIndex;
-        scrollToCard(equivalentIndex, "auto");
-        updateActiveCard();
-      }
-
-      function queueUpdate() {
-        if (rafId) return;
-        rafId = window.requestAnimationFrame(() => {
-          rafId = null;
-          if (programmaticTargetIndex === null) updateActiveCard();
-        });
-      }
-
-      function animateScrollTo(targetLeft, duration = 480, onComplete) {
-        if (inertiaRafId) window.cancelAnimationFrame(inertiaRafId);
-        const startLeft = track.scrollLeft;
-        const distance = targetLeft - startLeft;
-        if (Math.abs(distance) < 1) {
-          if (onComplete) onComplete();
-          return;
-        }
-        const startedAt = performance.now();
-        const easeOut = (value) => 1 - Math.pow(1 - value, 3);
-        const frame = (now) => {
-          const progress = Math.min(1, (now - startedAt) / duration);
-          track.scrollLeft = startLeft + (distance * easeOut(progress));
-          if (progress < 1) {
-            inertiaRafId = window.requestAnimationFrame(frame);
-            return;
-          }
-          inertiaRafId = null;
-          if (onComplete) onComplete();
-        };
-        inertiaRafId = window.requestAnimationFrame(frame);
-      }
-
-      function stopAuto() {
-        if (!autoTimer) return;
-        window.clearInterval(autoTimer);
-        autoTimer = null;
-      }
-
-      function startAuto() {
-        if (prefersReducedMotion || cards.length < 2) return;
-        stopAuto();
-        autoTimer = window.setInterval(() => {
-          // Advance into the matching after-clone instead of jumping to the
-          // first real card. The silent normalization after the motion keeps
-          // the visual sequence continuous forever.
-          activeIndex += 1;
-          scrollToCard(activeIndex, "smooth");
-        }, 3200);
-      }
-
-      function scheduleAutoResume() {
-        stopAuto();
-        if (resumeTimer) window.clearTimeout(resumeTimer);
-        if (prefersReducedMotion) return;
-        resumeTimer = window.setTimeout(() => {
-          resumeTimer = null;
-          startAuto();
-        }, 10000);
-      }
-
-      function pauseForInteraction() {
-        scheduleAutoResume();
-      }
-
-      function moveBy(delta) {
-        pauseForInteraction();
-        activeIndex += delta;
-        scrollToCard(activeIndex, "smooth");
-      }
-
-      function endDrag(event) {
-        if (!dragState || (event && event.pointerId !== dragState.pointerId)) return;
-        const completedDrag = dragState;
-        const wasTap = !completedDrag.moved && (lastPointerType === "touch" || lastPointerType === "pen");
-        const tappedCardIndex = completedDrag.cardIndex;
-        if (track.releasePointerCapture && track.hasPointerCapture?.(dragState.pointerId)) {
-          track.releasePointerCapture(dragState.pointerId);
-        }
-        if (completedDrag.moved) suppressClickUntil = Date.now() + 450;
-        dragState = null;
-        track.classList.remove("is-dragging");
-        if (completedDrag.moved) {
-          const velocity = Number(completedDrag.velocity) || 0;
-          const momentum = Math.max(-260, Math.min(260, -velocity * 260));
-          if (Math.abs(momentum) > 8) {
-            animateScrollTo(track.scrollLeft + momentum, 480, () => {
-              updateActiveCard();
-              scrollToCard(activeIndex, "smooth");
-              queueUpdate();
-            });
-          } else {
-            updateActiveCard();
-            scrollToCard(activeIndex, "smooth");
-            queueUpdate();
-          }
-        } else {
-          queueUpdate();
-        }
-        pauseForInteraction();
-        if (wasTap && Number.isInteger(tappedCardIndex)) openLightbox(tappedCardIndex);
-      }
-
-      function renderLightbox(index) {
-        const realIndex = modulo(index, sourceCount);
-        const sourceCard = sourceCards[realIndex];
-        const image = sourceCard?.querySelector(".shot-image");
-        const title = sourceCard?.querySelector(".shot-title")?.textContent?.trim() || "";
-        const lightboxImage = document.getElementById("galleryLightboxImage");
-        const lightboxCaption = document.getElementById("galleryLightboxCaption");
-        if (!image || !lightboxImage || !lightboxCaption) return;
-        lightboxImage.src = image.currentSrc || image.src;
-        lightboxImage.alt = title;
-        lightboxCaption.textContent = title;
-        lightboxIndex = realIndex;
-      }
-
-      function openLightbox(index) {
-        const lightbox = document.getElementById("galleryLightbox");
-        if (!lightbox) return;
-        renderLightbox(index);
-        lightbox.classList.add("open");
-        lightbox.setAttribute("aria-hidden", "false");
-        document.body.classList.add("lightbox-open");
-        pauseForInteraction();
-        document.getElementById("galleryLightboxClose")?.focus();
-      }
-
-      function closeLightbox() {
-        const lightbox = document.getElementById("galleryLightbox");
-        if (!lightbox) return;
-        lightbox.classList.remove("open");
-        lightbox.setAttribute("aria-hidden", "true");
-        document.body.classList.remove("lightbox-open");
-      }
-
-      function moveLightbox(delta) {
-        renderLightbox(lightboxIndex + delta);
-      }
-
-      // Keep a tiny public bridge for the inline fallback on image links. It
-      // guarantees that a tap still opens the viewer in embedded/mobile
-      // browsers that synthesize link clicks without pointer details.
-      window.__alertLinkGuardGallery = {
-        openFromElement(element) {
-          openLightbox(Number(element?.dataset?.galleryIndex || 0));
-          return false;
-        }
-      };
-
-      track.tabIndex = 0;
-      track.addEventListener("scroll", queueUpdate, { passive: true });
-      track.addEventListener("keydown", (event) => {
-        if (event.key === "ArrowLeft") {
-          event.preventDefault();
-          moveBy(-1);
-        } else if (event.key === "ArrowRight") {
-          event.preventDefault();
-          moveBy(1);
-        }
-      });
-      track.addEventListener("pointerdown", (event) => {
-        if (event.pointerType === "mouse" && event.button !== 0) return;
-        lastPointerType = event.pointerType || "mouse";
-        if (inertiaRafId) {
-          window.cancelAnimationFrame(inertiaRafId);
-          inertiaRafId = null;
-        }
-        track.classList.remove("is-programmatic");
-        programmaticTargetIndex = null;
-        pauseForInteraction();
-        const card = event.target.closest?.(".shot-card");
-        dragState = {
-          pointerId: event.pointerId,
-          startX: event.clientX,
-          startScrollLeft: track.scrollLeft,
-          moved: false,
-          cardIndex: card ? realIndexFor(cards.indexOf(card)) : null,
-          lastX: event.clientX,
-          lastTime: performance.now(),
-          velocity: 0
-        };
-        track.classList.add("is-dragging");
-        // Keep native mouse clicks targeted at the image button. Touch and
-        // pen input still use pointer capture so a horizontal swipe can leave
-        // the card without losing the drag gesture.
-        if (event.pointerType !== "mouse") track.setPointerCapture?.(event.pointerId);
-      });
-      track.addEventListener("pointermove", (event) => {
-        if (!dragState || event.pointerId !== dragState.pointerId) return;
-        const delta = event.clientX - dragState.startX;
-        const now = performance.now();
-        const elapsed = Math.max(1, now - dragState.lastTime);
-        const instantVelocity = (event.clientX - dragState.lastX) / elapsed;
-        dragState.velocity = (dragState.velocity * 0.72) + (instantVelocity * 0.28);
-        dragState.lastX = event.clientX;
-        dragState.lastTime = now;
-        if (Math.abs(delta) > 6) dragState.moved = true;
-        if (dragState.moved) {
-          event.preventDefault();
-          track.scrollLeft = dragState.startScrollLeft - delta;
-        }
-      }, { passive: false });
-      track.addEventListener("pointerup", endDrag);
-      track.addEventListener("pointercancel", endDrag);
-      track.addEventListener("lostpointercapture", () => endDrag());
-      window.addEventListener("resize", () => {
-        queueUpdate();
-        positionGalleryControls();
-      });
-
-      cards.forEach((card, index) => {
-        const link = card.querySelector(".shot-link");
-        link?.addEventListener("click", (event) => {
-          event.preventDefault();
-          event.stopPropagation();
-          openLightbox(realIndexFor(index));
-        });
-        card.addEventListener("click", (event) => {
-          if (Date.now() < suppressClickUntil) return;
-          pauseForInteraction();
-          activeIndex = index;
-          scrollToCard(index, "smooth");
-          queueUpdate();
-        });
-        link?.addEventListener("dblclick", (event) => {
-          event.preventDefault();
-          event.stopPropagation();
-          openLightbox(realIndexFor(index));
-        });
-        card.addEventListener("dblclick", (event) => {
-          if (event.target.closest?.(".shot-link")) return;
-          event.preventDefault();
-          openLightbox(realIndexFor(index));
-        });
-      });
-
-      document.getElementById("galleryPrev")?.addEventListener("click", () => moveBy(-1));
-      document.getElementById("galleryNext")?.addEventListener("click", () => moveBy(1));
-      document.getElementById("galleryLightboxPrev")?.addEventListener("click", () => moveLightbox(-1));
-      document.getElementById("galleryLightboxNext")?.addEventListener("click", () => moveLightbox(1));
-      document.getElementById("galleryLightboxClose")?.addEventListener("click", closeLightbox);
-      document.getElementById("galleryLightbox")?.addEventListener("click", (event) => {
-        if (event.target.id === "galleryLightbox") closeLightbox();
-      });
-      document.addEventListener("keydown", (event) => {
-        const lightbox = document.getElementById("galleryLightbox");
-        if (!lightbox?.classList.contains("open")) return;
-        if (event.key === "Escape") closeLightbox();
-        if (event.key === "ArrowLeft") moveLightbox(-1);
-        if (event.key === "ArrowRight") moveLightbox(1);
-      });
-
-      scrollToCard(firstRealIndex, "auto");
-      positionGalleryControls();
-      updateActiveCard();
-      startAuto();
     }
 
     function initGalleryImageFallbacks() {
@@ -6202,8 +6335,10 @@
       buildLangSelector(selected);
       applyLang(selected);
       applyStoreLinks();
-      await applyRemoteServiceLinks();
-      applyStoreLinks();
+      // Local UI must work even when the remote link configuration is slow.
+      initGalleryImageFallbacks();
+      initGalleryCarousel();
+      applyRemoteServiceLinks().then(applyStoreLinks);
 
       const donateModal = document.getElementById("donateModal");
       const donateModalClose = document.getElementById("donateModalClose");
@@ -6224,8 +6359,6 @@
       syncStripeFallback();
       window.setTimeout(syncStripeFallback, 1200);
       window.setTimeout(syncStripeFallback, 3000);
-      initGalleryImageFallbacks();
-      initGalleryCarousel();
       if (window.location.hash === "#support") {
         const scrollToSupport = () => {
           document.getElementById("support")?.scrollIntoView({ block: "start", behavior: "auto" });

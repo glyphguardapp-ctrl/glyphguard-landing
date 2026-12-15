@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-08-16T16:34:12.859Z",
+  "schemaVersion": 2,
+  "complete": true,
+  "generatedAt": "2026-12-15T14:55:01.944Z",
   "requiredEntries": [
     {
       "source": "landing/github-pages/index.html",
       "destination": "index.html"
+    },
+    {
+      "source": "landing/github-pages/gallery.js",
+      "destination": "gallery.js"
+    },
+    {
+      "source": "landing/github-pages/product-copy.js",
+      "destination": "product-copy.js"
+    },
+    {
+      "source": "landing/github-pages/privacy-copy.js",
+      "destination": "privacy-copy.js"
+    },
+    {
+      "source": "landing/github-pages/privacy.js",
+      "destination": "privacy.js"
     },
     {
       "source": "privacy-policy.html",
@@ -36,32 +54,158 @@
     {
       "source": "landing/store-buttons-en.html",
       "destination": "store-buttons-en.html"
+    },
+    {
+      "source": "landing/github-pages/gallery/dark-theme-4k.png",
+      "destination": "gallery/dark-theme-4k.png"
+    },
+    {
+      "source": "landing/github-pages/gallery/light-theme-4k.png",
+      "destination": "gallery/light-theme-4k.png"
+    },
+    {
+      "source": "landing/github-pages/gallery/royal-gold-4k.png",
+      "destination": "gallery/royal-gold-4k.png"
+    },
+    {
+      "source": "landing/github-pages/gallery/robot-buddy-4k.png",
+      "destination": "gallery/robot-buddy-4k.png"
+    },
+    {
+      "source": "landing/github-pages/gallery/obsidian-titan-4k.png",
+      "destination": "gallery/obsidian-titan-4k.png"
+    },
+    {
+      "source": "landing/github-pages/gallery/emerald-vault-4k.png",
+      "destination": "gallery/emerald-vault-4k.png"
     }
   ],
   "optionalEntries": [
     {
-      "relativePath": "landing/github-pages/gallery/dark-theme-4k.png",
+      "relativePath": "landing/github-pages/CNAME",
       "status": "copied"
+    }
+  ],
+  "files": [
+    {
+      "source": "landing/github-pages/index.html",
+      "destination": "index.html",
+      "bytes": 413467,
+      "sha256": "92493c65f882e599678e1c2a0edf1cfc6c5197fdb412c1307a06b30d302aae76"
     },
     {
-      "relativePath": "landing/github-pages/gallery/light-theme-4k.png",
-      "status": "copied"
+      "source": "landing/github-pages/gallery.js",
+      "destination": "gallery.js",
+      "bytes": 37920,
+      "sha256": "a493dac81e6c2a863d6698438760eab7e156c6ba8ca5b57d66f571f5a4008161"
     },
     {
-      "relativePath": "landing/github-pages/gallery/royal-gold-4k.png",
-      "status": "copied"
+      "source": "landing/github-pages/product-copy.js",
+      "destination": "product-copy.js",
+      "bytes": 73579,
+      "sha256": "7f0cfc5471f3c1162dfa7cdc774bee8afe7d1972c4b7f6f08dfcd3cd189ce4b6"
     },
     {
-      "relativePath": "landing/github-pages/gallery/robot-buddy-4k.png",
-      "status": "copied"
+      "source": "landing/github-pages/privacy-copy.js",
+      "destination": "privacy-copy.js",
+      "bytes": 411045,
+      "sha256": "e090505e598a9b80d3b0bcd0ce5271f39be126648a6041c32f0e318ba931c933"
     },
     {
-      "relativePath": "landing/github-pages/gallery/obsidian-titan-4k.png",
-      "status": "copied"
+      "source": "landing/github-pages/privacy.js",
+      "destination": "privacy.js",
+      "bytes": 12160,
+      "sha256": "0f79e76b0511bf9a998edf38cfcbb4f107555de8781942e43b96604488844714"
     },
     {
-      "relativePath": "landing/github-pages/gallery/emerald-vault-4k.png",
-      "status": "copied"
+      "source": "privacy-policy.html",
+      "destination": "privacy-policy.html",
+      "bytes": 20497,
+      "sha256": "1d7c413cf9d8be7d288591c1b0b061d4daf6f112ea7af758b846b9a41761fdf2"
+    },
+    {
+      "source": "adaptive-icon.png",
+      "destination": "adaptive-icon.png",
+      "bytes": 379048,
+      "sha256": "9d8dafd874acc82455e6fe965537ee069faf7439acf724c153f72ea04e0d6173"
+    },
+    {
+      "source": "bg-1024.png",
+      "destination": "bg-1024.png",
+      "bytes": 403278,
+      "sha256": "1599dbaee5789eeac42ebcfd673a603ca3d432d5d4ed278d89c14eb2c17eb62f"
+    },
+    {
+      "source": "landing/github-pages/fon_1024x1024.png",
+      "destination": "fon_1024x1024.png",
+      "bytes": 1568601,
+      "sha256": "21410efa63d2879f3430a3c921e4a1a9149c510d73fe82d2b4c641a3367440d1"
+    },
+    {
+      "source": "icon-512.png",
+      "destination": "icon-512.png",
+      "bytes": 379048,
+      "sha256": "9d8dafd874acc82455e6fe965537ee069faf7439acf724c153f72ea04e0d6173"
+    },
+    {
+      "source": "icon.png",
+      "destination": "icon.png",
+      "bytes": 379048,
+      "sha256": "9d8dafd874acc82455e6fe965537ee069faf7439acf724c153f72ea04e0d6173"
+    },
+    {
+      "source": "landing/store-buttons.html",
+      "destination": "store-buttons.html",
+      "bytes": 4957,
+      "sha256": "4386a225dc086460ab09c8e6780f03e509f61e2cb4be13b0598663679a39f4b8"
+    },
+    {
+      "source": "landing/store-buttons-en.html",
+      "destination": "store-buttons-en.html",
+      "bytes": 4504,
+      "sha256": "fcce0e7117c74a54ab87ade42fb8bb16612191db1b2eb0dadce7fec05f73f789"
+    },
+    {
+      "source": "landing/github-pages/gallery/dark-theme-4k.png",
+      "destination": "gallery/dark-theme-4k.png",
+      "bytes": 672037,
+      "sha256": "7715fc8614dfe3c13ed5ca8179c5ecb7e5b56b386b0f9a3c8576e938bac07633"
+    },
+    {
+      "source": "landing/github-pages/gallery/light-theme-4k.png",
+      "destination": "gallery/light-theme-4k.png",
+      "bytes": 607684,
+      "sha256": "7ebc6ddbcf84450e13a148201a55ac1ebe786219ae2aae2f88d00df8a338201a"
+    },
+    {
+      "source": "landing/github-pages/gallery/royal-gold-4k.png",
+      "destination": "gallery/royal-gold-4k.png",
+      "bytes": 664449,
+      "sha256": "31f287fd967b66d228f0601bf129bc10ae84ca80f9202c7eaa441beaf3abf710"
+    },
+    {
+      "source": "landing/github-pages/gallery/robot-buddy-4k.png",
+      "destination": "gallery/robot-buddy-4k.png",
+      "bytes": 657582,
+      "sha256": "77711b8dd4399e3fc32e35f4f52a6844113984b93ba4ff0124e91826b553a534"
+    },
+    {
+      "source": "landing/github-pages/gallery/obsidian-titan-4k.png",
+      "destination": "gallery/obsidian-titan-4k.png",
+      "bytes": 606830,
+      "sha256": "a18734dff00467102b63b29c055bfcba2010009db8d06994d59cc688e8a4ff9c"
+    },
+    {
+      "source": "landing/github-pages/gallery/emerald-vault-4k.png",
+      "destination": "gallery/emerald-vault-4k.png",
+      "bytes": 975186,
+      "sha256": "8714d04e12a920a3b7bd81179e5e55213ad54b63695519e0757f4c7358dfdeed"
+    },
+    {
+      "source": "landing/github-pages/CNAME",
+      "destination": "CNAME",
+      "bytes": 19,
+      "sha256": "56c14489a715f6bf4ce8a85b77d13c252f7156fe72208aca7661fe738b1e8219"
     }
   ]
 }
