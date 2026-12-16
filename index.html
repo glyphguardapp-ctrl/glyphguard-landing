@@ -1710,6 +1710,9 @@
     // No store has the app yet. While this is true every store button is shown
     // as "coming soon" and opens nothing; set it to false on release day.
     const STORES_COMING_SOON = true;
+    // Card donations stay hidden until the owner confirms they may be accepted.
+    // A link delivered by the remote config does not bring the button back.
+    const CARD_DONATIONS_ENABLED = false;
     const STORE_BUTTON_IDS = ["appStoreLink", "googlePlayLink", "appGalleryLink", "xiaomiStoreLink", "galaxyStoreLink"];
     const STORE_SOON_LABEL = {
       en: "Soon", ru: "Скоро", uk: "Незабаром", bg: "Скоро", zh: "即将推出", es: "Próximamente",
@@ -5843,8 +5846,8 @@
       setHref("appGalleryLink", STORE_LINKS.appGallery);
       setHref("xiaomiStoreLink", STORE_LINKS.xiaomiStore);
       setHref("galaxyStoreLink", STORE_LINKS.galaxyStore);
-      setHref("donateCardLink", STORE_LINKS.donate);
-      setHref("donateCardFooterLink", STORE_LINKS.donate);
+      setHref("donateCardLink", CARD_DONATIONS_ENABLED ? STORE_LINKS.donate : "");
+      setHref("donateCardFooterLink", CARD_DONATIONS_ENABLED ? STORE_LINKS.donate : "");
       setHref("donateCryptoDonateModalLink", STORE_LINKS.donateCrypto);
       setHref("donateCryptoSignupModalLink", STORE_LINKS.donateCryptoSignup);
       applyPrivacyPolicyLink();
