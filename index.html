@@ -233,15 +233,11 @@
     }
 
     .stores {
-      display: flex;
-      flex-wrap: nowrap;
-      justify-content: flex-start;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
       gap: 12px;
       margin-top: 26px;
       text-align: left;
-      overflow-x: auto;
-      padding-bottom: 6px;
-      scrollbar-width: none;
     }
 
     .stores::-webkit-scrollbar { display: none; }
@@ -258,9 +254,9 @@
       font-weight: 700;
       letter-spacing: 0.01em;
       transition: transform 0.16s ease, box-shadow 0.16s ease, opacity 0.16s ease;
-      flex: 0 0 auto;
-      min-width: 176px;
-      white-space: nowrap;
+      min-width: 0;
+      min-height: 50px;
+      box-sizing: border-box;
     }
 
     .store-link:hover {
@@ -297,19 +293,40 @@
 
     .store-name {
       font-size: 14px;
-      line-height: 1;
+      line-height: 1.2;
+      min-width: 0;
+      white-space: normal;
+      overflow-wrap: break-word;
     }
 
     .store-appstore { background: linear-gradient(145deg, #0f1116, #070809); }
     .store-google { background: linear-gradient(145deg, #3f8cff, #1f5ec4); }
     .store-gallery { background: linear-gradient(145deg, #d81f45, #971232); }
+    .store-xiaomi { background: linear-gradient(145deg, #ff7a1a, #d9520a); }
+    .store-samsung { background: linear-gradient(145deg, #2a4fd6, #142a8c); }
 
-    @media (min-width: 780px) {
-      .stores {
-        justify-content: center;
-        overflow: visible;
-      }
+    /* Not released yet: the store is named, but there is nothing to open. */
+    .store-link.soon {
+      pointer-events: none;
+      cursor: default;
+      justify-content: flex-start;
     }
+    .store-link.soon .store-soon { margin-inline-start: auto; flex: 0 0 auto; }
+    .store-link.soon .store-icon,
+    .store-link.soon .store-name { opacity: 0.78; }
+    .store-soon {
+      font-size: 11px;
+      font-weight: 800;
+      line-height: 1;
+      padding: 5px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92);
+      color: #10131a;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .store-soon[hidden] { display: none; }
+
 
     .hint {
       display: none;
@@ -1241,17 +1258,6 @@
         padding: 18px 16px 34px;
       }
 
-      .stores {
-        flex-wrap: wrap;
-        justify-content: center;
-        overflow: visible;
-      }
-
-      .store-link {
-        flex: 1 1 150px;
-        min-width: 150px;
-        max-width: 220px;
-      }
 
       .pricing-grid {
         grid-template-columns: repeat(1, minmax(0, 1fr));
@@ -1346,6 +1352,7 @@
             </svg>
           </span>
           <span class="store-name">App Store</span>
+          <span class="store-soon" data-store-soon hidden></span>
         </a>
         <a class="store-link store-google" id="googlePlayLink" href="#" target="_blank" rel="noopener noreferrer">
           <span class="store-icon" aria-hidden="true">
@@ -1357,15 +1364,34 @@
             </svg>
           </span>
           <span class="store-name">Google Play</span>
+          <span class="store-soon" data-store-soon hidden></span>
         </a>
         <a class="store-link store-gallery" id="appGalleryLink" href="#" target="_blank" rel="noopener noreferrer">
           <span class="store-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
-              <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
-              <path d="M8 8l4 8 4-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M3.67 6.14S1.82 7.91 1.72 9.78v.35c.08 1.51 1.22 2.4 1.22 2.4 1.83 1.79 6.26 4.04 7.3 4.55 0 0 .06.03.1-.01l.02-.04v-.04C7.52 10.8 3.67 6.14 3.67 6.14zM9.65 18.6c-.02-.08-.1-.08-.1-.08l-7.38.26c.8 1.43 2.15 2.53 3.56 2.2.96-.25 3.16-1.78 3.88-2.3.06-.05.04-.09.04-.09zm.08-.78C6.49 15.63.21 12.28.21 12.28c-.15.46-.2.9-.21 1.3v.07c0 1.07.4 1.82.4 1.82.8 1.69 2.34 2.2 2.34 2.2.7.3 1.4.31 1.4.31.12.02 4.4 0 5.54 0 .05 0 .08-.05.08-.05v-.06c0-.03-.03-.05-.03-.05zM9.06 3.19a3.42 3.42 0 00-2.57 3.15v.41c.03.6.16 1.05.16 1.05.66 2.9 3.86 7.65 4.55 8.65.05.05.1.03.1.03a.1.1 0 00.06-.1c1.06-10.6-1.11-13.42-1.11-13.42-.32.02-1.19.23-1.19.23zm8.299 2.27s-.49-1.8-2.44-2.28c0 0-.57-.14-1.17-.22 0 0-2.18 2.81-1.12 13.43.01.07.06.08.06.08.07.03.1-.03.1-.03.72-1.03 3.9-5.76 4.55-8.64 0 0 .36-1.4.02-2.34zm-2.92 13.07s-.07 0-.09.05c0 0-.01.07.03.1.7.51 2.85 2 3.88 2.3 0 0 .16.05.43.06h.14c.69-.02 1.9-.37 3-2.26l-7.4-.25zm7.83-8.41c.14-2.06-1.94-3.97-1.94-3.98 0 0-3.85 4.66-6.67 10.8 0 0-.03.08.02.13l.04.01h.06c1.06-.53 5.46-2.77 7.28-4.54 0 0 1.15-.93 1.21-2.42zm1.52 2.14s-6.28 3.37-9.52 5.55c0 0-.05.04-.03.11 0 0 .03.06.07.06 1.16 0 5.56 0 5.67-.02 0 0 .57-.02 1.27-.29 0 0 1.56-.5 2.37-2.27 0 0 .73-1.45.17-3.14z"/>
             </svg>
           </span>
           <span class="store-name">Huawei AppGallery</span>
+          <span class="store-soon" data-store-soon hidden></span>
+        </a>
+        <a class="store-link store-xiaomi" id="xiaomiStoreLink" href="#" target="_blank" rel="noopener noreferrer">
+          <span class="store-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+              <path d="M12 0C8.016 0 4.756.255 2.493 2.516.23 4.776 0 8.033 0 12.012c0 3.98.23 7.235 2.494 9.497C4.757 23.77 8.017 24 12 24c3.983 0 7.243-.23 9.506-2.491C23.77 19.247 24 15.99 24 12.012c0-3.984-.233-7.243-2.502-9.504C19.234.252 15.978 0 12 0zM4.906 7.405h5.624c1.47 0 3.007.068 3.764.827.746.746.827 2.233.83 3.676v4.54a.15.15 0 0 1-.152.147h-1.947a.15.15 0 0 1-.152-.148V11.83c-.002-.806-.048-1.634-.464-2.051-.358-.36-1.026-.441-1.72-.458H7.158a.15.15 0 0 0-.151.147v6.98a.15.15 0 0 1-.152.148H4.906a.15.15 0 0 1-.15-.148V7.554a.15.15 0 0 1 .15-.149zm12.131 0h1.949a.15.15 0 0 1 .15.15v8.892a.15.15 0 0 1-.15.148h-1.949a.15.15 0 0 1-.151-.148V7.554a.15.15 0 0 1 .151-.149zM8.92 10.948h2.046c.083 0 .15.066.15.147v5.352a.15.15 0 0 1-.15.148H8.92a.15.15 0 0 1-.152-.148v-5.352a.15.15 0 0 1 .152-.147Z"/>
+            </svg>
+          </span>
+          <span class="store-name">Xiaomi GetApps</span>
+          <span class="store-soon" data-store-soon hidden></span>
+        </a>
+        <a class="store-link store-samsung" id="galaxyStoreLink" href="#" target="_blank" rel="noopener noreferrer">
+          <span class="store-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+              <path d="M19.8166 10.2808l.0459 2.6934h-.023l-.7793-2.6934h-1.2837v3.3925h.8481l-.0458-2.785h.023l.8366 2.785h1.2264v-3.3925zm-16.149 0l-.6418 3.427h.9284l.4699-3.1175h.0229l.4585 3.1174h.9169l-.6304-3.4269zm5.1805 0l-.424 2.6132h-.023l-.424-2.6132H6.5788l-.0688 3.427h.8596l.023-3.0832h.0114l.573 3.0831h.8711l.5731-3.083h.023l.0228 3.083h.8596l-.0802-3.4269zm-7.2664 2.4527c.0343.0802.0229.1949.0114.2522-.0229.1146-.1031.2292-.3324.2292-.2177 0-.3438-.126-.3438-.3095v-.3323H0v.2636c0 .7679.6074.9971 1.2493.9971.6189 0 1.1346-.2178 1.2149-.7794.0458-.298.0114-.4928 0-.5616-.1605-.722-1.467-.9283-1.5588-1.3295-.0114-.0688-.0114-.1375 0-.1834.023-.1146.1032-.2292.3095-.2292.2063 0 .321.126.321.3095v.2063h.8595v-.2407c0-.745-.6762-.8596-1.1576-.8596-.6074 0-1.1117.2063-1.2034.7564-.023.149-.0344.2866.0114.4585.1376.7106 1.364.9169 1.5358 1.3524m11.152 0c.0343.0803.0228.1834.0114.2522-.023.1146-.1032.2292-.3324.2292-.2178 0-.3438-.126-.3438-.3095v-.3323h-.917v.2636c0 .7564.596.9857 1.2379.9857.6189 0 1.1232-.2063 1.2034-.7794.0459-.298.0115-.4814 0-.5616-.1375-.7106-1.4327-.9284-1.5243-1.318-.0115-.0688-.0115-.1376 0-.1835.0229-.1146.1031-.2292.3094-.2292.1948 0 .321.126.321.3095v.2063h.848v-.2407c0-.745-.6647-.8596-1.146-.8596-.6075 0-1.1004.1948-1.192.7564-.023.149-.023.2866.0114.4585.1376.7106 1.341.9054 1.513 1.3524m2.8882.4585c.2407 0 .3094-.1605.3323-.2522.0115-.0343.0115-.0917.0115-.126v-2.533h.871v2.4642c0 .0688 0 .1948-.0114.2292-.0573.6419-.5616.8482-1.192.8482-.6303 0-1.1346-.2063-1.192-.8482 0-.0344-.0114-.1604-.0114-.2292v-2.4642h.871v2.533c0 .0458 0 .0916.0115.126 0 .0917.0688.2522.3095.2522m7.1518-.0344c.2522 0 .3324-.1605.3553-.2522.0115-.0343.0115-.0917.0115-.126v-.4929h-.3553v-.5043H24v.917c0 .0687 0 .1145-.0115.2292-.0573.6303-.596.8481-1.2034.8481-.6075 0-1.1461-.2178-1.2034-.8481-.0115-.1147-.0115-.1605-.0115-.2293v-1.444c0-.0574.0115-.172.0115-.2293.0802-.6419.596-.8482 1.2034-.8482s1.1347.2063 1.2034.8482c.0115.1031.0115.2292.0115.2292v.1146h-.8596v-.1948s0-.0803-.0115-.1261c-.0114-.0802-.0802-.2521-.3438-.2521-.2521 0-.321.1604-.3438.2521-.0115.0458-.0115.1032-.0115.1605v1.5702c0 .0458 0 .0916.0115.126 0 .0917.0917.2522.3323.2522"/>
+            </svg>
+          </span>
+          <span class="store-name">Samsung Galaxy Store</span>
+          <span class="store-soon" data-store-soon hidden></span>
         </a>
       </div>
       <div class="hint" data-i18n="storeHint"></div>
@@ -1668,6 +1694,8 @@
       appStore: "https://apps.apple.com/app/alertlinkguard/id6760777059",
       googlePlay: "https://play.google.com/store/apps/details?id=com.glyphguard.offline",
       appGallery: "",
+      xiaomiStore: "",
+      galaxyStore: "",
       donate: "https://buy.stripe.com/cNibJ2gzv0fJabJbRp0Jq00",
       donateCrypto: "https://nowpayments.io/donation/glyphguard",
       donateCryptoSignup: "https://account.nowpayments.io/create-account?link_id=2260973027",
@@ -1675,6 +1703,41 @@
       donateCryptoLabel: "NovaPay",
       privacyPolicy: "https://alertlinkguard.com/privacy-policy.html"
     };
+    // No store has the app yet. While this is true every store button is shown
+    // as "coming soon" and opens nothing; set it to false on release day.
+    const STORES_COMING_SOON = true;
+    const STORE_BUTTON_IDS = ["appStoreLink", "googlePlayLink", "appGalleryLink", "xiaomiStoreLink", "galaxyStoreLink"];
+    const STORE_SOON_LABEL = {
+      en: "Soon", ru: "Скоро", uk: "Незабаром", bg: "Скоро", zh: "即将推出", es: "Próximamente",
+      fr: "Bientôt", ar: "قريبًا", pt: "Em breve", de: "Demnächst", hi: "जल्द आ रहा है", ko: "출시 예정",
+      ja: "近日公開", it: "In arrivo", tr: "Yakında", id: "Segera", vi: "Sắp ra mắt", th: "เร็ว ๆ นี้",
+      pl: "Wkrótce", nl: "Binnenkort", sv: "Kommer snart", no: "Kommer snart", da: "Kommer snart",
+      cs: "Již brzy", ro: "În curând", hu: "Hamarosan", fa: "به‌زودی", ms: "Akan datang"
+    };
+    let storeSoonLang = "en";
+    function applyStoresComingSoon(lang) {
+      if (lang) storeSoonLang = lang;
+      const label = STORE_SOON_LABEL[storeSoonLang] || STORE_SOON_LABEL.en;
+      for (const id of STORE_BUTTON_IDS) {
+        const node = document.getElementById(id);
+        if (!node) continue;
+        const badge = node.querySelector("[data-store-soon]");
+        if (!STORES_COMING_SOON) {
+          node.classList.remove("soon");
+          if (badge) badge.hidden = true;
+          continue;
+        }
+        node.style.display = "";
+        node.classList.remove("disabled");
+        node.classList.add("soon");
+        node.removeAttribute("href");
+        node.removeAttribute("target");
+        node.setAttribute("role", "img");
+        const name = node.querySelector(".store-name")?.textContent || "";
+        node.setAttribute("aria-label", `${name} — ${label}`);
+        if (badge) { badge.textContent = label; badge.hidden = false; }
+      }
+    }
     const SERVICE_LINKS_CONFIG_URL = "https://glyphguard-threat-lookup.glyphguard-app.workers.dev/public/service-links";
     // These links are brand/legal anchors. Do not let a stale remote override
     // resurrect a legacy App Store slug or an external privacy document.
@@ -1756,7 +1819,7 @@
       pricingPlusBadge: "Best value",
       pricingPlusPlan: "PRO+",
       pricingPlusPrice: "$19.99 / mo",
-      pricingPlusSubprice: "$215.99 / year",
+      pricingPlusSubprice: "$214.99 / year",
       pricingPlusDesc: "The main launch plan for active users who check links every day.",
       pricingPlusFeature1: "Up to 15 full checks / day",
       pricingPlusFeature2: "Unlimited QR and clipboard insert",
@@ -1764,7 +1827,7 @@
       pricingMaxBadge: "For teams",
       pricingMaxPlan: "PRO MAX",
       pricingMaxPrice: "$39.99 / mo",
-      pricingMaxSubprice: "$431.99 / year",
+      pricingMaxSubprice: "$429.99 / year",
       pricingMaxDesc: "For power users and small teams that need a wider daily reserve.",
       pricingMaxFeature1: "Up to 30 full checks / day",
       pricingMaxFeature2: "Unlimited QR and clipboard insert",
@@ -1859,7 +1922,7 @@
         pricingPlusBadge: "Лучший баланс",
         pricingPlusPlan: "PRO+",
         pricingPlusPrice: "$19.99 / мес",
-        pricingPlusSubprice: "$215.99 / год",
+        pricingPlusSubprice: "$214.99 / год",
         pricingPlusDesc: "Главный тариф на запуск: для тех, кто проверяет ссылки каждый день.",
         pricingPlusFeature1: "До 15 полных проверок в день",
         pricingPlusFeature2: "Безлимитная вставка QR и буфера",
@@ -1867,7 +1930,7 @@
         pricingMaxBadge: "Для команды",
         pricingMaxPlan: "PRO MAX",
         pricingMaxPrice: "$39.99 / мес",
-        pricingMaxSubprice: "$431.99 / год",
+        pricingMaxSubprice: "$429.99 / год",
         pricingMaxDesc: "Для power users и небольших команд, которым нужен большой дневной запас.",
         pricingMaxFeature1: "До 30 полных проверок в день",
         pricingMaxFeature2: "Безлимитная вставка QR и буфера",
@@ -2708,9 +2771,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Ежедневно создаются тысячи фишинговых сайтов с подменой символов. Мошенники используют невидимые символы в ссылках, крипто-адресах и документах. AlertLinkGuard — ваш постоянный щит: проверяйте каждую ссылку перед тем, как нажать.",
                 "storeHint": "Уверенность до открытия ссылки",
                 "whyTitle": "Выберите уровень защиты",
@@ -2809,9 +2872,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Щодня створюються тисячі фішингових сайтів із підміною символів. Шахраї використовують невидимі символи в посиланнях, крипто-адресах і документах. AlertLinkGuard — ваш постійний щит: перевіряйте кожне посилання перед тим, як натиснути.",
                 "storeHint": "Впевненість перед відкриттям посилання",
                 "whyTitle": "Оберіть рівень захисту",
@@ -2910,9 +2973,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Хиляди фишинг сайтове със замяна на символи се създават ежедневно. Измамниците използват невидими символи в линкове, крипто адреси и документи. AlertLinkGuard е вашият постоянен щит: проверете всеки линк преди кликване.",
                 "storeHint": "Увереност преди отваряне на линк",
                 "whyTitle": "Изберете ниво на защита",
@@ -3011,9 +3074,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "每天都会出现数千个利用字符替换的钓鱼网站。骗子会在链接、加密地址和文档里使用不可见字符。AlertLinkGuard 是你的持续护盾：点击前先检查每一个链接。",
                 "storeHint": "打开链接前先确认安全",
                 "whyTitle": "选择保护级别",
@@ -3112,9 +3175,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Se crean miles de sitios de phishing con sustitución de caracteres diariamente. Los estafadores usan caracteres invisibles en enlaces, direcciones cripto y documentos. AlertLinkGuard es tu escudo constante: verifica cada enlace antes de hacer clic.",
                 "storeHint": "Confianza antes de abrir un enlace",
                 "whyTitle": "Elige tu nivel de protección",
@@ -3213,9 +3276,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Des milliers de sites de phishing avec substitution sont créés quotidiennement. Les escrocs utilisent des caractères invisibles dans les liens, adresses crypto et documents. AlertLinkGuard est votre bouclier constant: vérifiez chaque lien avant de cliquer.",
                 "storeHint": "Confiance avant d’ouvrir un lien",
                 "whyTitle": "Choisissez votre niveau de protection",
@@ -3314,9 +3377,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "يتم إنشاء آلاف مواقع التصيد باستبدال الأحرف يوميًا. يستخدم المحتالون أحرفًا غير مرئية في الروابط وعناوين العملات الرقمية والمستندات. AlertLinkGuard هو درعك الدائم: افحص كل رابط قبل الضغط.",
                 "storeHint": "ثقة قبل فتح الرابط",
                 "whyTitle": "اختر مستوى الحماية",
@@ -3415,9 +3478,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Milhares de sites de phishing com substituição de caracteres são criados diariamente. Golpistas usam caracteres invisíveis em links, endereços cripto e documentos. AlertLinkGuard é seu escudo constante: verifique cada link antes de clicar.",
                 "storeHint": "Confiança antes de abrir um link",
                 "whyTitle": "Escolha seu nível de proteção",
@@ -3516,9 +3579,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Täglich werden Tausende Phishing-Websites mit Zeichenersetzung erstellt. Betrüger verwenden unsichtbare Zeichen in Links, Krypto-Adressen und Dokumenten. AlertLinkGuard ist Ihr ständiger Schild: prüfen Sie jeden Link, bevor Sie klicken.",
                 "storeHint": "Sicherheit vor dem Öffnen eines Links",
                 "whyTitle": "Wählen Sie Ihr Schutzniveau",
@@ -3617,9 +3680,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "हर दिन अक्षर-प्रतिस्थापन वाले हजारों फ़िशिंग साइट बनते हैं। ठग लिंक, क्रिप्टो पते और दस्तावेज़ों में अदृश्य अक्षर इस्तेमाल करते हैं। AlertLinkGuard आपकी स्थायी ढाल है: क्लिक करने से पहले हर लिंक जाँचें।",
                 "storeHint": "लिंक खोलने से पहले भरोसा",
                 "whyTitle": "अपना सुरक्षा स्तर चुनें",
@@ -3718,9 +3781,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "문자 치환을 사용하는 피싱 사이트가 매일 수천 개씩 만들어집니다. 사기범은 링크, 암호화폐 주소, 문서에 보이지 않는 문자를 사용합니다. AlertLinkGuard는 항상 당신을 지켜줍니다: 클릭 전 모든 링크를 확인하세요.",
                 "storeHint": "링크를 열기 전 확신",
                 "whyTitle": "보호 수준 선택",
@@ -3819,9 +3882,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "文字置換を使ったフィッシングサイトは毎日何千件も作られています。詐欺師はリンク、暗号資産アドレス、文書に見えない文字を使います。AlertLinkGuardは常時あなたを守ります。クリック前に必ずリンクを確認しましょう。",
                 "storeHint": "リンクを開く前に安心を",
                 "whyTitle": "保護レベルを選択",
@@ -3920,9 +3983,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Migliaia di siti phishing con sostituzione caratteri vengono creati ogni giorno. I truffatori usano caratteri invisibili in link, indirizzi crypto e documenti. AlertLinkGuard è il tuo scudo costante: verifica ogni link prima di cliccare.",
                 "storeHint": "Sicurezza prima di aprire un link",
                 "whyTitle": "Scegli il livello di protezione",
@@ -4021,9 +4084,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Karakter değişimi kullanan binlerce oltalama sitesi her gün oluşturuluyor. Dolandırıcılar bağlantılarda, kripto adreslerinde ve belgelerde görünmez karakterler kullanıyor. AlertLinkGuard sizin sürekli kalkanınız: tıklamadan önce her bağlantıyı kontrol edin.",
                 "storeHint": "Bağlantıyı açmadan önce güven",
                 "whyTitle": "Koruma seviyeni seç",
@@ -4122,9 +4185,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Ribuan situs phishing dengan substitusi karakter dibuat setiap hari. Penipu menggunakan karakter tak terlihat di tautan, alamat kripto, dan dokumen. AlertLinkGuard adalah perisai Anda: periksa setiap tautan sebelum mengklik.",
                 "storeHint": "Yakin sebelum membuka tautan",
                 "whyTitle": "Pilih tingkat perlindungan",
@@ -4223,9 +4286,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Hàng nghìn trang lừa đảo với sự thay thế ký tự được tạo ra mỗi ngày. Kẻ lừa dùng ký tự vô hình trong liên kết, địa chỉ crypto và tài liệu. AlertLinkGuard là lá chắn thường trực: kiểm tra mọi liên kết trước khi nhấp.",
                 "storeHint": "Tự tin trước khi mở liên kết",
                 "whyTitle": "Chọn mức bảo vệ",
@@ -4324,9 +4387,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "เว็บไซต์ฟิชชิ่งที่มีการสลับอักษรถูกสร้างขึ้นหลายพันแห่งทุกวัน มิจฉาชีพใช้อักษรที่มองไม่เห็นในลิงก์ ที่อยู่คริปโต และเอกสาร AlertLinkGuard เป็นโล่ห์ของคุณ: ตรวจสอบทุกลิงก์ก่อนคลิก",
                 "storeHint": "มั่นใจก่อนเปิดลิงก์",
                 "whyTitle": "เลือกระดับการป้องกัน",
@@ -4425,9 +4488,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Codziennie powstają tysiące stron phishingowych z podmianą znaków. Oszuści używają niewidocznych znaków w linkach, adresach krypto i dokumentach. AlertLinkGuard to Twoja stała tarcza: sprawdzaj każdy link przed kliknięciem.",
                 "storeHint": "Pewność przed otwarciem linku",
                 "whyTitle": "Wybierz poziom ochrony",
@@ -4526,9 +4589,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Dagelijks worden duizenden phishingsites met tekenvervanging gemaakt. Oplichters gebruiken onzichtbare tekens in links, crypto-adressen en documenten. AlertLinkGuard is je constante schild: controleer elke link vóór je klikt.",
                 "storeHint": "Zekerheid voordat je een link opent",
                 "whyTitle": "Kies je beschermingsniveau",
@@ -4627,9 +4690,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Tusentals phishing-sidor med teckenbyte skapas varje dag. Bedragare använder osynliga tecken i länkar, kryptoadresser och dokument. AlertLinkGuard är ditt ständiga skydd: kontrollera varje länk innan du klickar.",
                 "storeHint": "Trygghet innan du öppnar en länk",
                 "whyTitle": "Välj skyddsnivå",
@@ -4728,9 +4791,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Tusenvis av phishing-nettsteder med tegnbytte opprettes hver dag. Svindlere bruker usynlige tegn i lenker, kryptoadresser og dokumenter. AlertLinkGuard er ditt faste skjold: sjekk hver lenke før du klikker.",
                 "storeHint": "Trygghet før du åpner en lenke",
                 "whyTitle": "Velg beskyttelsesnivå",
@@ -4829,9 +4892,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Tusindvis af phishing-sider med tegnudskiftning oprettes hver dag. Svindlere bruger usynlige tegn i links, kryptoadresser og dokumenter. AlertLinkGuard er dit faste skjold: tjek hvert link før du klikker.",
                 "storeHint": "Tryghed før du åbner et link",
                 "whyTitle": "Vælg beskyttelsesniveau",
@@ -4930,9 +4993,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Každý den vznikají tisíce phishingových stránek se záměnou znaků. Podvodníci používají neviditelné znaky v odkazech, krypto adresách a dokumentech. AlertLinkGuard je váš stálý štít: zkontrolujte každý odkaz, než na něj kliknete.",
                 "storeHint": "Jistota před otevřením odkazu",
                 "whyTitle": "Vyberte úroveň ochrany",
@@ -5031,9 +5094,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Mii de site-uri de phishing cu substituire de caractere sunt create zilnic. Escrocii folosesc caractere invizibile în linkuri, adrese cripto și documente. AlertLinkGuard este scutul tău constant: verifică fiecare link înainte să dai clic.",
                 "storeHint": "Încredere înainte de a deschide un link",
                 "whyTitle": "Alege nivelul de protecție",
@@ -5132,9 +5195,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Naponta több ezer adathalász oldal jön létre karaktercserével. A csalók láthatatlan karaktereket használnak linkekben, kriptocímekben és dokumentumokban. A AlertLinkGuard az állandó pajzsod: ellenőrizz minden linket kattintás előtt.",
                 "storeHint": "Biztonság link megnyitása előtt",
                 "whyTitle": "Válassz védelmi szintet",
@@ -5233,9 +5296,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "هزاران سایت فیشینگ با جایگزینی کاراکتر روزانه ساخته می‌شوند. کلاهبرداران از کاراکترهای نامرئی در لینک‌ها، آدرس‌های کریپتو و اسناد استفاده می‌کنند. AlertLinkGuard سپر دائمی شماست: هر لینک را قبل از کلیک بررسی کنید.",
                 "storeHint": "اطمینان پیش از باز کردن لینک",
                 "whyTitle": "سطح حفاظت را انتخاب کنید",
@@ -5334,9 +5397,9 @@
                 "pricingProPrice": "$9.99 / mo",
                 "pricingProSubprice": "$107.99 / year",
                 "pricingPlusPrice": "$19.99 / mo",
-                "pricingPlusSubprice": "$215.99 / year",
+                "pricingPlusSubprice": "$214.99 / year",
                 "pricingMaxPrice": "$39.99 / mo",
-                "pricingMaxSubprice": "$431.99 / year",
+                "pricingMaxSubprice": "$429.99 / year",
                 "subtitle": "Beribu-ribu laman phishing dengan penggantian aksara dicipta setiap hari. Penipu menggunakan aksara tidak kelihatan dalam pautan, alamat kripto dan dokumen. AlertLinkGuard adalah perisai anda: semak setiap pautan sebelum klik.",
                 "storeHint": "Yakin sebelum membuka pautan",
                 "whyTitle": "Pilih tahap perlindungan",
@@ -5774,11 +5837,14 @@
       setHref("appStoreLink", STORE_LINKS.appStore);
       setHref("googlePlayLink", STORE_LINKS.googlePlay);
       setHref("appGalleryLink", STORE_LINKS.appGallery);
+      setHref("xiaomiStoreLink", STORE_LINKS.xiaomiStore);
+      setHref("galaxyStoreLink", STORE_LINKS.galaxyStore);
       setHref("donateCardLink", STORE_LINKS.donate);
       setHref("donateCardFooterLink", STORE_LINKS.donate);
       setHref("donateCryptoDonateModalLink", STORE_LINKS.donateCrypto);
       setHref("donateCryptoSignupModalLink", STORE_LINKS.donateCryptoSignup);
       applyPrivacyPolicyLink();
+      applyStoresComingSoon();
     }
 
     function applyPrivacyPolicyLink() {
@@ -5947,8 +6013,8 @@
     // src/utils/SubscriptionManager.js. The store shows the buyer's local price.
     const CATALOG_USD_PRICES = {
       Pro: ["$9.99", "$107.99"],
-      Plus: ["$19.99", "$215.99"],
-      Max: ["$39.99", "$431.99"]
+      Plus: ["$19.99", "$214.99"],
+      Max: ["$39.99", "$429.99"]
     };
     // What sets the product apart, without describing how the checks work.
     const ADVANTAGE_COPY = {
@@ -6202,6 +6268,7 @@
     function applyLang(lang) {
       const selectedLang = normalizeLang(lang);
       const dict = COPY[selectedLang] || COPY.en;
+      applyStoresComingSoon(selectedLang);
 
       Object.assign(dict, window.AlertLinkGuardGallery?.getCopy(selectedLang) || {});
 
@@ -6262,7 +6329,8 @@
       const faqSchema = document.getElementById("faqSchema");
       const supportSchema = document.getElementById("supportSchema");
       const baseUrl = new URL("./", window.location.href).toString();
-      const sameAs = [STORE_LINKS.appStore, STORE_LINKS.googlePlay, STORE_LINKS.appGallery].filter(Boolean);
+      // Search engines must not be told the app can be downloaded before it can.
+      const sameAs = STORES_COMING_SOON ? [] : [STORE_LINKS.appStore, STORE_LINKS.googlePlay, STORE_LINKS.appGallery].filter(Boolean);
       const softwareData = {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
@@ -6276,7 +6344,7 @@
         url: baseUrl,
         image: LANDING_ICON_ABS,
         sameAs,
-        downloadUrl: [STORE_LINKS.appStore, STORE_LINKS.googlePlay, STORE_LINKS.appGallery].filter(Boolean),
+        downloadUrl: STORES_COMING_SOON ? [] : [STORE_LINKS.appStore, STORE_LINKS.googlePlay, STORE_LINKS.appGallery].filter(Boolean),
         keywords: dict.keywords || COPY.en.keywords,
         offers: {
           "@type": "Offer",
