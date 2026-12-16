@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "complete": true,
-  "generatedAt": "2026-12-16T15:07:06.283Z",
+  "generatedAt": "2026-12-16T15:34:38.494Z",
   "requiredEntries": [
     {
       "source": "landing/github-pages/index.html",
@@ -91,7 +91,7 @@
       "source": "landing/github-pages/index.html",
       "destination": "index.html",
       "bytes": 435611,
-      "sha256": "f600cd3f21db272f48a6cc50c651f3280de674ccd2f029578f66b5af652723df"
+      "sha256": "0999c7d5d144cc6062d8fbf6cf99f42c1ff0664cad0f3120fe1a3d5a2f2259b8"
     },
     {
       "source": "landing/github-pages/gallery.js",
