@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "complete": true,
-  "generatedAt": "2026-12-16T15:39:42.975Z",
+  "generatedAt": "2026-12-16T15:50:47.425Z",
   "requiredEntries": [
     {
       "source": "landing/github-pages/index.html",
@@ -48,6 +48,18 @@
       "destination": "icon.png"
     },
     {
+      "source": "landing/github-pages/site-icon-512.png",
+      "destination": "site-icon-512.png"
+    },
+    {
+      "source": "landing/github-pages/site-icon-192.png",
+      "destination": "site-icon-192.png"
+    },
+    {
+      "source": "landing/github-pages/site-icon-48.png",
+      "destination": "site-icon-48.png"
+    },
+    {
       "source": "landing/store-buttons.html",
       "destination": "store-buttons.html"
     },
@@ -90,8 +102,8 @@
     {
       "source": "landing/github-pages/index.html",
       "destination": "index.html",
-      "bytes": 436370,
-      "sha256": "77184c0a87ee2bf83bc80819e6c872fd27e25e159d0321b8ecd3518cd19d6f1d"
+      "bytes": 436633,
+      "sha256": "0a3de6e5d77e749198b6afcff7c3f1e3843049642fec94202d1f7a6c1f62cba6"
     },
     {
       "source": "landing/github-pages/gallery.js",
@@ -152,6 +164,24 @@
       "destination": "icon.png",
       "bytes": 379048,
       "sha256": "9d8dafd874acc82455e6fe965537ee069faf7439acf724c153f72ea04e0d6173"
+    },
+    {
+      "source": "landing/github-pages/site-icon-512.png",
+      "destination": "site-icon-512.png",
+      "bytes": 361088,
+      "sha256": "aab91c68465f8ca468c1e5bb50d311887a785861365d493bc33f558f21a1ce8f"
+    },
+    {
+      "source": "landing/github-pages/site-icon-192.png",
+      "destination": "site-icon-192.png",
+      "bytes": 54909,
+      "sha256": "ab9606f45a39474e4d53b9bf09853b5145c8b703a68059cb1e01051a6dc5beff"
+    },
+    {
+      "source": "landing/github-pages/site-icon-48.png",
+      "destination": "site-icon-48.png",
+      "bytes": 4022,
+      "sha256": "e30c138c40cc211bdfb3cb34cce990692b4744a9112f21cfa0088e420619dbf4"
     },
     {
       "source": "landing/store-buttons.html",

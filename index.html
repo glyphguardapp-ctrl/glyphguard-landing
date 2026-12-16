@@ -40,14 +40,15 @@
   <meta property="og:title" content="AlertLinkGuard" />
   <meta id="metaOgDescription" property="og:description" content="Check before you open. Spot suspicious characters and review online link risks with AlertLinkGuard. Results are not a guarantee of safety." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="./icon-512.png?v=5" />
+  <meta property="og:image" content="./site-icon-512.png?v=6" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta id="metaTwitterDescription" name="twitter:description" content="Check before you open. Spot suspicious characters and review online link risks with AlertLinkGuard. Results are not a guarantee of safety." />
-  <meta name="twitter:image" content="./icon-512.png?v=5" />
+  <meta name="twitter:image" content="./site-icon-512.png?v=6" />
   <meta name="theme-color" content="#0f1629" />
-  <link id="faviconPng" rel="icon" type="image/png" href="./icon-512.png?v=5" />
-  <link id="shortcutFavicon" rel="shortcut icon" type="image/png" href="./icon-512.png?v=5" />
-  <link id="appleTouchIcon" rel="apple-touch-icon" href="./icon-512.png?v=5" />
+  <link rel="icon" type="image/png" sizes="48x48" href="./site-icon-48.png?v=6" />
+  <link id="faviconPng" rel="icon" type="image/png" sizes="192x192" href="./site-icon-192.png?v=6" />
+  <link id="shortcutFavicon" rel="shortcut icon" type="image/png" href="./site-icon-192.png?v=6" />
+  <link id="appleTouchIcon" rel="apple-touch-icon" href="./site-icon-512.png?v=6" />
   <script id="softwareSchema" type="application/ld+json"></script>
   <script id="faqSchema" type="application/ld+json"></script>
   <script id="supportSchema" type="application/ld+json"></script>
@@ -1879,7 +1880,9 @@
     };
 
     const LANDING_ICON_LOCAL = "./icon-512.png";
-    const LANDING_ICON_ABS = new URL("./icon-512.png?v=5", window.location.href).toString();
+    const LANDING_ICON_ABS = new URL("./site-icon-512.png?v=6", window.location.href).toString();
+    // Browser tab and search-result icon: the shield on the start-screen colour.
+    const SITE_ICON_LOCAL = "./site-icon-192.png?v=6";
 
     const EN_COPY = {
       title: "AlertLinkGuard",
@@ -6054,7 +6057,7 @@
     function applyLandingIconTargets() {
       const iconTargets = ["faviconPng", "shortcutFavicon", "appleTouchIcon"];
       const useLocalIcon = window.location.protocol === "file:";
-      const iconHref = useLocalIcon ? LANDING_ICON_LOCAL : LANDING_ICON_ABS;
+      const iconHref = useLocalIcon ? SITE_ICON_LOCAL : LANDING_ICON_ABS;
 
       iconTargets.forEach((id) => {
         const node = document.getElementById(id);
