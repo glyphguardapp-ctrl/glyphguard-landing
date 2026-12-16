@@ -1234,6 +1234,15 @@
     }
 
     .footer-contact { margin: 10px 0 0; font-size: 14px; }
+    .footer-contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+    .copy-email {
+      font: inherit; font-size: 13px; font-weight: 700; line-height: 1;
+      padding: 8px 12px; border-radius: 999px; cursor: pointer;
+      color: inherit; background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .copy-email:hover { background: rgba(255, 255, 255, 0.16); }
+    .copy-email:focus-visible { outline: 2px solid #ffd166; outline-offset: 2px; }
     .footer-contact a { color: inherit; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 
     .footer-link {
@@ -1665,7 +1674,10 @@
         <a class="footer-link" href="./privacy-policy.html" id="privacyPolicyLink" data-i18n="privacyPolicy">Privacy Policy</a>
         <a class="footer-link" href="mailto:alertlinkguard@gmail.com" data-i18n="contactUs">Write to developer</a>
       </div>
-      <p class="footer-contact"><a href="mailto:alertlinkguard@gmail.com" dir="ltr">alertlinkguard@gmail.com</a></p>
+      <p class="footer-contact">
+        <a href="mailto:alertlinkguard@gmail.com" dir="ltr">alertlinkguard@gmail.com</a>
+        <button type="button" class="copy-email" id="copyEmailButton" data-email="alertlinkguard@gmail.com"></button>
+      </p>
       <div class="support-donate support-donate-compact">
         <h3 class="support-donate-title" data-i18n="donateBlockTitle"></h3>
         <div class="donate-actions">
@@ -1723,10 +1735,43 @@
       pl: "Wkrótce", nl: "Binnenkort", sv: "Kommer snart", no: "Kommer snart", da: "Kommer snart",
       cs: "Již brzy", ro: "În curând", hu: "Hamarosan", fa: "به‌زودی", ms: "Akan datang"
     };
+    const COPY_EMAIL_LABEL = {
+      en: ["Copy", "Copied"], ru: ["Скопировать", "Скопировано"], uk: ["Скопіювати", "Скопійовано"],
+      bg: ["Копирай", "Копирано"], zh: ["复制", "已复制"], es: ["Copiar", "Copiado"], fr: ["Copier", "Copié"],
+      ar: ["نسخ", "تم النسخ"], pt: ["Copiar", "Copiado"], de: ["Kopieren", "Kopiert"], hi: ["कॉपी करें", "कॉपी हो गया"],
+      ko: ["복사", "복사됨"], ja: ["コピー", "コピーしました"], it: ["Copia", "Copiato"], tr: ["Kopyala", "Kopyalandı"],
+      id: ["Salin", "Disalin"], vi: ["Sao chép", "Đã sao chép"], th: ["คัดลอก", "คัดลอกแล้ว"], pl: ["Kopiuj", "Skopiowano"],
+      nl: ["Kopiëren", "Gekopieerd"], sv: ["Kopiera", "Kopierat"], no: ["Kopier", "Kopiert"], da: ["Kopiér", "Kopieret"],
+      cs: ["Kopírovat", "Zkopírováno"], ro: ["Copiază", "Copiat"], hu: ["Másolás", "Másolva"], fa: ["کپی", "کپی شد"],
+      ms: ["Salin", "Disalin"]
+    };
+    function copyEmailLabels() { return COPY_EMAIL_LABEL[storeSoonLang] || COPY_EMAIL_LABEL.en; }
+    function initCopyEmail() {
+      const button = document.getElementById("copyEmailButton");
+      if (!button) return;
+      button.textContent = copyEmailLabels()[0];
+      if (button.dataset.bound) return;
+      button.dataset.bound = "1";
+      button.addEventListener("click", async () => {
+        const email = button.dataset.email;
+        let done = false;
+        try { await navigator.clipboard.writeText(email); done = true; } catch (_) {
+          const area = document.createElement("textarea");
+          area.value = email; area.setAttribute("readonly", ""); area.style.position = "fixed"; area.style.opacity = "0";
+          document.body.appendChild(area); area.select();
+          try { done = document.execCommand("copy"); } catch (__) { done = false; }
+          area.remove();
+        }
+        if (!done) return;
+        button.textContent = copyEmailLabels()[1];
+        setTimeout(() => { button.textContent = copyEmailLabels()[0]; }, 1800);
+      });
+    }
     let storeSoonLang = "en";
     function applyStoresComingSoon(lang) {
       if (lang) storeSoonLang = lang;
       const label = STORE_SOON_LABEL[storeSoonLang] || STORE_SOON_LABEL.en;
+      initCopyEmail();
       for (const id of ["donateCardLink", "donateCardFooterLink"]) {
         const node = document.getElementById(id);
         if (!node || CARD_DONATIONS_ENABLED) continue;
