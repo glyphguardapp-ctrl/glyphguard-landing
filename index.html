@@ -1235,12 +1235,18 @@
 
     .footer-contact { margin: 10px 0 0; font-size: 14px; }
     .footer-contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+    .footer-contact-label::after { content: ":"; }
+    .footer-contact-address { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; }
     .copy-email {
-      font: inherit; font-size: 13px; font-weight: 700; line-height: 1;
-      padding: 8px 12px; border-radius: 999px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 34px; padding: 0; border-radius: 10px; cursor: pointer;
       color: inherit; background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.28);
     }
+    .copy-email svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .copy-email .copied-icon { display: none; stroke: #6ee7a8; stroke-width: 2.4; }
+    .copy-email.copied .copy-icon { display: none; }
+    .copy-email.copied .copied-icon { display: block; }
     .copy-email:hover { background: rgba(255, 255, 255, 0.16); }
     .copy-email:focus-visible { outline: 2px solid #ffd166; outline-offset: 2px; }
     .footer-contact a { color: inherit; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
@@ -1672,11 +1678,16 @@
       <p class="footer-rights" data-i18n="footerRights"></p>
       <div class="footer-links">
         <a class="footer-link" href="./privacy-policy.html" id="privacyPolicyLink" data-i18n="privacyPolicy">Privacy Policy</a>
-        <a class="footer-link" href="mailto:alertlinkguard@gmail.com" data-i18n="contactUs">Write to developer</a>
       </div>
       <p class="footer-contact">
+        <span class="footer-contact-label" data-i18n="contactUs">Write to developer</span>
+        <span class="footer-contact-address">
         <a href="mailto:alertlinkguard@gmail.com" dir="ltr">alertlinkguard@gmail.com</a>
-        <button type="button" class="copy-email" id="copyEmailButton" data-email="alertlinkguard@gmail.com"></button>
+        <button type="button" class="copy-email" id="copyEmailButton" data-email="alertlinkguard@gmail.com">
+          <svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+          <svg class="copied-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        </button>
+        </span>
       </p>
       <div class="support-donate support-donate-compact">
         <h3 class="support-donate-title" data-i18n="donateBlockTitle"></h3>
@@ -1749,7 +1760,11 @@
     function initCopyEmail() {
       const button = document.getElementById("copyEmailButton");
       if (!button) return;
-      button.textContent = copyEmailLabels()[0];
+      const setLabel = (index) => {
+        button.setAttribute("aria-label", copyEmailLabels()[index]);
+        button.setAttribute("title", copyEmailLabels()[index]);
+      };
+      if (!button.classList.contains("copied")) setLabel(0);
       if (button.dataset.bound) return;
       button.dataset.bound = "1";
       button.addEventListener("click", async () => {
@@ -1763,8 +1778,9 @@
           area.remove();
         }
         if (!done) return;
-        button.textContent = copyEmailLabels()[1];
-        setTimeout(() => { button.textContent = copyEmailLabels()[0]; }, 1800);
+        button.classList.add("copied");
+        setLabel(1);
+        setTimeout(() => { button.classList.remove("copied"); setLabel(0); }, 1800);
       });
     }
     let storeSoonLang = "en";
