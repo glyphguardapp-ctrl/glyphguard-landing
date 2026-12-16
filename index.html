@@ -326,6 +326,8 @@
       white-space: nowrap;
     }
     .store-soon[hidden] { display: none; }
+    .donate-button.soon { pointer-events: none; cursor: default; opacity: 0.62; }
+    .donate-button.soon[data-soon]::after { content: " — " attr(data-soon); }
 
 
     .hint {
@@ -1710,8 +1712,8 @@
     // No store has the app yet. While this is true every store button is shown
     // as "coming soon" and opens nothing; set it to false on release day.
     const STORES_COMING_SOON = true;
-    // Card donations stay hidden until the owner confirms they may be accepted.
-    // A link delivered by the remote config does not bring the button back.
+    // Card donations are shown as "coming soon" and open nothing until the owner
+    // confirms they may be accepted. A remote link does not re-enable the button.
     const CARD_DONATIONS_ENABLED = false;
     const STORE_BUTTON_IDS = ["appStoreLink", "googlePlayLink", "appGalleryLink", "xiaomiStoreLink", "galaxyStoreLink"];
     const STORE_SOON_LABEL = {
@@ -1725,6 +1727,16 @@
     function applyStoresComingSoon(lang) {
       if (lang) storeSoonLang = lang;
       const label = STORE_SOON_LABEL[storeSoonLang] || STORE_SOON_LABEL.en;
+      for (const id of ["donateCardLink", "donateCardFooterLink"]) {
+        const node = document.getElementById(id);
+        if (!node || CARD_DONATIONS_ENABLED) continue;
+        node.style.display = "";
+        node.removeAttribute("href");
+        node.removeAttribute("target");
+        node.classList.add("soon");
+        node.setAttribute("aria-disabled", "true");
+        node.setAttribute("data-soon", label);
+      }
       for (const id of STORE_BUTTON_IDS) {
         const node = document.getElementById(id);
         if (!node) continue;
@@ -5846,8 +5858,8 @@
       setHref("appGalleryLink", STORE_LINKS.appGallery);
       setHref("xiaomiStoreLink", STORE_LINKS.xiaomiStore);
       setHref("galaxyStoreLink", STORE_LINKS.galaxyStore);
-      setHref("donateCardLink", CARD_DONATIONS_ENABLED ? STORE_LINKS.donate : "");
-      setHref("donateCardFooterLink", CARD_DONATIONS_ENABLED ? STORE_LINKS.donate : "");
+      setHref("donateCardLink", STORE_LINKS.donate);
+      setHref("donateCardFooterLink", STORE_LINKS.donate);
       setHref("donateCryptoDonateModalLink", STORE_LINKS.donateCrypto);
       setHref("donateCryptoSignupModalLink", STORE_LINKS.donateCryptoSignup);
       applyPrivacyPolicyLink();
