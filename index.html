@@ -1741,6 +1741,8 @@
     // Card donations are shown as "coming soon" and open nothing until the owner
     // confirms they may be accepted. A remote link does not re-enable the button.
     const CARD_DONATIONS_ENABLED = false;
+    // Same for crypto donations (owner decision 2026-12-16): shown, inactive.
+    const CRYPTO_DONATIONS_ENABLED = false;
     const STORE_BUTTON_IDS = ["appStoreLink", "googlePlayLink", "appGalleryLink", "xiaomiStoreLink", "galaxyStoreLink"];
     const STORE_SOON_LABEL = {
       en: "Soon", ru: "Скоро", uk: "Незабаром", bg: "Скоро", zh: "即将推出", es: "Próximamente",
@@ -1826,6 +1828,20 @@
         node.classList.add("soon");
         node.setAttribute("aria-disabled", "true");
         node.setAttribute("data-soon", label);
+      }
+      for (const id of ["donateCryptoLink", "donateCryptoFooterLink"]) {
+        const node = document.getElementById(id);
+        if (!node || CRYPTO_DONATIONS_ENABLED) continue;
+        node.disabled = true;
+        node.classList.add("soon");
+        node.setAttribute("aria-disabled", "true");
+        node.setAttribute("data-soon", label);
+      }
+      if (!CRYPTO_DONATIONS_ENABLED) {
+        for (const id of ["donateCryptoDonateModalLink", "donateCryptoSignupModalLink"]) {
+          const node = document.getElementById(id);
+          if (node) { node.removeAttribute("href"); node.style.display = "none"; }
+        }
       }
       for (const id of STORE_BUTTON_IDS) {
         const node = document.getElementById(id);
