@@ -326,6 +326,8 @@
       white-space: nowrap;
     }
     .store-soon[hidden] { display: none; }
+    .store-eta { margin: 16px 0 0; text-align: center; font-weight: 700; font-size: 15px; color: #ffd166; }
+    .store-eta[hidden] { display: none; }
     .donate-button.soon { pointer-events: none; cursor: default; opacity: 0.62; }
     .donate-button.soon[data-soon]::after { content: " — " attr(data-soon); }
 
@@ -1414,6 +1416,7 @@
           <span class="store-soon" data-store-soon hidden></span>
         </a>
       </div>
+      <p class="store-eta" id="storeEta" hidden></p>
       <div class="hint" data-i18n="storeHint"></div>
     </section>
 
@@ -1783,11 +1786,37 @@
         setTimeout(() => { button.classList.remove("copied"); setLabel(0); }, 1800);
       });
     }
+    // Release window promised by the owner on 2026-12-16: within three weeks.
+    // After this day the line disappears by itself instead of going stale.
+    const STORES_EXPECTED_BY = "2027-01-06";
+    const STORE_ETA_COPY = {
+      en: "Expected in stores by {date}", ru: "Ожидается в магазинах до {date}", uk: "Очікується в магазинах до {date}",
+      bg: "Очаква се в магазините до {date}", zh: "预计 {date} 前上架各应用商店", es: "Previsto en las tiendas antes del {date}",
+      fr: "Prévu dans les stores d’ici le {date}", ar: "متوقع في المتاجر قبل {date}", pt: "Previsto nas lojas até {date}",
+      de: "Voraussichtlich bis {date} in den Stores", hi: "{date} तक स्टोर में आने की उम्मीद", ko: "{date}까지 스토어 출시 예정",
+      ja: "{date}までにストアで公開予定", it: "Previsto negli store entro il {date}", tr: "{date} tarihine kadar mağazalarda olması bekleniyor",
+      id: "Diperkirakan hadir di toko aplikasi sebelum {date}", vi: "Dự kiến có trên các cửa hàng trước {date}",
+      th: "คาดว่าจะพร้อมในสโตร์ภายใน {date}", pl: "Planowana premiera w sklepach do {date}", nl: "Verwacht in de stores vóór {date}",
+      sv: "Väntas i butikerna senast {date}", no: "Ventes i butikkene innen {date}", da: "Forventes i butikkerne senest {date}",
+      cs: "Očekáváme v obchodech do {date}", ro: "Așteptat în magazine până la {date}", hu: "Várható megjelenés az áruházakban: {date}",
+      fa: "پیش‌بینی انتشار در فروشگاه‌ها تا {date}", ms: "Dijangka tersedia di kedai aplikasi sebelum {date}"
+    };
+    function applyStoreEta() {
+      const node = document.getElementById("storeEta");
+      if (!node) return;
+      const day = new Date(`${STORES_EXPECTED_BY}T23:59:59Z`);
+      if (!STORES_COMING_SOON || Number.isNaN(day.getTime()) || Date.now() > day.getTime()) { node.hidden = true; return; }
+      let date = STORES_EXPECTED_BY;
+      try { date = new Intl.DateTimeFormat(storeSoonLang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(day); } catch (_) {}
+      node.textContent = (STORE_ETA_COPY[storeSoonLang] || STORE_ETA_COPY.en).replace("{date}", date);
+      node.hidden = false;
+    }
     let storeSoonLang = "en";
     function applyStoresComingSoon(lang) {
       if (lang) storeSoonLang = lang;
       const label = STORE_SOON_LABEL[storeSoonLang] || STORE_SOON_LABEL.en;
       initCopyEmail();
+      applyStoreEta();
       for (const id of ["donateCardLink", "donateCardFooterLink"]) {
         const node = document.getElementById(id);
         if (!node || CARD_DONATIONS_ENABLED) continue;
