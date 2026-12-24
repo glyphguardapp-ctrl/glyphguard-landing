@@ -8,6 +8,8 @@ The website repository may be private if the selected hosting supports it.
 The HTML, JavaScript and images served to visitors are still public.
 
 Before publishing:
+- every language is its own page: / (English), /<lang>/ and /<lang>/privacy-policy.html
+- old addresses with ?lang= are sent to those pages by a script in the two root pages
 - obtain owner acceptance of copy, current screenshots, links, pricing and privacy disclosures
 - verify actual store availability and domain/TLS on the selected hosting
 - verify file hashes in landing-export-manifest.json

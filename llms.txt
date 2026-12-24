@@ -3,9 +3,8 @@
 > AlertLinkGuard helps people inspect suspicious text, links, QR content, and files for homoglyph-based spoofing and phishing-style tricks.
 
 ## Canonical pages
-- /index.html — public landing page
-- /privacy-policy.html — privacy policy
-- /gallery/ — product screenshots
+- / — public landing page (English); /<lang>/ — the same page in 27 other languages
+- /privacy-policy.html — privacy policy (English); /<lang>/privacy-policy.html — the same policy in 27 other languages
 
 ## Key facts
 - AlertLinkGuard checks suspicious character substitution in URLs and text.
