@@ -57,17 +57,12 @@ const STORE_LINKS = {
         setTimeout(() => { button.classList.remove("copied"); setLabel(0); }, 1800);
       });
     }
-    // Release window promised by the owner on 2026-12-16: within three weeks.
-    // After this day the line disappears by itself instead of going stale.
-    const STORES_EXPECTED_BY = "2027-01-07";
+    // No date is promised (owner 2026-12-28): the line goes when STORES_COMING_SOON is off.
     function applyStoreEta() {
       const node = document.getElementById("storeEta");
       if (!node) return;
-      const day = new Date(`${STORES_EXPECTED_BY}T23:59:59Z`);
-      if (!STORES_COMING_SOON || Number.isNaN(day.getTime()) || Date.now() > day.getTime()) { node.hidden = true; return; }
-      let date = STORES_EXPECTED_BY;
-      try { date = new Intl.DateTimeFormat(storeSoonLang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(day); } catch (_) {}
-      node.textContent = (STORE_ETA_COPY[storeSoonLang] || STORE_ETA_COPY.en).replace("{date}", date);
+      if (!STORES_COMING_SOON) { node.hidden = true; return; }
+      node.textContent = STORE_ETA_COPY[storeSoonLang] || STORE_ETA_COPY.en;
       node.hidden = false;
     }
     let storeSoonLang = "en";
