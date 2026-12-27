@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="Icona AlertLinkGuard" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Informativa sulla privacy di AlertLinkGuard</h1>
-          <p class="hero-meta" data-policy-key="effective">Data di entrata in vigore: 15 dicembre 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Data di entrata in vigore: 27 dicembre 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard è un’app mobile che privilegia l’elaborazione locale e aiuta a esaminare link, domini, contenuti QR, testi e file sospetti prima di aprirli. L’analisi di base di caratteri e testo avviene sul dispositivo. Quando l’utente esegue un controllo online, l’app invia dati limitati della richiesta ai servizi AlertLinkGuard, che consultano fornitori di informazioni sulle minacce, di reputazione dei domini e di servizi di IA scelti da AlertLinkGuard per poter completare il controllo. Quando la funzione «Controlla questo messaggio con l’IA» è disponibile nella tua versione dell’app, il testo di un messaggio viene inviato solo se tocchi quel pulsante e confermi l’avviso mostrato per quel messaggio.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Nessun tracciamento pubblicitario</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard non include SDK pubblicitari o analisi di terze parti nei controlli di sicurezza.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard non include SDK pubblicitari né tracker pubblicitari. Su Android il componente integrato Google ML Kit invia a Google dati tecnici sul proprio utilizzo.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Diagnostica facoltativa dei crash</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Contenuti locali</td>
-            <td data-policy-key="sections.1.rows.1.1">Testo incollato, file aperti, contenuti QR, cronologia locale e impostazioni</td>
+            <td data-policy-key="sections.1.rows.1.1">Testo incollato, file aperti, contenuti QR, cronologia locale e impostazioni; immagini scelte da te e testo letto al loro interno</td>
             <td data-policy-key="sections.1.rows.1.2">Principalmente sul dispositivo</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Telemetria di sicurezza</td>
-            <td data-policy-key="sections.1.rows.6.1">Segnali di abuso o tentativi ripetuti di superare i limiti e segnalazioni di URL pericolosi confermati</td>
+            <td data-policy-key="sections.1.rows.6.1">Segnali di abuso o tentativi ripetuti di superare i limiti e segnalazioni di URL pericolosi confermati; segnalazioni sui risultati che invii con «Segnala questo risultato» (indirizzo del link senza parametri, risultato mostrato e tua risposta)</td>
             <td data-policy-key="sections.1.rows.6.2">Inviata agli endpoint di sicurezza AlertLinkGuard quando serve a proteggere il servizio</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Metadati di rete</td>
-            <td data-policy-key="sections.1.rows.7.1">Metadati ordinari delle richieste, come indirizzo IP e tempi visibili all’infrastruttura di hosting o sicurezza</td>
-            <td data-policy-key="sections.1.rows.7.2">Trattati per fornire e proteggere i servizi di rete</td>
+            <td data-policy-key="sections.1.rows.7.1">Metadati ordinari delle richieste, come indirizzo IP e tempi visibili all’infrastruttura di hosting o sicurezza; il Paese determinato dall’indirizzo IP</td>
+            <td data-policy-key="sections.1.rows.7.2">Trattati per fornire e proteggere i servizi di rete. Il codice del Paese viene trasmesso ai servizi di analisi IA insieme all’indirizzo controllato, per riconoscere le imitazioni di marchi locali; l’indirizzo IP non viene loro trasmesso</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Integrità dell’app</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Segnalazioni di crash</td>
             <td data-policy-key="sections.1.rows.10.1">Se abilitate esplicitamente nell’app: tipo di errore JavaScript e posizione nello stack ripuliti, versione dell’app e del sistema operativo</td>
             <td data-policy-key="sections.1.rows.10.2">Inviate a Sentry per diagnosticare e correggere gli errori. Disattivate per impostazione predefinita; l’attivazione ha effetto dopo il riavvio dell’app. Sono esclusi link controllati, testo incollato e contenuti dei file. Sentry riceve l’indirizzo IP della connessione. Disattivare l’opzione blocca le acquisizioni future, ma le segnalazioni già inviate non possono essere ritirate.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Immagini e screenshot (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">Un’immagine che scegli o condividi con l’app, con il testo e i codici QR che contiene</td>
+            <td data-policy-key="sections.1.rows.11.2">Vengono letti sul tuo telefono da Google ML Kit e, per il testo in cirillico, anche dal motore open source Tesseract. L’app non carica l’immagine. Il testo letto viene conservato nella cronologia locale come ogni altro testo controllato; i link trovati al suo interno possono essere inviati per un controllo online.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Dati tecnici di Google ML Kit (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Informazioni sul dispositivo e sull’app, un identificatore dell’installazione e dati su prestazioni, utilizzo ed errori del componente</td>
+            <td data-policy-key="sections.1.rows.12.2">Inviati a Google dal componente stesso, tramite connessione crittografata, per diagnostica e analisi dell’utilizzo. Secondo Google, le immagini e il testo riconosciuto non vengono inviati.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">I dati possono lasciare il dispositivo nelle seguenti situazioni:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Esegui un controllo online di URL, dominio o reputazione.</li>
-        <li data-policy-key="sections.4.list.1">Un controllo online raggiunge la fase di analisi tramite IA, in cui l’indirizzo senza i valori dei parametri e i dati sulla pagina pubblica vengono inviati ai fornitori di IA.</li>
+        <li data-policy-key="sections.4.list.1">Un controllo online raggiunge la fase di analisi tramite IA, in cui l’indirizzo senza i valori dei parametri e i dati sulla pagina pubblica vengono inviati ai fornitori di IA. Insieme viene inviato il codice del Paese determinato dall’indirizzo IP.</li>
         <li data-policy-key="sections.4.list.2">Tocchi «Controlla questo messaggio con l’IA» e confermi l’avviso: il testo di quel messaggio viene inviato ai servizi AlertLinkGuard e a un fornitore di un servizio di analisi basato sull’IA. Non viene mai inviato automaticamente, in background o come parte di un controllo dei link.</li>
         <li data-policy-key="sections.4.list.3">L’app aggiorna gli snapshot o i manifesti delle minacce necessari.</li>
         <li data-policy-key="sections.4.list.4">L’app invia telemetria di prevenzione degli abusi o di superamento dei limiti.</li>
         <li data-policy-key="sections.4.list.5">L’app segnala un URL o un dominio pericoloso confermato ai servizi AlertLinkGuard.</li>
         <li data-policy-key="sections.4.list.6">L’app verifica integrità, abbonamento o acquisto una tantum mediante il servizio della piattaforma interessata.</li>
         <li data-policy-key="sections.4.list.7">Se generi un rapporto PDF e scegli di condividerlo, può includere fino ai primi 1 000 caratteri del contenuto analizzato e risultati come verdetto, dominio rilevato, indicatori di minaccia, statistiche dei caratteri, data e versione dell’app. Il PDF viene scritto temporaneamente nella cache dell’app. Su iOS, l’app tenta di cancellarlo alla chiusura del pannello di condivisione del sistema; dopo il ritorno dal flusso di condivisione Android, rimane nella cache affinché l’app destinataria scelta completi l’importazione e può restare fino alla pulizia della cache da parte del sistema operativo o alla rimozione dell’app. Il sistema operativo e l’app destinataria trattano la copia condivisa secondo le proprie condizioni; la condivisione non invia tale copia ad AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">Invii una segnalazione su un risultato con «Segnala questo risultato».</li>
+        <li data-policy-key="sections.4.list.9">Indipendentemente dalle azioni di sicurezza: su Android, durante la lettura di immagini o codici QR, il componente Google ML Kit invia a Google dati tecnici sul proprio utilizzo.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">In questi casi l’app invia solo le informazioni necessarie all’azione di sicurezza. AlertLinkGuard non utilizza SDK pubblicitari e non vende dati personali.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Conservazione</h2>
       <p data-policy-key="sections.6.paragraphs.0">Impostazioni, cronologia e dati in cache locali restano sul dispositivo finché non vengono cancellati, ripristinati o rimossi con l’app. Se scegli un periodo di eliminazione automatica, la cronologia scaduta viene eliminata al successivo accesso a Cronologia o al salvataggio di una nuova voce; non è un processo in background quando l’app è chiusa. Il PDF temporaneo viene cancellato al termine della condivisione iOS se la pulizia riesce. Dopo il flusso Android rimane nella cache per proteggere l’importazione da parte dell’app destinataria scelta; può restare fino alla pulizia della cache da parte del sistema o alla rimozione dell’app. Dopo una condivisione fallita o non disponibile, il PDF viene cancellato se la pulizia riesce.</p>
       <p data-policy-key="sections.6.paragraphs.1">Le registrazioni server delle ricerche, della prevenzione degli abusi e della sicurezza vengono conservate solo per il tempo ragionevolmente necessario a gestire il servizio, indagare sugli abusi, mantenere l’affidabilità e rispettare gli obblighi di legge. Il testo di un messaggio inviato per un controllo con l’IA non viene conservato dai server AlertLinkGuard. Conserviamo solo contatori e la registrazione dell’operazione nel conteggio della quota, che non contiene né il testo né una sua impronta.</p>
+      <p data-policy-key="sections.6.paragraphs.2">I registri dei controlli online e della protezione dagli abusi, che contengono hash dell’identificatore dell’app e dell’indirizzo IP, vengono eliminati dopo un massimo di 180 giorni. Le segnalazioni sui risultati vengono eliminate dopo circa 90 giorni.</p>
     </article>
 
     <article class="panel">

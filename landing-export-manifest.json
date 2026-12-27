@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "complete": true,
-  "generatedAt": "2026-12-24T10:30:40.492Z",
+  "generatedAt": "2026-12-27T10:31:25.244Z",
   "requiredEntries": [
     {
       "source": "landing/site/index.html",
@@ -506,170 +506,170 @@
     {
       "source": "landing/site/privacy-policy.html",
       "destination": "privacy-policy.html",
-      "bytes": 33606,
-      "sha256": "f81fff0deae289eb8592b6c19cc5f95a1ebcd796600eb2d4d2c561c5d586304c"
+      "bytes": 35837,
+      "sha256": "e373b181b9261efd2470c3a359d09480039805d3ffe7397c31cddb156823d273"
     },
     {
       "source": "landing/site/ru/privacy-policy.html",
       "destination": "ru/privacy-policy.html",
-      "bytes": 42727,
-      "sha256": "d1340c3965f8b7827548d41541631bbc337c30d477df6afcd929c7423e7510e8"
+      "bytes": 46369,
+      "sha256": "9c5a7276bce582a7d3d2464e5bde97e11e0ac08dbc3423b4c076d69030f0df10"
     },
     {
       "source": "landing/site/uk/privacy-policy.html",
       "destination": "uk/privacy-policy.html",
-      "bytes": 42354,
-      "sha256": "27ff7ceb91fdc0cb169c97034fa654b87954a7c26240bed76fe3b5f66767d13c"
+      "bytes": 46035,
+      "sha256": "1fa2ec45390d03580fc5d4cfc6da8e8e867596963942977c8c0215839d5c8c47"
     },
     {
       "source": "landing/site/bg/privacy-policy.html",
       "destination": "bg/privacy-policy.html",
-      "bytes": 43094,
-      "sha256": "f9d70a065b5bad60a34d21a36a0cc090d65ed1e2d4634bf5b592f77f85b7c8c2"
+      "bytes": 46750,
+      "sha256": "b795ee2483cf78b7939a904f06ce6c52d8e566debbd8a94925d560d7341a58cf"
     },
     {
       "source": "landing/site/zh/privacy-policy.html",
       "destination": "zh/privacy-policy.html",
-      "bytes": 30505,
-      "sha256": "2a55ded7c4c9b9a2a69d8a46fda15a226033893045c4e61e99de2b40d3163807"
+      "bytes": 32621,
+      "sha256": "5ba21307c0a9f4972c455e5346ce356a038e18007846d398117d2cac817a800e"
     },
     {
       "source": "landing/site/es/privacy-policy.html",
       "destination": "es/privacy-policy.html",
-      "bytes": 34173,
-      "sha256": "ab2101192b3555c24cd15d57cd3f91996e5134ee43e2760ef4cea5dc9bac5a34"
+      "bytes": 36703,
+      "sha256": "a91d68f5320d72fcc4ddca8ecaa130e7bc7dc5e901e719c8179c2e078f05a597"
     },
     {
       "source": "landing/site/fr/privacy-policy.html",
       "destination": "fr/privacy-policy.html",
-      "bytes": 35168,
-      "sha256": "64154ffec6e05ac6ed8a485ffa5b40d20ff9cc0beb1bef4de143d12dbed57836"
+      "bytes": 37823,
+      "sha256": "7332f362820cb745767405ff4d620051a16c1936ca1751614c0b7585e71d095f"
     },
     {
       "source": "landing/site/ar/privacy-policy.html",
       "destination": "ar/privacy-policy.html",
-      "bytes": 38487,
-      "sha256": "c94925972aaa8eb82d67eb16821cef8c0679490e7328b531aa1123c747d66acb"
+      "bytes": 41468,
+      "sha256": "a8db6ee69bab8deb7a44ad6a2c1c244fff0759f207018f77180aa6e36f278255"
     },
     {
       "source": "landing/site/pt/privacy-policy.html",
       "destination": "pt/privacy-policy.html",
-      "bytes": 33897,
-      "sha256": "0b2addede4f48f0449aa24a053aa8858b5e88969b483cc2db119e4dc12bcd4f7"
+      "bytes": 36478,
+      "sha256": "617494e60bda4de44cdb0432b0effb4cc96d9ccb7d980c43c402b2138a4a40e0"
     },
     {
       "source": "landing/site/de/privacy-policy.html",
       "destination": "de/privacy-policy.html",
-      "bytes": 33795,
-      "sha256": "d193d4dd7a97d0a1c20fd2f12b898e7e258adc31a7422d3fb2d4cfe55019fb2b"
+      "bytes": 36231,
+      "sha256": "b9768f56d01a024617e5935f2ef75e0f16c0457e16273844d773c346cd385d13"
     },
     {
       "source": "landing/site/hi/privacy-policy.html",
       "destination": "hi/privacy-policy.html",
-      "bytes": 49389,
-      "sha256": "bdb963a2130fa52a410b912201d693abf033a0776a792cf7706032925b6b0d04"
+      "bytes": 53710,
+      "sha256": "9f63cb7dc2b009524ec0674a48f94c896f2db3b41dcf7363facdcb849158c645"
     },
     {
       "source": "landing/site/ko/privacy-policy.html",
       "destination": "ko/privacy-policy.html",
-      "bytes": 33900,
-      "sha256": "fa8690272ef68be08cfa47276b8acb9cc8d04be1de3f033835e8d03295223c18"
+      "bytes": 36313,
+      "sha256": "9009112e62df062b4b6fd3de7ba9021eb31eb0252d90b45c178793478e1634d8"
     },
     {
       "source": "landing/site/ja/privacy-policy.html",
       "destination": "ja/privacy-policy.html",
-      "bytes": 35970,
-      "sha256": "ed2e0b337dd45371e82b0e351f99f00c5e172b26299f5692d0975aa885117dc8"
+      "bytes": 38695,
+      "sha256": "0d25794ddb28feaa574573648875360a20cba611f14ad5289332717fa3132854"
     },
     {
       "source": "landing/site/it/privacy-policy.html",
       "destination": "it/privacy-policy.html",
-      "bytes": 33788,
-      "sha256": "6487140f172b47b58ccaedae26d47cb0d26902fe6e0b0af29f6f93810fa488a0"
+      "bytes": 36268,
+      "sha256": "d57aec80f7c4770c3847d0e6fa8ec050e2f0cb4745938dba95cf3dafa9813527"
     },
     {
       "source": "landing/site/tr/privacy-policy.html",
       "destination": "tr/privacy-policy.html",
-      "bytes": 34295,
-      "sha256": "bd38694e1b016f4bc0a94d31b3b5ce33439aaa6fcebfe6ccab9312522d553946"
+      "bytes": 36721,
+      "sha256": "4fb161d8a95af6b8b731809ed8848292062e890bdefba82abfb2a804168e7808"
     },
     {
       "source": "landing/site/id/privacy-policy.html",
       "destination": "id/privacy-policy.html",
-      "bytes": 33490,
-      "sha256": "be7632a4d25fc2ea5d61444bf3eed581d6799704e81a5e2d87ef27c2d5bde69b"
+      "bytes": 35771,
+      "sha256": "455e02ee83dfb5460a145021a94e7793855e730519f3db6f23a1d1993ce6112b"
     },
     {
       "source": "landing/site/vi/privacy-policy.html",
       "destination": "vi/privacy-policy.html",
-      "bytes": 36525,
-      "sha256": "1df6c61ce20157df4140eb93451052fb0478358c45d26a9804cf1c7fe11ba50e"
+      "bytes": 39410,
+      "sha256": "28fb2b5ecff19f7bf38c314e9413739fa5b702fb54de56e8a6af1fc373415f08"
     },
     {
       "source": "landing/site/th/privacy-policy.html",
       "destination": "th/privacy-policy.html",
-      "bytes": 50100,
-      "sha256": "8039ea907519b4fe4696daa03356c82df4ca2569ae38207b7f1490db8ee8e3dd"
+      "bytes": 54765,
+      "sha256": "467aa8129a7c81a85171e0c46f1bbf5c4cc49aead6035fbcdc99803ec018cc05"
     },
     {
       "source": "landing/site/pl/privacy-policy.html",
       "destination": "pl/privacy-policy.html",
-      "bytes": 33946,
-      "sha256": "e12e88487c4fe7981ece68f8405313064d359f2f586d2f004e55ddde11fbd761"
+      "bytes": 36399,
+      "sha256": "6e6f00e3c5d861659a8a69ab47a68567e418440b21a190f4992e7e7e2fc87730"
     },
     {
       "source": "landing/site/nl/privacy-policy.html",
       "destination": "nl/privacy-policy.html",
-      "bytes": 33658,
-      "sha256": "33d77bd4fc0d77d2317bdbea73ab3eeb5c529e09028ec2dfba06f77583c9ed99"
+      "bytes": 36131,
+      "sha256": "33f054d3a8f60223ad4826c3e339953fbae17c607f557a3007ee9194d9f2ff7d"
     },
     {
       "source": "landing/site/sv/privacy-policy.html",
       "destination": "sv/privacy-policy.html",
-      "bytes": 33117,
-      "sha256": "a05e1b3157adc55b2133b45f57f13dc879278664e4a35630a3d70964ef7a014e"
+      "bytes": 35487,
+      "sha256": "ed90b25ff79b334b2cb9d23003bb88233f61b875fe76a848c30895a6f619965f"
     },
     {
       "source": "landing/site/no/privacy-policy.html",
       "destination": "no/privacy-policy.html",
-      "bytes": 32831,
-      "sha256": "ca3af1e901f8bd31ed3c8e63bc2164d4a5e8a566452b783da4aaa9c2715b3f7a"
+      "bytes": 35116,
+      "sha256": "3b802182a614e99dff88a3034765cc6c44254520f3f2a075365f2c6e96edd6ba"
     },
     {
       "source": "landing/site/da/privacy-policy.html",
       "destination": "da/privacy-policy.html",
-      "bytes": 32882,
-      "sha256": "2bae08761d5af9c3f12b5189a251ef1f7e6532436ececd2d0a95383e218e3259"
+      "bytes": 35167,
+      "sha256": "b573690b30f574c5805fdbac4e862570440040389f9eb814fc77411cea46e1f7"
     },
     {
       "source": "landing/site/cs/privacy-policy.html",
       "destination": "cs/privacy-policy.html",
-      "bytes": 33643,
-      "sha256": "388bc33716dccd4cc3e8df95e156c36ebaad361f8deac4dd8886d1a15928fe70"
+      "bytes": 36085,
+      "sha256": "e52202b8a7a686bd17f212ef15b3c4c9d62e560fb60c0392e0a48d5d748f56ee"
     },
     {
       "source": "landing/site/ro/privacy-policy.html",
       "destination": "ro/privacy-policy.html",
-      "bytes": 34880,
-      "sha256": "bc1fbd633622210f76390c184699ed594ea56c1d3539cda3351252bf95b79a4c"
+      "bytes": 37424,
+      "sha256": "398a09ad7915e75c7b2d5c5f2bbb054198e409c4f7051b18293c872b93db6f35"
     },
     {
       "source": "landing/site/hu/privacy-policy.html",
       "destination": "hu/privacy-policy.html",
-      "bytes": 35240,
-      "sha256": "5c39f799810bf0e8af076e667676ab0f630f1cfca17130032b40aec0657e3862"
+      "bytes": 37836,
+      "sha256": "40a594a2115d9a553c3217fa3526ec669f86e938d3eae7dbd0f33efa516f4bbd"
     },
     {
       "source": "landing/site/fa/privacy-policy.html",
       "destination": "fa/privacy-policy.html",
-      "bytes": 41084,
-      "sha256": "f3b33d84f5ac0588ba4b1ed402c8ed0bb665b2039f9711b6e606beda631cf57d"
+      "bytes": 44499,
+      "sha256": "ff3004b94083374a39e53e91388c703f9291654ebf9f723322cf72a8b5622ed0"
     },
     {
       "source": "landing/site/ms/privacy-policy.html",
       "destination": "ms/privacy-policy.html",
-      "bytes": 33951,
-      "sha256": "5d37aadc09ec6909a94b000a7ca569c4a1c3557f1c11785457f2a3d4cca7a2ec"
+      "bytes": 36403,
+      "sha256": "f671c167520786608aaffba338709f13def6ee95143bc080b4dfe4e518a1df0a"
     },
     {
       "source": "landing/site/site.js",
@@ -716,8 +716,8 @@
     {
       "source": "landing/github-pages/privacy-copy.js",
       "destination": "privacy-copy.js",
-      "bytes": 486328,
-      "sha256": "5e3d3503183fd3f042b53544ba407636cfc184d4555bb6b8599ff93404a23291"
+      "bytes": 548652,
+      "sha256": "34a21956551b5b1368548180f6e0f436ba3cd459427d8df05f9a982fd7cedebe"
     },
     {
       "source": "landing/github-pages/privacy.js",

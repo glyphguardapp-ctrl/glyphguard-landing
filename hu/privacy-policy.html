@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuard-ikon" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Az AlertLinkGuard adatvédelmi tájékoztatója</h1>
-          <p class="hero-meta" data-policy-key="effective">Hatálybalépés: 2026. december 15.</p>
+          <p class="hero-meta" data-policy-key="effective">Hatálybalépés: 2026. december 27.</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">Az AlertLinkGuard elsősorban offline működő mobilalkalmazás, amely segít megvizsgálni a gyanús hivatkozásokat, domaineket, QR-tartalmakat, szövegeket és fájlokat, mielőtt megnyitná őket. Az alapvető karakter- és szövegelemzés helyben, az eszközön történik. Amikor a felhasználó online ellenőrzést indít, az alkalmazás a kérés korlátozott adatait elküldi az AlertLinkGuard szolgáltatásainak, amelyek az ellenőrzés befejezéséhez az AlertLinkGuard által kiválasztott fenyegetésiinformáció-, domainreputáció- és AI-szolgáltatókhoz fordulnak. Ha az alkalmazás Ön által használt verziójában elérhető a(z) „Üzenet ellenőrzése MI-vel” funkció, egy üzenet szövegét csak akkor küldjük el, ha megérinti ezt a gombot, és megerősíti az adott üzenetnél megjelenő figyelmeztetést.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Nincs hirdetési követés</p>
-          <p data-policy-key="summaries.2.1">Az AlertLinkGuard biztonsági ellenőrzései nem tartalmaznak hirdetési SDK-kat vagy harmadik fél elemzőeszközeit.</p>
+          <p data-policy-key="summaries.2.1">Az AlertLinkGuard nem tartalmaz hirdetési SDK-kat vagy hirdetési nyomkövetőket. Androidon a beépített Google ML Kit összetevő műszaki adatokat küld a Google-nak a saját használatáról.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Választható hibadiagnosztika</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Helyi tartalom</td>
-            <td data-policy-key="sections.1.rows.1.1">Beillesztett szöveg, megnyitott fájlok, QR-tartalom, helyi előzmények és beállítások</td>
+            <td data-policy-key="sections.1.rows.1.1">Beillesztett szöveg, megnyitott fájlok, QR-tartalom, helyi előzmények és beállítások; az Ön által kiválasztott képek és a róluk beolvasott szöveg</td>
             <td data-policy-key="sections.1.rows.1.2">Elsősorban az eszközén</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Biztonsági telemetria</td>
-            <td data-policy-key="sections.1.rows.6.1">Visszaélés vagy ismételt limitátlépési kísérletek jelzései, igazoltan veszélyes URL-ek jelentései</td>
+            <td data-policy-key="sections.1.rows.6.1">Visszaélés vagy ismételt limitátlépési kísérletek jelzései, igazoltan veszélyes URL-ek jelentései; az Ön által az „Eredmény bejelentése” gombbal küldött eredménybejelentések (a link címe paraméterek nélkül, a megjelenített eredmény és az Ön válasza)</td>
             <td data-policy-key="sections.1.rows.6.2">Az AlertLinkGuard biztonsági végpontjaira továbbítva, ha szükséges a szolgáltatás védelméhez</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Hálózati metaadatok</td>
-            <td data-policy-key="sections.1.rows.7.1">Szokásos kérésmetaadatok, például a tárhely- vagy biztonsági infrastruktúra által látott IP-cím és időadatok</td>
-            <td data-policy-key="sections.1.rows.7.2">A hálózati szolgáltatások nyújtása és védelme során feldolgozva</td>
+            <td data-policy-key="sections.1.rows.7.1">Szokásos kérésmetaadatok, például a tárhely- vagy biztonsági infrastruktúra által látott IP-cím és időadatok; az IP-cím alapján megállapított ország</td>
+            <td data-policy-key="sections.1.rows.7.2">A hálózati szolgáltatások nyújtása és védelme során feldolgozva. Az országkód az ellenőrzött címmel együtt az AI-elemző szolgáltatásokhoz kerül, hogy felismerhető legyen a helyi márkák utánzása; az IP-címet nem kapják meg</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Alkalmazásintegritás</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Hibajelentések</td>
             <td data-policy-key="sections.1.rows.10.1">Az alkalmazásban kifejezetten engedélyezve: érzékeny információktól megtisztított JavaScript-hibatípus és verembeli hely, alkalmazásverzió és operációsrendszer-verzió</td>
             <td data-policy-key="sections.1.rows.10.2">A Sentryhez továbbítva az alkalmazáshibák feltárásához és javításához. Alapértelmezésben kikapcsolva; az engedélyezés az alkalmazás újraindítása után lép érvénybe. Az ellenőrzött hivatkozások, beillesztett szöveg és fájltartalom kimarad. A Sentry megkapja a kapcsolathoz tartozó IP-címet. A kikapcsolás leállítja a későbbi rögzítést, de a már elküldött jelentések nem vonhatók vissza.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Képek és képernyőképek (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">Az Ön által kiválasztott vagy az alkalmazással megosztott kép, valamint a rajta lévő szöveg és QR-kódok</td>
+            <td data-policy-key="sections.1.rows.11.2">A Google ML Kit olvassa be az Ön telefonján, a cirill betűs szöveget a nyílt forráskódú Tesseract motor is. Az alkalmazás nem tölti fel a képet. A beolvasott szöveg más ellenőrzött szöveghez hasonlóan a helyi előzményekben marad; a benne talált linkek online ellenőrzésre elküldhetők.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">A Google ML Kit műszaki adatai (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Eszköz- és alkalmazásadatok, az alkalmazástelepítés azonosítója, valamint az összetevő teljesítményére, használatára és hibáira vonatkozó adatok</td>
+            <td data-policy-key="sections.1.rows.12.2">Maga az összetevő küldi el a Google-nak titkosított kapcsolaton, diagnosztika és használatelemzés céljából. A Google szerint a képek és a rajtuk felismert szöveg nem kerül elküldésre.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Az adatok a következő esetekben hagyhatják el az eszközt:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Online URL-, domain- vagy reputációellenőrzést végez.</li>
-        <li data-policy-key="sections.4.list.1">Egy online ellenőrzés eléri az AI-értékelési szakaszt, amelyben a paraméterértékek nélküli webcím és a nyilvános oldal adatai az AI-szolgáltatókhoz kerülnek.</li>
+        <li data-policy-key="sections.4.list.1">Egy online ellenőrzés eléri az AI-értékelési szakaszt, amelyben a paraméterértékek nélküli webcím és a nyilvános oldal adatai az AI-szolgáltatókhoz kerülnek. Velük együtt az IP-cím alapján megállapított országkód is továbbításra kerül.</li>
         <li data-policy-key="sections.4.list.2">Ön megérinti a(z) „Üzenet ellenőrzése MI-vel” gombot, és megerősíti a figyelmeztetést: az adott üzenet szövege az AlertLinkGuard szolgáltatásaihoz és egy MI-elemzőszolgáltatóhoz kerül. Soha nem küldjük el automatikusan, a háttérben vagy linkellenőrzés részeként.</li>
         <li data-policy-key="sections.4.list.3">Az alkalmazás frissíti a szükséges fenyegetésiadat-pillanatképeket vagy jegyzékeket.</li>
         <li data-policy-key="sections.4.list.4">Az alkalmazás visszaélés-megelőzési vagy limitátlépési telemetriát küld.</li>
         <li data-policy-key="sections.4.list.5">Az alkalmazás igazoltan veszélyes URL-t vagy domaint jelent az AlertLinkGuard szolgáltatásainak.</li>
         <li data-policy-key="sections.4.list.6">Az alkalmazás integritást, előfizetést vagy egyszeri vásárlást ellenőriz az érintett platform szolgáltatásával.</li>
         <li data-policy-key="sections.4.list.7">Ha PDF-jelentést készít és megosztja, az tartalmazhatja az elemzett tartalom legfeljebb első 1000 karakterét és a származtatott megállapításokat, például minősítést, felismert domaint, fenyegetési jelzőket, karakterstatisztikát, dátumot és alkalmazásverziót. A PDF ideiglenesen az alkalmazás gyorsítótárába kerül. iOS alatt az alkalmazás a rendszer megosztási paneljének bezárása után megpróbálja törölni; az Android megosztási folyamatának visszatérése után a PDF a gyorsítótárban marad, hogy a kiválasztott fogadó alkalmazás befejezhesse az importálást, és ott maradhat az operációs rendszer gyorsítótár-törléséig vagy az alkalmazás eltávolításáig. Az operációs rendszer és a kiválasztott fogadó alkalmazás saját feltételei szerint kezeli a megosztott másolatot; a megosztás nem küldi ezt a másolatot az AlertLinkGuardnak.</li>
+        <li data-policy-key="sections.4.list.8">Ön eredménybejelentést küld az „Eredmény bejelentése” gombbal.</li>
+        <li data-policy-key="sections.4.list.9">A biztonsági műveletektől függetlenül: Androidon képek vagy QR-kódok beolvasásakor a Google ML Kit összetevő műszaki adatokat küld a Google-nak a használatáról.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">Ilyenkor az alkalmazás csak a biztonsági művelethez szükséges információkat küldi el. Az AlertLinkGuard nem használ hirdetési SDK-kat és nem értékesít személyes adatokat.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Megőrzési idő</h2>
       <p data-policy-key="sections.6.paragraphs.0">A helyi beállítások, előzmények és gyorsítótárazott adatok az eszközön maradnak törlésükig, alaphelyzetbe állításukig vagy az alkalmazással együtt történő eltávolításukig. Automatikus előzménytörlési idő választásakor a lejárt előzmények az Előzmények következő megnyitásakor vagy új bejegyzés mentésekor törlődnek; ez nem háttérfolyamat a bezárt alkalmazásban. Az ideiglenes PDF-jelentés az iOS megosztási folyamatának lezárása után törlődik, ha a takarítás sikerül. Az Android megosztási folyamatának visszatérése után a PDF a gyorsítótárban marad a kiválasztott fogadó alkalmazás importálásának védelméhez; ott maradhat az operációs rendszer gyorsítótár-törléséig vagy az alkalmazás eltávolításáig. Sikertelen vagy nem elérhető megosztás után a PDF törlődik, ha a takarítás sikerül.</p>
       <p data-policy-key="sections.6.paragraphs.1">A szerveroldali ellenőrzési, visszaélés-megelőzési és biztonsági nyilvántartásokat csak a szolgáltatás működtetéséhez, visszaélések kivizsgálásához, megbízhatóságának fenntartásához és jogi kötelezettségek teljesítéséhez észszerűen szükséges ideig őrizzük meg. Az MI-ellenőrzésre küldött üzenetszöveget az AlertLinkGuard szerverei nem tárolják. Csak számlálókat és a művelet keretnyilvántartási bejegyzését őrizzük meg, amely sem a szöveget, sem annak ujjlenyomatát nem tartalmazza.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Az online ellenőrzések és a visszaélés elleni védelem naplóbejegyzéseit, amelyek az alkalmazásazonosító és az IP-cím hash értékeit tartalmazzák, legkésőbb 180 nap után töröljük. Az eredménybejelentéseket körülbelül 90 nap után töröljük.</p>
     </article>
 
     <article class="panel">

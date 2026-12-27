@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuard-pictogram" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Privacybeleid van AlertLinkGuard</h1>
-          <p class="hero-meta" data-policy-key="effective">Ingangsdatum: 15 december 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Ingangsdatum: 27 december 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard is een mobiele app die vooral offline werkt en helpt verdachte links, domeinen, QR-inhoud, tekst en bestanden te onderzoeken voordat u ze opent. De kernanalyse van tekens en tekst vindt lokaal op het apparaat plaats. Wanneer een gebruiker een online controle uitvoert, stuurt de app beperkte aanvraaggegevens naar AlertLinkGuard-diensten, die door AlertLinkGuard gekozen aanbieders van dreigingsinformatie, domeinreputatie en AI-diensten raadplegen om de controle af te ronden. Als de functie ‘Dit bericht met AI controleren’ in uw versie van de app beschikbaar is, wordt de tekst van een bericht alleen verstuurd als u op die knop tikt en de waarschuwing bevestigt die voor dat bericht wordt getoond.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Geen advertentietracking</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard bevat geen advertentie-SDK’s of analyses van derden binnen de veiligheidscontroles.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard bevat geen advertentie-SDK’s of advertentietrackers. Op Android stuurt het ingebouwde onderdeel Google ML Kit technische gegevens over het eigen gebruik naar Google.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Optionele foutdiagnostiek</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Lokale inhoud</td>
-            <td data-policy-key="sections.1.rows.1.1">Tekst die u plakt, bestanden die u opent, QR-inhoud, lokale geschiedenis en instellingen</td>
+            <td data-policy-key="sections.1.rows.1.1">Tekst die u plakt, bestanden die u opent, QR-inhoud, lokale geschiedenis en instellingen; afbeeldingen die u kiest en de tekst die daaruit is gelezen</td>
             <td data-policy-key="sections.1.rows.1.2">Voornamelijk op uw apparaat</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Beveiligingstelemetrie</td>
-            <td data-policy-key="sections.1.rows.6.1">Signalen van misbruik of herhaalde pogingen om limieten te overschrijden, dreigingsmeldingen voor bevestigde gevaarlijke URL’s</td>
+            <td data-policy-key="sections.1.rows.6.1">Signalen van misbruik of herhaalde pogingen om limieten te overschrijden, dreigingsmeldingen voor bevestigde gevaarlijke URL’s; meldingen over resultaten die u verstuurt met ‘Dit resultaat melden’ (het linkadres zonder parameters, het getoonde resultaat en uw antwoord)</td>
             <td data-policy-key="sections.1.rows.6.2">Verzonden naar beveiligingseindpunten van AlertLinkGuard wanneer nodig om de dienst te beschermen</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Netwerkmetagegevens</td>
-            <td data-policy-key="sections.1.rows.7.1">Standaard aanvraagmetagegevens zoals het IP-adres en tijdinformatie die hosting- of beveiligingsinfrastructuur ziet</td>
-            <td data-policy-key="sections.1.rows.7.2">Verwerkt als onderdeel van het leveren en beveiligen van netwerkdiensten</td>
+            <td data-policy-key="sections.1.rows.7.1">Standaard aanvraagmetagegevens zoals het IP-adres en tijdinformatie die hosting- of beveiligingsinfrastructuur ziet; het land dat uit het IP-adres is afgeleid</td>
+            <td data-policy-key="sections.1.rows.7.2">Verwerkt als onderdeel van het leveren en beveiligen van netwerkdiensten. De landcode wordt samen met het gecontroleerde adres doorgegeven aan AI-analysediensten, zodat nabootsing van lokale merken kan worden herkend; het IP-adres wordt niet aan deze diensten doorgegeven</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Appintegriteit</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Foutrapporten</td>
             <td data-policy-key="sections.1.rows.10.1">Bij uitdrukkelijke inschakeling in de app: JavaScript-fouttype en stacklocatie waaruit gevoelige informatie is verwijderd, appversie en versie van het besturingssysteem</td>
             <td data-policy-key="sections.1.rows.10.2">Verzonden naar Sentry om appfouten te diagnosticeren en op te lossen. Dit staat standaard uit; inschakelen wordt actief na het herstarten van de app. Gecontroleerde links, geplakte tekst en bestandsinhoud zijn uitgesloten. Sentry ontvangt het IP-adres van de verbinding. Uitschakelen stopt toekomstige registraties, maar al verzonden rapporten kunnen niet worden teruggehaald.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Afbeeldingen en schermafbeeldingen (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">Een afbeelding die u kiest of met de app deelt, en de tekst en QR-codes daarin</td>
+            <td data-policy-key="sections.1.rows.11.2">Worden op uw telefoon gelezen door Google ML Kit en, bij cyrillische tekst, ook door de opensource-engine Tesseract. De app uploadt de afbeelding niet. De gelezen tekst wordt net als andere gecontroleerde tekst in de lokale geschiedenis bewaard; links die erin worden gevonden, kunnen voor een online controle worden verstuurd.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Technische gegevens van Google ML Kit (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Apparaat- en app-informatie, een identificatie van de app-installatie en gegevens over prestaties, gebruik en fouten van het onderdeel</td>
+            <td data-policy-key="sections.1.rows.12.2">Door het onderdeel zelf via een versleutelde verbinding naar Google gestuurd voor diagnose en gebruiksanalyse. Volgens Google worden afbeeldingen en de daarin herkende tekst niet verstuurd.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Gegevens kunnen het apparaat verlaten in de volgende situaties:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">U voert een online URL-, domein- of reputatiecontrole uit.</li>
-        <li data-policy-key="sections.4.list.1">Een online controle bereikt de stap voor AI-beoordeling, waarin het adres zonder parameterwaarden en gegevens over de openbare pagina naar de AI-aanbieders worden gestuurd.</li>
+        <li data-policy-key="sections.4.list.1">Een online controle bereikt de stap voor AI-beoordeling, waarin het adres zonder parameterwaarden en gegevens over de openbare pagina naar de AI-aanbieders worden gestuurd. De landcode die uit het IP-adres is afgeleid, wordt meegestuurd.</li>
         <li data-policy-key="sections.4.list.2">U tikt op ‘Dit bericht met AI controleren’ en bevestigt de waarschuwing: de tekst van dat bericht wordt verstuurd naar de diensten van AlertLinkGuard en naar een aanbieder van een AI-analysedienst. De tekst wordt nooit automatisch, op de achtergrond of als onderdeel van een linkcontrole verstuurd.</li>
         <li data-policy-key="sections.4.list.3">De app vernieuwt benodigde dreigingsgegevenssnapshots of manifesten.</li>
         <li data-policy-key="sections.4.list.4">De app verstuurt telemetrie ter voorkoming van misbruik of over limietoverschrijdingen.</li>
         <li data-policy-key="sections.4.list.5">De app meldt een bevestigde gevaarlijke URL of een domein aan AlertLinkGuard-diensten.</li>
         <li data-policy-key="sections.4.list.6">De app controleert appintegriteit, een abonnement of een eenmalige aankoop via de betreffende platformdienst.</li>
         <li data-policy-key="sections.4.list.7">Als u een PDF-rapport maakt en deelt, kan het de eerste maximaal 1000 tekens van de geanalyseerde inhoud bevatten, plus afgeleide bevindingen zoals de beoordeling, het gevonden domein, dreigingsindicatoren, tekenstatistieken, datum en appversie. De PDF wordt tijdelijk in de appcache geschreven. Op iOS probeert de app deze te verwijderen zodra het systeemdeelvenster sluit; na terugkeer uit de Android-deelprocedure blijft de PDF in de appcache zodat een door u gekozen ontvangende app het importeren kan afronden, en kan deze blijven staan totdat het besturingssysteem de cache wist of de app wordt verwijderd. Het besturingssysteem en de door u gekozen ontvangende app verwerken de gedeelde kopie volgens hun eigen voorwaarden; delen verstuurt die kopie niet naar AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">U verstuurt een melding over een resultaat met ‘Dit resultaat melden’.</li>
+        <li data-policy-key="sections.4.list.9">Los van beveiligingsacties: op Android stuurt het onderdeel Google ML Kit bij het lezen van afbeeldingen of QR-codes technische gegevens over het gebruik ervan naar Google.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">In deze gevallen verstuurt de app alleen de informatie die nodig is voor de beveiligingshandeling. AlertLinkGuard gebruikt geen advertentie-SDK’s en verkoopt geen persoonsgegevens.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Bewaartermijnen</h2>
       <p data-policy-key="sections.6.paragraphs.0">Lokale instellingen, geschiedenis en cachegegevens blijven op uw apparaat totdat ze worden gewist, gereset of samen met de app verwijderd. Kiest u een automatische verwijdertermijn voor de geschiedenis, dan wordt verlopen geschiedenis verwijderd wanneer Geschiedenis opnieuw wordt geopend of een nieuw item wordt opgeslagen; dit is geen achtergrondproces bij een gesloten app. Een tijdelijke rapport-PDF wordt na de iOS-deelprocedure verwijderd als het opruimen lukt. Na terugkeer uit de Android-deelprocedure blijft de PDF in de appcache om het importeren door een gekozen ontvangende app te beschermen; deze kan blijven staan totdat het besturingssysteem de cache wist of de app wordt verwijderd. Na een mislukte of niet beschikbare deelactie wordt de PDF verwijderd als het opruimen lukt.</p>
       <p data-policy-key="sections.6.paragraphs.1">Servergegevens over controles, misbruikpreventie en beveiliging worden alleen bewaard zolang redelijkerwijs nodig is om de dienst te beheren, misbruik te onderzoeken, betrouwbaarheid te behouden en wettelijke verplichtingen na te komen. Berichttekst die voor een AI-controle is verstuurd, wordt niet opgeslagen door de servers van AlertLinkGuard. We bewaren alleen tellers en de quotumregistratie van de bewerking, die noch de tekst noch een vingerafdruk ervan bevat.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Logboekgegevens van online controles en misbruikpreventie, met hashes van de app-identificatie en het IP-adres, worden na uiterlijk 180 dagen verwijderd. Meldingen over resultaten worden na ongeveer 90 dagen verwijderd.</p>
     </article>
 
     <article class="panel">

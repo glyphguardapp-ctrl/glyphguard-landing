@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="Biểu tượng AlertLinkGuard" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Chính sách quyền riêng tư của AlertLinkGuard</h1>
-          <p class="hero-meta" data-policy-key="effective">Ngày có hiệu lực: 15 tháng 12 năm 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Ngày có hiệu lực: 27 tháng 12 năm 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard là ứng dụng di động ưu tiên xử lý ngoại tuyến, giúp người dùng xem xét liên kết, tên miền, nội dung QR, văn bản và tệp đáng ngờ trước khi mở. Phân tích ký tự và văn bản cơ bản được thực hiện cục bộ trên thiết bị. Khi người dùng thực hiện kiểm tra trực tuyến, ứng dụng gửi dữ liệu yêu cầu giới hạn đến dịch vụ AlertLinkGuard; các dịch vụ này tham vấn những nhà cung cấp thông tin về mối đe dọa, độ uy tín tên miền và dịch vụ AI do AlertLinkGuard chọn để hoàn tất kiểm tra. Khi chức năng “Kiểm tra tin nhắn này bằng AI” có trong phiên bản ứng dụng của bạn, nội dung tin nhắn chỉ được gửi nếu bạn nhấn nút đó và xác nhận cảnh báo hiển thị cho tin nhắn đó.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Không theo dõi quảng cáo</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard không tích hợp SDK quảng cáo hay phân tích của bên thứ ba trong các kiểm tra bảo mật.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard không tích hợp SDK quảng cáo hay trình theo dõi quảng cáo. Trên Android, thành phần Google ML Kit có sẵn trong ứng dụng gửi cho Google dữ liệu kỹ thuật về việc sử dụng chính nó.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Chẩn đoán lỗi tùy chọn</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Nội dung cục bộ</td>
-            <td data-policy-key="sections.1.rows.1.1">Văn bản bạn dán, tệp bạn mở, nội dung QR, lịch sử cục bộ và cài đặt</td>
+            <td data-policy-key="sections.1.rows.1.1">Văn bản bạn dán, tệp bạn mở, nội dung QR, lịch sử cục bộ và cài đặt; hình ảnh bạn chọn và văn bản đọc được từ đó</td>
             <td data-policy-key="sections.1.rows.1.2">Chủ yếu trên thiết bị của bạn</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Dữ liệu đo lường bảo mật</td>
-            <td data-policy-key="sections.1.rows.6.1">Tín hiệu lạm dụng hoặc nhiều lần cố vượt giới hạn, báo cáo đe dọa về URL đã được xác nhận nguy hiểm</td>
+            <td data-policy-key="sections.1.rows.6.1">Tín hiệu lạm dụng hoặc nhiều lần cố vượt giới hạn, báo cáo đe dọa về URL đã được xác nhận nguy hiểm; báo cáo kết quả bạn gửi bằng “Báo cáo kết quả này” (địa chỉ liên kết không kèm tham số, kết quả đã hiển thị và câu trả lời của bạn)</td>
             <td data-policy-key="sections.1.rows.6.2">Gửi đến các điểm dịch vụ bảo mật AlertLinkGuard khi cần để bảo vệ dịch vụ</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Siêu dữ liệu mạng</td>
-            <td data-policy-key="sections.1.rows.7.1">Siêu dữ liệu yêu cầu thông thường như địa chỉ IP và thông tin thời gian mà hạ tầng lưu trữ hoặc bảo mật nhìn thấy</td>
-            <td data-policy-key="sections.1.rows.7.2">Xử lý trong quá trình cung cấp và bảo vệ dịch vụ mạng</td>
+            <td data-policy-key="sections.1.rows.7.1">Siêu dữ liệu yêu cầu thông thường như địa chỉ IP và thông tin thời gian mà hạ tầng lưu trữ hoặc bảo mật nhìn thấy; quốc gia được xác định từ địa chỉ IP</td>
+            <td data-policy-key="sections.1.rows.7.2">Xử lý trong quá trình cung cấp và bảo vệ dịch vụ mạng. Mã quốc gia được chuyển cùng địa chỉ cần kiểm tra đến các dịch vụ phân tích AI để nhận ra việc giả mạo thương hiệu địa phương; địa chỉ IP không được chuyển đến các dịch vụ này</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Tính toàn vẹn của ứng dụng</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Báo cáo lỗi</td>
             <td data-policy-key="sections.1.rows.10.1">Khi được bật rõ ràng trong ứng dụng: loại lỗi JavaScript và vị trí trong ngăn xếp đã loại bỏ thông tin nhạy cảm, phiên bản ứng dụng và hệ điều hành</td>
             <td data-policy-key="sections.1.rows.10.2">Gửi đến Sentry để chẩn đoán và sửa lỗi ứng dụng. Mặc định tắt; việc bật có hiệu lực sau khi khởi động lại ứng dụng. Liên kết đã kiểm tra, văn bản đã dán và nội dung tệp không được đưa vào. Sentry nhận địa chỉ IP gắn với kết nối. Tắt cài đặt sẽ dừng ghi nhận trong tương lai, nhưng không thể thu hồi báo cáo đã gửi.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Hình ảnh và ảnh chụp màn hình (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">Hình ảnh bạn chọn hoặc chia sẻ với ứng dụng, cùng văn bản và mã QR trong đó</td>
+            <td data-policy-key="sections.1.rows.11.2">Được đọc trên điện thoại của bạn bằng Google ML Kit; văn bản chữ Kirin còn được đọc bằng công cụ mã nguồn mở Tesseract. Ứng dụng không tải hình ảnh lên. Văn bản đọc được lưu trong lịch sử cục bộ như các văn bản đã kiểm tra khác; các liên kết tìm thấy trong đó có thể được gửi để kiểm tra trực tuyến.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Dữ liệu kỹ thuật của Google ML Kit (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Thông tin thiết bị và ứng dụng, mã định danh của lần cài đặt ứng dụng, cùng dữ liệu về hiệu năng, việc sử dụng và lỗi của thành phần này</td>
+            <td data-policy-key="sections.1.rows.12.2">Chính thành phần này gửi cho Google qua kết nối được mã hóa để chẩn đoán và phân tích việc sử dụng. Theo Google, hình ảnh và văn bản nhận dạng được trong đó không bị gửi đi.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Dữ liệu có thể rời khỏi thiết bị trong các trường hợp sau:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Bạn thực hiện kiểm tra URL, tên miền hoặc độ uy tín trực tuyến.</li>
-        <li data-policy-key="sections.4.list.1">Một kiểm tra trực tuyến đến bước đánh giá bằng AI, khi địa chỉ không kèm giá trị tham số và thông tin về trang công khai được gửi đến các nhà cung cấp AI.</li>
+        <li data-policy-key="sections.4.list.1">Một kiểm tra trực tuyến đến bước đánh giá bằng AI, khi địa chỉ không kèm giá trị tham số và thông tin về trang công khai được gửi đến các nhà cung cấp AI. Mã quốc gia xác định từ địa chỉ IP được gửi kèm.</li>
         <li data-policy-key="sections.4.list.2">Bạn nhấn “Kiểm tra tin nhắn này bằng AI” và xác nhận cảnh báo: nội dung của tin nhắn đó được gửi đến các dịch vụ của AlertLinkGuard và một nhà cung cấp dịch vụ phân tích AI. Nội dung không bao giờ được gửi tự động, trong nền hoặc như một phần của việc kiểm tra liên kết.</li>
         <li data-policy-key="sections.4.list.3">Ứng dụng cập nhật các bản dữ liệu đe dọa hoặc tệp kê khai cần thiết.</li>
         <li data-policy-key="sections.4.list.4">Ứng dụng gửi dữ liệu đo lường ngăn chặn lạm dụng hoặc vượt giới hạn.</li>
         <li data-policy-key="sections.4.list.5">Ứng dụng báo cáo URL hay tên miền đã xác nhận nguy hiểm đến dịch vụ AlertLinkGuard.</li>
         <li data-policy-key="sections.4.list.6">Ứng dụng xác minh tính toàn vẹn, đăng ký hoặc giao dịch mua một lần qua dịch vụ nền tảng tương ứng.</li>
         <li data-policy-key="sections.4.list.7">Nếu tạo báo cáo PDF và chọn chia sẻ, báo cáo có thể gồm tối đa 1000 ký tự đầu của nội dung đã phân tích và các kết quả suy ra như kết luận, tên miền phát hiện, chỉ báo đe dọa, thống kê ký tự, ngày và phiên bản ứng dụng. PDF được ghi tạm vào bộ nhớ đệm ứng dụng. Trên iOS, ứng dụng cố xóa PDF sau khi bảng chia sẻ hệ thống đóng; sau khi luồng chia sẻ Android quay lại, PDF vẫn nằm trong bộ nhớ đệm để ứng dụng nhận được chọn có thể hoàn tất nhập, và có thể còn ở đó đến khi hệ điều hành xóa bộ nhớ đệm hoặc ứng dụng bị gỡ. Hệ điều hành và ứng dụng bạn chọn nhận báo cáo xử lý bản sao đã chia sẻ theo điều khoản riêng; việc chia sẻ không gửi bản sao đó đến AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">Bạn gửi báo cáo kết quả bằng “Báo cáo kết quả này”.</li>
+        <li data-policy-key="sections.4.list.9">Tách biệt với các thao tác bảo mật: trên Android, khi đọc hình ảnh hoặc mã QR, thành phần Google ML Kit gửi cho Google dữ liệu kỹ thuật về việc sử dụng nó.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">Trong các trường hợp này, ứng dụng chỉ gửi thông tin cần để hoàn tất thao tác bảo mật. AlertLinkGuard không dùng SDK quảng cáo và không bán dữ liệu cá nhân.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Thời gian lưu giữ</h2>
       <p data-policy-key="sections.6.paragraphs.0">Cài đặt cục bộ, lịch sử và dữ liệu bộ nhớ đệm còn trên thiết bị đến khi bị xóa, đặt lại hoặc xóa cùng ứng dụng. Nếu chọn thời hạn tự động xóa lịch sử, lịch sử hết hạn bị xóa khi truy cập Lịch sử lần tiếp theo hoặc lưu mục mới; đây không phải quá trình nền khi ứng dụng đã đóng. PDF báo cáo tạm bị xóa sau khi luồng chia sẻ iOS hoàn tất nếu việc dọn dẹp thành công. Sau khi luồng chia sẻ Android quay lại, PDF vẫn trong bộ nhớ đệm để bảo vệ việc nhập của ứng dụng nhận được chọn; PDF có thể còn đến khi hệ điều hành xóa bộ nhớ đệm hoặc ứng dụng bị gỡ. Sau một lần chia sẻ thất bại hay không khả dụng, PDF bị xóa nếu việc dọn dẹp thành công.</p>
       <p data-policy-key="sections.6.paragraphs.1">Hồ sơ tra cứu, ngăn chặn lạm dụng và bảo mật trên máy chủ chỉ được giữ trong khoảng thời gian cần thiết một cách hợp lý để vận hành dịch vụ, điều tra lạm dụng, duy trì độ tin cậy và đáp ứng nghĩa vụ pháp lý. Nội dung tin nhắn được gửi để AI kiểm tra không được lưu trên máy chủ của AlertLinkGuard. Chúng tôi chỉ giữ các bộ đếm và bản ghi hạn mức của thao tác, trong đó không có nội dung cũng như dấu vân tay của nội dung.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Nhật ký về kiểm tra trực tuyến và chống lạm dụng, có chứa giá trị băm của mã định danh ứng dụng và địa chỉ IP, được xóa chậm nhất sau 180 ngày. Báo cáo kết quả được xóa sau khoảng 90 ngày.</p>
     </article>
 
     <article class="panel">

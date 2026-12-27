@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="Ikona AlertLinkGuard" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Zásady ochrany soukromí AlertLinkGuard</h1>
-          <p class="hero-meta" data-policy-key="effective">Datum účinnosti: 15. prosince 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Datum účinnosti: 27. prosince 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard je mobilní aplikace, která primárně funguje offline a pomáhá prozkoumat podezřelé odkazy, domény, QR obsah, text a soubory před jejich otevřením. Základní analýza znaků a textu probíhá lokálně v zařízení. Když uživatel spustí online kontrolu, aplikace odešle omezená data požadavku službám AlertLinkGuard, které se obracejí na poskytovatele informací o hrozbách, reputace domén a služeb AI vybrané společností AlertLinkGuard, aby bylo možné kontrolu dokončit. Pokud je ve vaší verzi aplikace dostupná funkce „Zkontrolovat tuto zprávu pomocí AI“, text zprávy se odešle jen tehdy, když klepnete na toto tlačítko a potvrdíte upozornění zobrazené pro tuto zprávu.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Bez reklamního sledování</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard v bezpečnostních kontrolách neobsahuje reklamní SDK ani analytiku třetích stran.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard neobsahuje reklamní SDK ani reklamní sledovací nástroje. V systému Android odesílá vestavěná komponenta Google ML Kit společnosti Google technické údaje o svém používání.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Volitelná diagnostika chyb</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Místní obsah</td>
-            <td data-policy-key="sections.1.rows.1.1">Vložený text, otevřené soubory, obsah QR, místní historie a nastavení</td>
+            <td data-policy-key="sections.1.rows.1.1">Vložený text, otevřené soubory, obsah QR, místní historie a nastavení; vámi vybrané obrázky a text z nich přečtený</td>
             <td data-policy-key="sections.1.rows.1.2">Především ve vašem zařízení</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Bezpečnostní telemetrie</td>
-            <td data-policy-key="sections.1.rows.6.1">Signály zneužití či opakovaných pokusů překročit limit, hlášení potvrzených nebezpečných URL</td>
+            <td data-policy-key="sections.1.rows.6.1">Signály zneužití či opakovaných pokusů překročit limit, hlášení potvrzených nebezpečných URL; hlášení výsledků, která odešlete pomocí „Nahlásit tento výsledek“ (adresa odkazu bez parametrů, zobrazený výsledek a vaše odpověď)</td>
             <td data-policy-key="sections.1.rows.6.2">Odesílá se na bezpečnostní koncové body AlertLinkGuard, je-li to nutné k ochraně služby</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Síťová metadata</td>
-            <td data-policy-key="sections.1.rows.7.1">Standardní metadata požadavku, například IP adresa a časové údaje viditelné pro hostingovou či bezpečnostní infrastrukturu</td>
-            <td data-policy-key="sections.1.rows.7.2">Zpracovávají se při poskytování a zabezpečování síťových služeb</td>
+            <td data-policy-key="sections.1.rows.7.1">Standardní metadata požadavku, například IP adresa a časové údaje viditelné pro hostingovou či bezpečnostní infrastrukturu; země určená podle IP adresy</td>
+            <td data-policy-key="sections.1.rows.7.2">Zpracovávají se při poskytování a zabezpečování síťových služeb. Kód země se spolu s kontrolovanou adresou předává službám analýzy AI, aby bylo možné rozpoznat napodobování místních značek; IP adresa se jim nepředává</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Integrita aplikace</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Hlášení chyb</td>
             <td data-policy-key="sections.1.rows.10.1">Po výslovném zapnutí v aplikaci: typ chyby JavaScript a umístění v zásobníku zbavené citlivých informací, verze aplikace a operačního systému</td>
             <td data-policy-key="sections.1.rows.10.2">Odesílají se službě Sentry pro diagnostiku a opravu chyb aplikace. Funkce je ve výchozím stavu vypnutá; zapnutí se projeví po restartu aplikace. Kontrolované odkazy, vložený text a obsah souborů se neposílají. Sentry obdrží IP adresu související s připojením. Vypnutí nastavení zastaví budoucí zaznamenávání, již odeslaná hlášení ale nelze odvolat.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Obrázky a snímky obrazovky (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">Obrázek, který vyberete nebo nasdílíte do aplikace, a text a QR kódy v něm</td>
+            <td data-policy-key="sections.1.rows.11.2">Čtou se ve vašem telefonu pomocí Google ML Kit a text v cyrilici také pomocí nástroje Tesseract s otevřeným zdrojovým kódem. Aplikace obrázek nikam nenahrává. Přečtený text se ukládá do místní historie jako jiný kontrolovaný text; odkazy v něm nalezené se mohou odeslat k online kontrole.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Technické údaje Google ML Kit (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Informace o zařízení a aplikaci, identifikátor instalace aplikace a údaje o výkonu, používání a chybách komponenty</td>
+            <td data-policy-key="sections.1.rows.12.2">Odesílá je společnosti Google sama komponenta šifrovaným připojením pro diagnostiku a analýzu používání. Podle společnosti Google se obrázky ani text v nich rozpoznaný neodesílají.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Údaje mohou opustit zařízení v následujících situacích:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Spustíte online kontrolu URL, domény nebo reputace.</li>
-        <li data-policy-key="sections.4.list.1">Online kontrola dosáhne fáze posouzení AI, ve které se poskytovatelům AI odesílá adresa bez hodnot parametrů a údaje o veřejné stránce.</li>
+        <li data-policy-key="sections.4.list.1">Online kontrola dosáhne fáze posouzení AI, ve které se poskytovatelům AI odesílá adresa bez hodnot parametrů a údaje o veřejné stránce. Spolu s nimi se odesílá kód země určený podle IP adresy.</li>
         <li data-policy-key="sections.4.list.2">Klepnete na „Zkontrolovat tuto zprávu pomocí AI“ a potvrdíte upozornění: text této zprávy se odešle službám AlertLinkGuard a poskytovateli služby analýzy pomocí AI. Nikdy se neodesílá automaticky, na pozadí ani jako součást kontroly odkazu.</li>
         <li data-policy-key="sections.4.list.3">Aplikace aktualizuje potřebné snímky údajů o hrozbách nebo manifesty.</li>
         <li data-policy-key="sections.4.list.4">Aplikace odešle telemetrii pro prevenci zneužití nebo o překročení limitů.</li>
         <li data-policy-key="sections.4.list.5">Aplikace nahlásí potvrzenou nebezpečnou URL nebo doménu službám AlertLinkGuard.</li>
         <li data-policy-key="sections.4.list.6">Aplikace ověří integritu aplikace, předplatné nebo jednorázový nákup u příslušné platformní služby.</li>
         <li data-policy-key="sections.4.list.7">Pokud vytvoříte zprávu PDF a rozhodnete se ji sdílet, může obsahovat až prvních 1000 znaků analyzovaného obsahu a odvozená zjištění, například hodnocení, nalezenou doménu, ukazatele hrozeb, statistiky znaků, datum a verzi aplikace. PDF se dočasně zapíše do mezipaměti aplikace. V iOS se je aplikace pokusí smazat po zavření systémového okna sdílení; po návratu ze sdílení v Android zůstává PDF v mezipaměti, aby vybraná přijímající aplikace mohla dokončit import, a může tam zůstat do vymazání mezipaměti operačním systémem nebo odstranění aplikace. Operační systém a zvolená přijímající aplikace zpracovávají sdílenou kopii podle vlastních podmínek; sdílení tuto kopii neodesílá AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">Odešlete hlášení výsledku pomocí „Nahlásit tento výsledek“.</li>
+        <li data-policy-key="sections.4.list.9">Nezávisle na bezpečnostních úkonech: v systému Android odesílá komponenta Google ML Kit při čtení obrázků nebo QR kódů společnosti Google technické údaje o svém používání.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">V těchto případech aplikace odesílá pouze informace potřebné k dokončení bezpečnostní akce. AlertLinkGuard nepoužívá reklamní SDK a neprodává osobní údaje.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Doba uchovávání</h2>
       <p data-policy-key="sections.6.paragraphs.0">Místní nastavení, historie a data v mezipaměti zůstávají v zařízení, dokud je nesmažete, neresetujete nebo neodstraníte s aplikací. Pokud zvolíte dobu automatického smazání historie, prošlé záznamy se odstraní při dalším přístupu k Historii nebo při uložení nového záznamu; nejde o proces běžící na pozadí při zavřené aplikaci. Dočasné PDF se smaže po dokončení sdílení v iOS, pokud vyčištění proběhne úspěšně. Po návratu ze sdílení v Android zůstává PDF v mezipaměti, aby nebyl narušen import do zvolené přijímající aplikace; může tam zůstat do vymazání mezipaměti operačním systémem nebo odstranění aplikace. Po neúspěšném nebo nedostupném sdílení se PDF smaže, pokud vyčištění proběhne úspěšně.</p>
       <p data-policy-key="sections.6.paragraphs.1">Serverové záznamy kontrol, prevence zneužití a bezpečnosti se uchovávají jen tak dlouho, jak je přiměřeně nutné pro provoz služby, vyšetření zneužití, udržení spolehlivosti a plnění zákonných povinností. Text zprávy odeslaný ke kontrole pomocí AI se na serverech AlertLinkGuard neukládá. Uchováváme pouze počitadla a záznam operace v evidenci limitu, který neobsahuje text ani jeho otisk.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Záznamy protokolu o online kontrolách a ochraně proti zneužití, které obsahují hashe identifikátoru aplikace a IP adresy, se mažou nejpozději po 180 dnech. Hlášení výsledků se mažou přibližně po 90 dnech.</p>
     </article>
 
     <article class="panel">

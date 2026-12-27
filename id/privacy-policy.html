@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="Ikon AlertLinkGuard" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Kebijakan Privasi AlertLinkGuard</h1>
-          <p class="hero-meta" data-policy-key="effective">Tanggal berlaku: 15 Desember 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Tanggal berlaku: 27 Desember 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard adalah aplikasi seluler yang mengutamakan pemrosesan luring untuk membantu memeriksa tautan, domain, isi QR, teks, dan berkas yang mencurigakan sebelum dibuka. Analisis karakter dan teks dasar berjalan secara lokal di perangkat. Ketika pengguna menjalankan pemeriksaan daring, aplikasi mengirim data permintaan terbatas ke layanan AlertLinkGuard, yang kemudian menghubungi penyedia informasi ancaman, reputasi domain, dan layanan AI yang dipilih AlertLinkGuard agar pemeriksaan dapat diselesaikan. Jika fungsi "Periksa pesan ini dengan AI" tersedia di versi aplikasi Anda, teks pesan dikirim hanya jika Anda mengetuk tombol itu dan mengonfirmasi peringatan yang ditampilkan untuk pesan tersebut.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Tanpa pelacakan iklan</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard tidak menyertakan SDK iklan atau analitik pihak ketiga di dalam pemeriksaan keamanan.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard tidak menyertakan SDK iklan atau pelacak iklan. Di Android, komponen bawaan Google ML Kit mengirim data teknis tentang penggunaannya sendiri ke Google.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Diagnostik kesalahan opsional</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Konten lokal</td>
-            <td data-policy-key="sections.1.rows.1.1">Teks yang Anda tempel, berkas yang Anda buka, isi QR, riwayat lokal, pengaturan</td>
+            <td data-policy-key="sections.1.rows.1.1">Teks yang Anda tempel, berkas yang Anda buka, isi QR, riwayat lokal, pengaturan; gambar yang Anda pilih dan teks yang dibaca darinya</td>
             <td data-policy-key="sections.1.rows.1.2">Terutama di perangkat Anda</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Telemetri keamanan</td>
-            <td data-policy-key="sections.1.rows.6.1">Sinyal penyalahgunaan atau upaya berulang melampaui batas, laporan ancaman untuk URL berbahaya yang terkonfirmasi</td>
+            <td data-policy-key="sections.1.rows.6.1">Sinyal penyalahgunaan atau upaya berulang melampaui batas, laporan ancaman untuk URL berbahaya yang terkonfirmasi; laporan hasil yang Anda kirim dengan "Laporkan hasil ini" (alamat tautan tanpa parameter, hasil yang ditampilkan, dan jawaban Anda)</td>
             <td data-policy-key="sections.1.rows.6.2">Dikirim ke titik layanan keamanan AlertLinkGuard ketika diperlukan untuk melindungi layanan</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Metadata jaringan</td>
-            <td data-policy-key="sections.1.rows.7.1">Metadata permintaan standar seperti alamat IP dan waktu yang terlihat oleh infrastruktur hosting atau keamanan</td>
-            <td data-policy-key="sections.1.rows.7.2">Diproses sebagai bagian dari penyediaan dan pengamanan layanan jaringan</td>
+            <td data-policy-key="sections.1.rows.7.1">Metadata permintaan standar seperti alamat IP dan waktu yang terlihat oleh infrastruktur hosting atau keamanan; negara yang ditentukan dari alamat IP</td>
+            <td data-policy-key="sections.1.rows.7.2">Diproses sebagai bagian dari penyediaan dan pengamanan layanan jaringan. Kode negara diteruskan ke layanan analisis AI bersama alamat yang diperiksa agar peniruan merek lokal dapat dikenali; alamat IP tidak diteruskan ke layanan tersebut</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Integritas aplikasi</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Laporan kesalahan</td>
             <td data-policy-key="sections.1.rows.10.1">Jika diaktifkan secara eksplisit dalam aplikasi: jenis kesalahan JavaScript dan lokasi tumpukan yang dibersihkan dari informasi sensitif, versi aplikasi, serta versi sistem operasi</td>
             <td data-policy-key="sections.1.rows.10.2">Dikirim ke Sentry untuk membantu mendiagnosis dan memperbaiki kesalahan aplikasi. Fitur ini nonaktif secara bawaan; pengaktifan berlaku setelah aplikasi dimulai ulang. Tautan yang diperiksa, teks yang ditempel, dan isi berkas tidak disertakan. Sentry menerima alamat IP yang terkait dengan koneksi. Menonaktifkan pengaturan menghentikan pencatatan berikutnya, tetapi laporan yang sudah dikirim tidak dapat ditarik kembali.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Gambar dan tangkapan layar (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">Gambar yang Anda pilih atau bagikan ke aplikasi, serta teks dan kode QR di dalamnya</td>
+            <td data-policy-key="sections.1.rows.11.2">Dibaca di ponsel Anda oleh Google ML Kit dan, untuk teks Kiril, juga oleh mesin sumber terbuka Tesseract. Aplikasi tidak mengunggah gambar tersebut. Teks yang dibaca disimpan dalam riwayat lokal seperti teks lain yang diperiksa; tautan yang ditemukan di dalamnya dapat dikirim untuk pemeriksaan daring.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Data teknis Google ML Kit (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Informasi perangkat dan aplikasi, pengenal pemasangan aplikasi, serta data kinerja, penggunaan, dan kesalahan komponen</td>
+            <td data-policy-key="sections.1.rows.12.2">Dikirim ke Google oleh komponen itu sendiri melalui koneksi terenkripsi untuk diagnostik dan analisis penggunaan. Menurut Google, gambar dan teks yang dikenali di dalamnya tidak dikirim.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Data dapat keluar dari perangkat dalam situasi berikut:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Anda menjalankan pemeriksaan URL, domain, atau reputasi daring.</li>
-        <li data-policy-key="sections.4.list.1">Pemeriksaan daring mencapai tahap peninjauan AI, yaitu saat alamat tanpa nilai parameter dan keterangan tentang halaman publik dikirim ke penyedia AI.</li>
+        <li data-policy-key="sections.4.list.1">Pemeriksaan daring mencapai tahap peninjauan AI, yaitu saat alamat tanpa nilai parameter dan keterangan tentang halaman publik dikirim ke penyedia AI. Kode negara yang ditentukan dari alamat IP ikut dikirim.</li>
         <li data-policy-key="sections.4.list.2">Anda mengetuk "Periksa pesan ini dengan AI" dan mengonfirmasi peringatan: teks pesan tersebut dikirim ke layanan AlertLinkGuard dan ke penyedia layanan analisis AI. Teks tidak pernah dikirim secara otomatis, di latar belakang, atau sebagai bagian dari pemeriksaan tautan.</li>
         <li data-policy-key="sections.4.list.3">Aplikasi memperbarui salinan data ancaman atau manifes yang diperlukan.</li>
         <li data-policy-key="sections.4.list.4">Aplikasi mengirim telemetri pencegahan penyalahgunaan atau pelampauan batas.</li>
         <li data-policy-key="sections.4.list.5">Aplikasi melaporkan URL atau domain berbahaya yang terkonfirmasi ke layanan AlertLinkGuard.</li>
         <li data-policy-key="sections.4.list.6">Aplikasi memverifikasi integritas aplikasi, langganan, atau pembelian sekali bayar dengan layanan platform terkait.</li>
         <li data-policy-key="sections.4.list.7">Jika Anda membuat laporan PDF dan memilih membagikannya, laporan dapat menyertakan hingga 1000 karakter pertama dari konten yang dianalisis dan temuan turunan seperti hasil penilaian, domain yang terdeteksi, indikator ancaman, statistik karakter, tanggal, dan versi aplikasi. PDF ditulis sementara ke cache aplikasi. Pada iOS, aplikasi mencoba menghapusnya setelah lembar berbagi sistem ditutup; setelah alur berbagi Android selesai, PDF tetap berada di cache aplikasi agar aplikasi penerima yang Anda pilih dapat menyelesaikan impor, dan dapat tetap tersimpan sampai sistem operasi membersihkan cache atau aplikasi dihapus. Sistem operasi dan aplikasi yang Anda pilih untuk menerima laporan memproses salinan yang dibagikan menurut ketentuan masing-masing; berbagi tidak mengirim salinan tersebut ke AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">Anda mengirim laporan hasil dengan "Laporkan hasil ini".</li>
+        <li data-policy-key="sections.4.list.9">Terpisah dari tindakan keamanan: di Android, saat gambar atau kode QR dibaca, komponen Google ML Kit mengirim data teknis tentang penggunaannya ke Google.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">Dalam kasus ini, aplikasi hanya mengirim informasi yang diperlukan untuk menyelesaikan tindakan keamanan. AlertLinkGuard tidak menggunakan SDK iklan dan tidak menjual data pribadi.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Penyimpanan Data</h2>
       <p data-policy-key="sections.6.paragraphs.0">Pengaturan lokal, riwayat, dan data cache tetap berada di perangkat sampai dihapus, direset, atau dihapus bersama aplikasi. Jika Anda memilih periode penghapusan otomatis riwayat, riwayat kedaluwarsa dihapus ketika Riwayat diakses lagi atau entri baru disimpan; proses ini tidak berjalan di latar belakang saat aplikasi ditutup. PDF laporan sementara dihapus setelah alur berbagi iOS selesai jika pembersihan berhasil. Setelah alur berbagi Android selesai, PDF tetap berada di cache aplikasi untuk melindungi proses impor aplikasi penerima yang Anda pilih; PDF dapat tetap tersimpan sampai sistem operasi membersihkan cache atau aplikasi dihapus. PDF dihapus setelah berbagi gagal atau tidak tersedia jika pembersihan berhasil.</p>
       <p data-policy-key="sections.6.paragraphs.1">Catatan pencarian, pencegahan penyalahgunaan, dan keamanan di server hanya disimpan selama yang secara wajar diperlukan untuk mengoperasikan layanan, menyelidiki penyalahgunaan, menjaga keandalan, dan memenuhi kewajiban hukum. Teks pesan yang dikirim untuk pemeriksaan AI tidak disimpan oleh server AlertLinkGuard. Kami hanya menyimpan penghitung dan catatan kuota operasi tersebut, yang tidak memuat teks maupun sidik jarinya.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Catatan log pemeriksaan daring dan perlindungan dari penyalahgunaan, yang berisi hash pengenal aplikasi dan alamat IP, dihapus paling lambat setelah 180 hari. Laporan hasil dihapus setelah sekitar 90 hari.</p>
     </article>
 
     <article class="panel">

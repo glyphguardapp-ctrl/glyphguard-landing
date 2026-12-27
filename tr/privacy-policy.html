@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuard simgesi" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">AlertLinkGuard Gizlilik Politikası</h1>
-          <p class="hero-meta" data-policy-key="effective">Yürürlük tarihi: 15 Aralık 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Yürürlük tarihi: 27 Aralık 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard, şüpheli bağlantıları, alan adlarını, QR içeriklerini, metinleri ve dosyaları açmadan önce incelemeye yardımcı olan, öncelikle çevrimdışı çalışan bir mobil uygulamadır. Temel karakter ve metin analizi cihazda yerel olarak yapılır. Kullanıcı çevrimiçi bir kontrol başlattığında uygulama sınırlı istek verilerini AlertLinkGuard hizmetlerine gönderir; bu hizmetler de kontrolün tamamlanabilmesi için AlertLinkGuard’ın seçtiği tehdit bilgisi, alan adı itibarı ve yapay zekâ hizmet sağlayıcılarına başvurur. Uygulamanın sizdeki sürümünde “Bu mesajı yapay zekâ ile kontrol et” işlevi varsa, bir mesajın metni yalnızca bu düğmeye dokunup o mesaj için gösterilen uyarıyı onaylarsanız gönderilir.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Reklam takibi yok</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard, güvenlik kontrollerinde reklam SDK’ları veya üçüncü taraf analiz araçları içermez.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard, reklam SDK’ları veya reklam izleyicileri içermez. Android’de yerleşik Google ML Kit bileşeni, kendi kullanımıyla ilgili teknik verileri Google’a gönderir.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">İsteğe bağlı hata tanılama</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Yerel içerik</td>
-            <td data-policy-key="sections.1.rows.1.1">Yapıştırdığınız metinler, açtığınız dosyalar, QR içerikleri, yerel geçmiş ve ayarlar</td>
+            <td data-policy-key="sections.1.rows.1.1">Yapıştırdığınız metinler, açtığınız dosyalar, QR içerikleri, yerel geçmiş ve ayarlar; seçtiğiniz resimler ve bunlardan okunan metin</td>
             <td data-policy-key="sections.1.rows.1.2">Çoğunlukla cihazınızda</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Güvenlik telemetrisi</td>
-            <td data-policy-key="sections.1.rows.6.1">Kötüye kullanım veya tekrarlanan limit aşımı girişimi sinyalleri, doğrulanmış tehlikeli URL’ler için tehdit bildirimleri</td>
+            <td data-policy-key="sections.1.rows.6.1">Kötüye kullanım veya tekrarlanan limit aşımı girişimi sinyalleri, doğrulanmış tehlikeli URL’ler için tehdit bildirimleri; “Bu sonucu bildir” ile gönderdiğiniz sonuç bildirimleri (parametresiz link adresi, gösterilen sonuç ve yanıtınız)</td>
             <td data-policy-key="sections.1.rows.6.2">Hizmeti korumak gerektiğinde AlertLinkGuard güvenlik uç noktalarına gönderilir</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Ağ üst verileri</td>
-            <td data-policy-key="sections.1.rows.7.1">Barındırma veya güvenlik altyapısının gördüğü IP adresi ve zaman bilgisi gibi standart istek üst verileri</td>
-            <td data-policy-key="sections.1.rows.7.2">Ağ hizmetlerinin sunulması ve korunması kapsamında işlenir</td>
+            <td data-policy-key="sections.1.rows.7.1">Barındırma veya güvenlik altyapısının gördüğü IP adresi ve zaman bilgisi gibi standart istek üst verileri; IP adresinden belirlenen ülke</td>
+            <td data-policy-key="sections.1.rows.7.2">Ağ hizmetlerinin sunulması ve korunması kapsamında işlenir. Yerel markaların taklit edildiğini anlayabilmeleri için ülke kodu, kontrol edilen adresle birlikte yapay zekâ analiz hizmetlerine iletilir; IP adresi bu hizmetlere iletilmez</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Uygulama bütünlüğü</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Hata raporları</td>
             <td data-policy-key="sections.1.rows.10.1">Uygulamada açıkça etkinleştirildiğinde: hassas bilgilerden arındırılmış JavaScript hata türü ve yığın konumu, uygulama sürümü ve işletim sistemi sürümü</td>
             <td data-policy-key="sections.1.rows.10.2">Uygulama hatalarını tanılamak ve düzeltmek için Sentry’ye gönderilir. Varsayılan olarak kapalıdır; etkinleştirme uygulama yeniden başlatıldıktan sonra geçerli olur. Kontrol edilen bağlantılar, yapıştırılan metin ve dosya içerikleri hariç tutulur. Sentry, bağlantıyla ilişkili IP adresini alır. Ayarın kapatılması gelecekteki kayıtları durdurur, ancak daha önce gönderilmiş raporlar geri alınamaz.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Resimler ve ekran görüntüleri (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">Seçtiğiniz veya uygulamayla paylaştığınız bir resim ile içindeki metin ve QR kodları</td>
+            <td data-policy-key="sections.1.rows.11.2">Telefonunuzda Google ML Kit tarafından, Kiril alfabesindeki metinler ayrıca açık kaynaklı Tesseract motoru tarafından okunur. Uygulama resmi yüklemez. Okunan metin, kontrol edilen diğer metinler gibi yerel geçmişte tutulur; içinde bulunan linkler çevrimiçi kontrol için gönderilebilir.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Google ML Kit teknik verileri (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Cihaz ve uygulama bilgileri, uygulama kurulumuna ait bir tanımlayıcı ve bileşenin performansı, kullanımı ve hatalarıyla ilgili veriler</td>
+            <td data-policy-key="sections.1.rows.12.2">Tanılama ve kullanım analizi için bileşenin kendisi tarafından şifreli bağlantıyla Google’a gönderilir. Google’a göre resimler ve bunlarda tanınan metin gönderilmez.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Veriler aşağıdaki durumlarda cihazdan çıkabilir:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Çevrimiçi URL, alan adı veya itibar kontrolü yaptığınızda.</li>
-        <li data-policy-key="sections.4.list.1">Çevrimiçi bir kontrol, parametre değerleri çıkarılmış adresin ve herkese açık sayfaya ilişkin bilgilerin yapay zekâ sağlayıcılarına gönderildiği yapay zekâ inceleme aşamasına ulaştığında.</li>
+        <li data-policy-key="sections.4.list.1">Çevrimiçi bir kontrol, parametre değerleri çıkarılmış adresin ve herkese açık sayfaya ilişkin bilgilerin yapay zekâ sağlayıcılarına gönderildiği yapay zekâ inceleme aşamasına ulaştığında. IP adresinden belirlenen ülke kodu da bunlarla birlikte gönderilir.</li>
         <li data-policy-key="sections.4.list.2">“Bu mesajı yapay zekâ ile kontrol et” düğmesine dokunup uyarıyı onaylarsınız: o mesajın metni AlertLinkGuard hizmetlerine ve bir yapay zekâ analiz hizmeti sağlayıcısına gönderilir. Metin hiçbir zaman otomatik olarak, arka planda veya bir bağlantı kontrolünün parçası olarak gönderilmez.</li>
         <li data-policy-key="sections.4.list.3">Uygulama gerekli tehdit verisi anlık görüntülerini veya manifestlerini yenilediğinde.</li>
         <li data-policy-key="sections.4.list.4">Uygulama kötüye kullanım önleme veya limit aşımı telemetrisi gönderdiğinde.</li>
         <li data-policy-key="sections.4.list.5">Uygulama doğrulanmış tehlikeli bir URL veya alan adını AlertLinkGuard hizmetlerine bildirdiğinde.</li>
         <li data-policy-key="sections.4.list.6">Uygulama, ilgili platform hizmeti üzerinden uygulama bütünlüğünü, aboneliği veya tek seferlik satın almayı doğruladığında.</li>
         <li data-policy-key="sections.4.list.7">PDF raporu oluşturup paylaşmayı seçerseniz rapor, analiz edilen içeriğin ilk 1000 karakterine kadarını ve sonuç, tespit edilen alan adı, tehdit göstergeleri, karakter istatistikleri, tarih ve uygulama sürümü gibi türetilmiş bulguları içerebilir. PDF geçici olarak uygulama önbelleğine yazılır. iOS’ta uygulama, sistem paylaşım penceresi kapandıktan sonra PDF’yi silmeye çalışır; Android paylaşım akışı döndükten sonra, seçtiğiniz alıcı uygulamanın içe aktarmayı tamamlayabilmesi için PDF uygulama önbelleğinde kalır ve işletim sistemi önbelleği temizleyene veya uygulama kaldırılana kadar kalabilir. İşletim sistemi ve raporu alması için seçtiğiniz uygulama, paylaştığınız kopyayı kendi koşulları altında işler; paylaşım bu kopyayı AlertLinkGuard’a göndermez.</li>
+        <li data-policy-key="sections.4.list.8">“Bu sonucu bildir” ile bir sonuç bildirimi gönderdiğinizde.</li>
+        <li data-policy-key="sections.4.list.9">Güvenlik işlemlerinden bağımsız olarak: Android’de resimler veya QR kodları okunurken Google ML Kit bileşeni, kullanımıyla ilgili teknik verileri Google’a gönderir.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">Bu durumlarda uygulama yalnızca güvenlik işlemini tamamlamak için gereken bilgileri gönderir. AlertLinkGuard reklam SDK’ları kullanmaz ve kişisel verileri satmaz.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Saklama Süreleri</h2>
       <p data-policy-key="sections.6.paragraphs.0">Yerel ayarlar, geçmiş ve önbelleğe alınmış veriler silinene, sıfırlanana veya uygulamayla birlikte kaldırılana kadar cihazınızda kalır. Geçmiş için otomatik silme süresi seçerseniz süresi dolan geçmiş, Geçmiş bir sonraki kez açıldığında veya yeni kayıt kaydedildiğinde silinir; uygulama kapalıyken çalışan bir arka plan işlemi değildir. Temizlik başarılı olduğunda geçici PDF raporu iOS paylaşım akışı tamamlandıktan sonra silinir. Android paylaşım akışı döndükten sonra PDF, seçtiğiniz alıcı uygulamanın içe aktarmasını korumak için uygulama önbelleğinde kalır; işletim sistemi önbelleği temizleyene veya uygulama kaldırılana kadar kalabilir. Paylaşım başarısız olduğunda ya da kullanılamadığında PDF, temizlik başarılı olursa silinir.</p>
       <p data-policy-key="sections.6.paragraphs.1">Sunucudaki sorgu, kötüye kullanım önleme ve güvenlik kayıtları yalnızca hizmeti işletmek, kötüye kullanımı araştırmak, güvenilirliği korumak ve yasal yükümlülükleri yerine getirmek için makul ölçüde gereken süre boyunca tutulur. Yapay zekâ kontrolüne gönderilen mesaj metni AlertLinkGuard sunucularında saklanmaz. Yalnızca sayaçları ve işlemin kota kaydını tutarız; bu kayıt ne metni ne de metnin parmak izini içerir.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Çevrimiçi kontrollere ve kötüye kullanıma karşı korumaya ilişkin, uygulama tanımlayıcısının ve IP adresinin karma (hash) değerlerini içeren günlük kayıtları en geç 180 gün sonra silinir. Sonuç bildirimleri yaklaşık 90 gün sonra silinir.</p>
     </article>
 
     <article class="panel">

@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuard 아이콘" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">AlertLinkGuard 개인정보 처리방침</h1>
-          <p class="hero-meta" data-policy-key="effective">시행일: 2026년 12월 15일</p>
+          <p class="hero-meta" data-policy-key="effective">시행일: 2026년 12월 27일</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard는 의심스러운 링크, 도메인, QR 내용, 텍스트 및 파일을 열기 전에 살펴볼 수 있도록 돕는 오프라인 우선 모바일 앱입니다. 기본 문자 및 텍스트 분석은 기기에서 로컬로 실행됩니다. 사용자가 온라인 검사를 실행하면, 앱은 제한된 요청 데이터를 AlertLinkGuard 서비스로 보내며, 이 서비스는 검사를 완료하기 위해 AlertLinkGuard가 선택한 위협 정보, 도메인 평판 및 AI 서비스 제공업체에 조회합니다. 사용 중인 앱 버전에 “이 메시지를 AI로 검사” 기능이 있는 경우, 메시지 본문은 해당 버튼을 누르고 그 메시지에 대해 표시되는 경고를 확인한 경우에만 전송됩니다.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">광고 추적 없음</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard는 보안 검사에 광고 SDK나 제3자 분석 도구를 포함하지 않습니다.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard에는 광고 SDK나 광고 추적기가 포함되어 있지 않습니다. Android에서는 내장된 Google ML Kit 구성 요소가 자체 사용에 관한 기술 데이터를 Google에 보냅니다.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">선택적 오류 진단</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">기기 내 콘텐츠</td>
-            <td data-policy-key="sections.1.rows.1.1">붙여넣은 텍스트, 연 파일, QR 내용, 로컬 기록 및 설정</td>
+            <td data-policy-key="sections.1.rows.1.1">붙여넣은 텍스트, 연 파일, QR 내용, 로컬 기록 및 설정; 선택한 이미지와 이미지에서 읽은 텍스트</td>
             <td data-policy-key="sections.1.rows.1.2">주로 사용자의 기기</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">보안 측정 정보</td>
-            <td data-policy-key="sections.1.rows.6.1">악용 또는 반복적인 한도 초과 시도 신호, 위험이 확인된 URL의 위협 보고</td>
+            <td data-policy-key="sections.1.rows.6.1">악용 또는 반복적인 한도 초과 시도 신호, 위험이 확인된 URL의 위협 보고; “이 결과 신고”로 보내는 결과 신고(매개변수를 뺀 링크 주소, 표시된 결과, 사용자의 답변)</td>
             <td data-policy-key="sections.1.rows.6.2">서비스 보호에 필요할 때 AlertLinkGuard 보안 엔드포인트로 전송</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">네트워크 메타데이터</td>
-            <td data-policy-key="sections.1.rows.7.1">호스팅 또는 보안 인프라에서 확인하는 IP 주소와 시간 정보 등의 일반 요청 메타데이터</td>
-            <td data-policy-key="sections.1.rows.7.2">네트워크 서비스 제공 및 보안 유지 과정에서 처리</td>
+            <td data-policy-key="sections.1.rows.7.1">호스팅 또는 보안 인프라에서 확인하는 IP 주소와 시간 정보 등의 일반 요청 메타데이터; IP 주소로 확인한 국가</td>
+            <td data-policy-key="sections.1.rows.7.2">네트워크 서비스 제공 및 보안 유지 과정에서 처리. 국가 코드는 현지 브랜드 사칭을 알아볼 수 있도록 검사 대상 주소와 함께 AI 분석 서비스에 전달되며, IP 주소는 전달되지 않습니다</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">앱 무결성</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">오류 보고</td>
             <td data-policy-key="sections.1.rows.10.1">앱에서 명시적으로 켠 경우: 민감한 정보를 제거한 JavaScript 오류 유형과 스택 위치, 앱 버전 및 운영체제 버전</td>
             <td data-policy-key="sections.1.rows.10.2">앱 오류의 진단과 수정을 돕기 위해 Sentry로 전송합니다. 기본적으로 꺼져 있으며, 켜는 설정은 앱을 다시 시작한 뒤 적용됩니다. 검사한 링크, 붙여넣은 텍스트와 파일 내용은 제외됩니다. Sentry는 연결에 관련된 IP 주소를 받습니다. 설정을 끄면 이후 기록은 중단되지만 이미 보낸 보고는 회수할 수 없습니다.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">이미지 및 스크린샷(Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">사용자가 선택하거나 앱에 공유한 이미지와 그 안의 텍스트 및 QR 코드</td>
+            <td data-policy-key="sections.1.rows.11.2">휴대폰에서 Google ML Kit로 읽으며, 키릴 문자 텍스트는 오픈 소스 엔진 Tesseract로도 읽습니다. 앱은 이미지를 업로드하지 않습니다. 읽은 텍스트는 검사한 다른 텍스트와 마찬가지로 로컬 기록에 저장되고, 그 안에서 찾은 링크는 온라인 검사를 위해 전송될 수 있습니다.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Google ML Kit 기술 데이터(Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">기기 및 앱 정보, 앱 설치 식별자, 구성 요소의 성능·사용·오류에 관한 데이터</td>
+            <td data-policy-key="sections.1.rows.12.2">진단 및 사용 분석을 위해 구성 요소가 암호화된 연결로 Google에 직접 보냅니다. Google에 따르면 이미지와 이미지에서 인식한 텍스트는 전송되지 않습니다.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">다음 상황에서는 데이터가 기기 밖으로 나갈 수 있습니다.</p>
       <ul>
         <li data-policy-key="sections.4.list.0">온라인 URL, 도메인 또는 평판 검사를 실행할 때.</li>
-        <li data-policy-key="sections.4.list.1">온라인 검사가 AI 검토 단계에 도달할 때. 이 단계에서는 매개변수 값을 뺀 주소와 공개 페이지에 관한 정보가 AI 제공업체로 전송됩니다.</li>
+        <li data-policy-key="sections.4.list.1">온라인 검사가 AI 검토 단계에 도달할 때. 이 단계에서는 매개변수 값을 뺀 주소와 공개 페이지에 관한 정보가 AI 제공업체로 전송됩니다. IP 주소로 확인한 국가 코드도 함께 전송됩니다.</li>
         <li data-policy-key="sections.4.list.2">“이 메시지를 AI로 검사”을(를) 누르고 경고를 확인하는 경우: 해당 메시지의 본문이 AlertLinkGuard 서비스와 AI 분석 서비스 제공업체로 전송됩니다. 본문은 자동으로, 백그라운드에서 또는 링크 검사의 일부로 전송되는 일이 없습니다.</li>
         <li data-policy-key="sections.4.list.3">필요한 위협 데이터 스냅샷이나 매니페스트를 갱신할 때.</li>
         <li data-policy-key="sections.4.list.4">악용 방지 또는 한도 초과 관련 측정 정보를 보낼 때.</li>
         <li data-policy-key="sections.4.list.5">위험이 확인된 URL이나 도메인을 AlertLinkGuard 서비스에 보고할 때.</li>
         <li data-policy-key="sections.4.list.6">관련 플랫폼 서비스를 통해 앱 무결성, 구독 또는 일회성 구매를 검증할 때.</li>
         <li data-policy-key="sections.4.list.7">PDF 보고서를 만들고 공유하면 분석된 내용의 처음 최대 1000자와 판정, 감지된 도메인, 위협 지표, 문자 통계, 날짜, 앱 버전 등의 분석 결과가 포함될 수 있습니다. PDF는 앱 캐시에 임시로 저장됩니다. iOS에서는 시스템 공유 창이 닫힌 뒤 앱이 PDF 삭제를 시도합니다. Android 공유 흐름에서 돌아온 뒤에는 선택한 수신 앱이 가져오기를 끝낼 수 있도록 PDF가 앱 캐시에 남으며, 운영체제가 캐시를 지우거나 앱이 삭제될 때까지 남을 수 있습니다. 운영체제와 선택한 수신 앱은 각자의 약관에 따라 공유한 사본을 처리합니다. 공유 동작은 그 사본을 AlertLinkGuard로 보내지 않습니다.</li>
+        <li data-policy-key="sections.4.list.8">“이 결과 신고”로 결과 신고를 보내는 경우.</li>
+        <li data-policy-key="sections.4.list.9">보안 작업과 별개로, Android에서 이미지나 QR 코드를 읽을 때 Google ML Kit 구성 요소가 사용에 관한 기술 데이터를 Google에 보냅니다.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">이 경우 앱은 보안 작업을 완료하는 데 필요한 정보만 전송합니다. AlertLinkGuard는 광고 SDK를 사용하지 않으며 개인정보를 판매하지 않습니다.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. 보관 기간</h2>
       <p data-policy-key="sections.6.paragraphs.0">로컬 설정, 기록 및 캐시 데이터는 삭제, 초기화 또는 앱과 함께 제거될 때까지 기기에 남습니다. 기록 자동 삭제 기간을 선택하면 만료된 기록은 다음에 기록에 접근하거나 새 항목을 저장할 때 삭제됩니다. 앱이 닫힌 동안 작동하는 백그라운드 작업이 아닙니다. 임시 보고서 PDF는 iOS 공유 흐름이 끝나고 정리가 성공하면 삭제됩니다. Android 공유 흐름에서 돌아온 뒤에는 선택한 수신 앱의 가져오기를 보호하기 위해 PDF가 앱 캐시에 남으며, 운영체제가 캐시를 지우거나 앱이 삭제될 때까지 남을 수 있습니다. 공유가 실패하거나 이용할 수 없는 경우에도 정리가 성공하면 PDF를 삭제합니다.</p>
       <p data-policy-key="sections.6.paragraphs.1">서버의 조회, 악용 방지 및 보안 기록은 서비스 운영, 악용 조사, 신뢰성 유지 및 법적 의무 이행에 합리적으로 필요한 기간 동안만 보관합니다. AI 검사에 보낸 메시지 본문은 AlertLinkGuard 서버에 저장되지 않습니다. 당사는 카운터와 해당 작업의 할당량 기록만 보관하며, 여기에는 본문도 본문의 지문도 들어 있지 않습니다.</p>
+      <p data-policy-key="sections.6.paragraphs.2">앱 식별자와 IP 주소의 해시가 포함된 온라인 검사 및 악용 방지 로그 기록은 늦어도 180일 후에 삭제됩니다. 결과 신고는 약 90일 후에 삭제됩니다.</p>
     </article>
 
     <article class="panel">

@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuard 图标" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">AlertLinkGuard 隐私政策</h1>
-          <p class="hero-meta" data-policy-key="effective">生效日期：2026 年 12 月 15 日</p>
+          <p class="hero-meta" data-policy-key="effective">生效日期：2026 年 12 月 27 日</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard 是一款优先在设备上处理数据的移动应用，帮助用户在打开之前检查可疑链接、域名、QR 内容、文本和文件。基础字符和文本分析在设备本地运行。当用户运行在线检查时，应用会向 AlertLinkGuard 服务发送有限的请求数据，这些服务会查询 AlertLinkGuard 选择的威胁情报、域名信誉和 AI 服务商，以完成检查。如果您所用版本的应用提供“用 AI 检查这条消息”功能，只有在您点按该按钮并确认针对该消息显示的警告后，消息文本才会被发送。</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">无广告跟踪</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard 的安全检查不包含广告 SDK 或第三方分析工具。</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard 不包含广告 SDK 或广告跟踪器。在 Android 上，内置的 Google ML Kit 组件会向 Google 发送有关其自身使用情况的技术数据。</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">可选崩溃诊断</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">本地内容</td>
-            <td data-policy-key="sections.1.rows.1.1">粘贴的文本、打开的文件、QR 内容、本地历史记录和设置</td>
+            <td data-policy-key="sections.1.rows.1.1">粘贴的文本、打开的文件、QR 内容、本地历史记录和设置；您选择的图片以及从中读取的文字</td>
             <td data-policy-key="sections.1.rows.1.2">主要在您的设备上</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">安全遥测</td>
-            <td data-policy-key="sections.1.rows.6.1">滥用或重复超限尝试的信号，以及已确认危险 URL 的威胁报告</td>
+            <td data-policy-key="sections.1.rows.6.1">滥用或重复超限尝试的信号，以及已确认危险 URL 的威胁报告；您通过“报告此结果”发送的结果报告（不含参数的链接地址、显示的结果和您的回答）</td>
             <td data-policy-key="sections.1.rows.6.2">在保护服务所需时发送至 AlertLinkGuard 安全端点</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">网络元数据</td>
-            <td data-policy-key="sections.1.rows.7.1">托管或安全基础设施可见的标准请求元数据，例如 IP 地址和时间</td>
-            <td data-policy-key="sections.1.rows.7.2">在提供及保护网络服务时处理</td>
+            <td data-policy-key="sections.1.rows.7.1">托管或安全基础设施可见的标准请求元数据，例如 IP 地址和时间；根据 IP 地址确定的国家/地区</td>
+            <td data-policy-key="sections.1.rows.7.2">在提供及保护网络服务时处理。国家/地区代码会与被检查的地址一起传给 AI 分析服务，以便识别对当地品牌的仿冒；IP 地址不会传给这些服务</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">应用完整性</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">崩溃报告</td>
             <td data-policy-key="sections.1.rows.10.1">仅当用户在应用中明确启用时：经清理的 JavaScript 错误类型和堆栈位置、应用版本及操作系统版本</td>
             <td data-policy-key="sections.1.rows.10.2">发送至 Sentry，帮助诊断和修复应用错误。默认关闭；启用后需重启应用才生效。不包含被检查的链接、粘贴文本和文件内容。Sentry 会收到连接的 IP 地址。关闭设置会停止今后的采集，但无法撤回已经发送的报告。</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">图片和截图（Android）</td>
+            <td data-policy-key="sections.1.rows.11.1">您选择或分享给应用的图片，以及其中的文字和 QR 码</td>
+            <td data-policy-key="sections.1.rows.11.2">在您的手机上由 Google ML Kit 读取，西里尔字母文字还会由开源引擎 Tesseract 读取。应用不会上传图片。读取的文字与其他检查过的文本一样保存在本地历史记录中；其中找到的链接可能会发送进行在线检查。</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Google ML Kit 技术数据（Android）</td>
+            <td data-policy-key="sections.1.rows.12.1">设备和应用信息、应用安装标识符，以及该组件的性能、使用和错误数据</td>
+            <td data-policy-key="sections.1.rows.12.2">由该组件通过加密连接发送给 Google，用于诊断和使用情况分析。据 Google 说明，图片及从中识别的文字不会被发送。</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">在以下情况下，数据可能离开设备：</p>
       <ul>
         <li data-policy-key="sections.4.list.0">您运行在线 URL、域名或信誉检查。</li>
-        <li data-policy-key="sections.4.list.1">在线检查进入 AI 审查阶段，此时不含参数值的地址和有关公开页面的信息会发送至 AI 服务商。</li>
+        <li data-policy-key="sections.4.list.1">在线检查进入 AI 审查阶段，此时不含参数值的地址和有关公开页面的信息会发送至 AI 服务商。根据 IP 地址确定的国家/地区代码会一并发送。</li>
         <li data-policy-key="sections.4.list.2">您点按“用 AI 检查这条消息”并确认警告：该消息的文本会发送到 AlertLinkGuard 服务和 AI 分析服务提供商。文本绝不会自动发送、在后台发送或作为链接检查的一部分发送。</li>
         <li data-policy-key="sections.4.list.3">应用刷新必要的威胁快照或清单。</li>
         <li data-policy-key="sections.4.list.4">应用发送防滥用或超限遥测。</li>
         <li data-policy-key="sections.4.list.5">应用向 AlertLinkGuard 服务报告已确认危险的 URL 或域名。</li>
         <li data-policy-key="sections.4.list.6">应用通过相应平台服务验证应用完整性、订阅或一次性购买。</li>
         <li data-policy-key="sections.4.list.7">如果您生成 PDF 报告并选择分享，报告可能包含被分析内容的前最多 1 000 个字符，以及判定、检测到的域名、威胁指标、字符统计、日期和应用版本等结果。PDF 会临时写入应用缓存。在 iOS 上，应用会在系统分享窗口关闭后尝试删除 PDF；Android 分享流程返回后，PDF 会留在应用缓存，以便您选定的接收应用完成导入，并可能保留到操作系统清除缓存或应用被移除。操作系统和您选择的接收应用按各自条款处理所分享的副本；分享不会将该副本发送至 AlertLinkGuard。</li>
+        <li data-policy-key="sections.4.list.8">您通过“报告此结果”发送结果报告。</li>
+        <li data-policy-key="sections.4.list.9">与安全操作无关：在 Android 上读取图片或 QR 码时，Google ML Kit 组件会向 Google 发送有关其使用情况的技术数据。</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">在这些情况下，应用仅发送完成安全操作所需的信息。AlertLinkGuard 不使用广告 SDK，也不出售个人数据。</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. 保存期限</h2>
       <p data-policy-key="sections.6.paragraphs.0">本地设置、历史记录和缓存数据保留在设备上，直到被删除、重置或随应用移除。若您选择了历史自动删除期限，过期记录会在下次访问历史记录或保存新记录时删除；应用关闭时，这不是一个后台过程。iOS 分享流程完成后，如清理成功，临时 PDF 报告会被删除。Android 分享流程返回后，PDF 会留在缓存中，保护您选定的接收应用的导入过程；可能保留到操作系统清除缓存或应用被移除。分享失败或不可用后，如清理成功，PDF 会被删除。</p>
       <p data-policy-key="sections.6.paragraphs.1">服务器端查询、防滥用和安全记录仅保留合理需要的时间，用于运行服务、调查滥用、保持可靠性和履行法律义务。发送进行 AI 检查的消息文本不会存储在 AlertLinkGuard 服务器上。我们只保留计数器和该操作的额度记录，其中既不包含文本，也不包含文本的指纹。</p>
+      <p data-policy-key="sections.6.paragraphs.2">在线检查和防滥用的日志记录包含应用标识符和 IP 地址的哈希值，最多保留 180 天后删除。结果报告在约 90 天后删除。</p>
     </article>
 
     <article class="panel">

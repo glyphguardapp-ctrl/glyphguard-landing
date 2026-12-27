@@ -374,7 +374,7 @@
         <img class="logo" src="./icon.png" alt="AlertLinkGuard icon" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">AlertLinkGuard Privacy Policy</h1>
-          <p class="hero-meta" data-policy-key="effective">Effective date: December 15, 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Effective date: December 27, 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard is an offline-first mobile app that helps people inspect suspicious links, domains, QR content, text, and files before opening them. Core character and text analysis runs locally on the device. When a user runs an online check, the app sends limited request data to AlertLinkGuard services, which consult threat-intelligence, domain-reputation, and AI service providers selected by AlertLinkGuard so the check can complete. Where the "Check this message with AI" function is available in your version of the app, the text of a message is sent only if you tap that button and confirm the warning shown for that message.</p>
@@ -390,7 +390,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">No ad tracking</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard does not include advertising SDKs or third-party analytics inside security checks.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard does not include advertising SDKs or advertising trackers. On Android, the built-in Google ML Kit component sends Google technical data about its own use.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Optional crash diagnostics</p>
@@ -419,7 +419,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Local content</td>
-            <td data-policy-key="sections.1.rows.1.1">Text you paste, files you open, QR payloads, local history, settings</td>
+            <td data-policy-key="sections.1.rows.1.1">Text you paste, files you open, QR payloads, local history, settings; pictures you choose and the text read from them</td>
             <td data-policy-key="sections.1.rows.1.2">Mainly on your device</td>
           </tr>
           <tr>
@@ -444,13 +444,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Security telemetry</td>
-            <td data-policy-key="sections.1.rows.6.1">Abuse or repeated over-limit attempt signals, threat reports for confirmed dangerous URLs</td>
+            <td data-policy-key="sections.1.rows.6.1">Abuse or repeated over-limit attempt signals, threat reports for confirmed dangerous URLs; result reports you send with "Report this result" (the link address without parameters, the result shown, and your answer)</td>
             <td data-policy-key="sections.1.rows.6.2">Sent to AlertLinkGuard security endpoints when needed to protect the service</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Network metadata</td>
-            <td data-policy-key="sections.1.rows.7.1">Standard request metadata such as IP address and timing seen by hosting or security infrastructure</td>
-            <td data-policy-key="sections.1.rows.7.2">Processed as part of delivering and securing network services</td>
+            <td data-policy-key="sections.1.rows.7.1">Standard request metadata such as IP address and timing seen by hosting or security infrastructure; the country determined from the IP address</td>
+            <td data-policy-key="sections.1.rows.7.2">Processed as part of delivering and securing network services. The country code is passed to AI analysis services together with the checked address, so that imitation of local brands can be recognized; the IP address is not passed to them</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">App integrity</td>
@@ -466,6 +466,16 @@
             <td data-policy-key="sections.1.rows.10.0">Crash reports</td>
             <td data-policy-key="sections.1.rows.10.1">When explicitly enabled in the app: sanitized JavaScript error type and stack location, app version, and OS version</td>
             <td data-policy-key="sections.1.rows.10.2">Sent to Sentry to help diagnose and fix app errors. This is off by default; enabling takes effect after restarting the app. Checked links, pasted text, and file contents are excluded. Sentry receives the IP address associated with the connection. Turning the setting off stops future captures, but reports already sent cannot be recalled.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Pictures and screenshots (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">A picture you choose or share with the app, and the text and QR codes in it</td>
+            <td data-policy-key="sections.1.rows.11.2">Read on your phone by Google ML Kit and, for Cyrillic text, by the open-source Tesseract engine. The app does not upload the picture. The text read from it is kept in local history like other checked text; links found in it can be sent for an online check.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Google ML Kit technical data (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Device and app information, an identifier of the app installation, and data about the performance, use, and errors of the component</td>
+            <td data-policy-key="sections.1.rows.12.2">Sent to Google by the component over an encrypted connection for diagnostics and usage analytics. According to Google, pictures and the text recognized in them are not sent.</td>
           </tr>
         </tbody>
       </table>
@@ -503,13 +513,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Data may leave the device in the following situations:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">You run an online URL, domain, or reputation check.</li>
-        <li data-policy-key="sections.4.list.1">An online check reaches the AI review stage, where the address without parameter values and facts about the public page are sent to the AI providers.</li>
+        <li data-policy-key="sections.4.list.1">An online check reaches the AI review stage, where the address without parameter values and facts about the public page are sent to the AI providers. The country code determined from the IP address is sent with them.</li>
         <li data-policy-key="sections.4.list.2">You tap "Check this message with AI" and confirm the warning: the text of that message is sent to AlertLinkGuard services and an AI analysis service provider. It is never sent automatically, in the background, or as part of a link check.</li>
         <li data-policy-key="sections.4.list.3">The app refreshes required threat snapshots or manifests.</li>
         <li data-policy-key="sections.4.list.4">The app sends abuse-prevention or over-limit telemetry.</li>
         <li data-policy-key="sections.4.list.5">The app reports a confirmed dangerous URL or domain to AlertLinkGuard services.</li>
         <li data-policy-key="sections.4.list.6">The app verifies app integrity, a subscription, or a one-time purchase with the relevant platform service.</li>
         <li data-policy-key="sections.4.list.7">If you generate a PDF report and choose to share it, the report can include up to the first 1,000 characters of analyzed content and derived findings such as a verdict, detected domain, threat indicators, character statistics, date, and app version. The PDF is written temporarily to the app cache. On iOS the app attempts to delete it after the system share sheet closes; after the Android share flow returns, the PDF remains in the app cache so a receiving app can finish importing it if you selected one, and may remain until the operating system clears the cache or the app is removed. The operating system and the app you select to receive the report process the copy you share under their own terms; sharing does not send that copy to AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">You send a result report with "Report this result".</li>
+        <li data-policy-key="sections.4.list.9">Separately from security actions, on Android the Google ML Kit component sends Google technical data about its use when pictures or QR codes are read.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">In these cases, the app sends only the information needed to complete the security action. AlertLinkGuard does not use ad SDKs and does not sell personal data.</p>
     </article>
@@ -526,6 +538,7 @@
       <h2 data-policy-key="sections.6.heading">7. Retention</h2>
       <p data-policy-key="sections.6.paragraphs.0">Local settings, history, and cached data remain on your device until deleted, reset, or removed with the app. If you select a history auto-delete period, expired history is removed the next time History is accessed or a new entry is saved; it is not a background process while the app is closed. A temporary report PDF is deleted after the iOS share flow completes when cleanup succeeds. After the Android share flow returns, the PDF remains in the app cache to protect a receiving app's import if you selected one; it may remain until the operating system clears the cache or the app is removed. A PDF is deleted after a failed or unavailable share when cleanup succeeds.</p>
       <p data-policy-key="sections.6.paragraphs.1">Server-side lookup, abuse-prevention, and security records are kept only for as long as reasonably needed to operate the service, investigate abuse, maintain reliability, and meet legal obligations. Message text sent for an AI check is not stored by AlertLinkGuard servers. We keep only counters and the quota record of the operation, which contains neither the text nor a fingerprint of it.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Log records of online checks and abuse protection, which contain hashes of the app identifier and IP address, are deleted after no more than 180 days. Result reports are deleted after about 90 days.</p>
     </article>
 
     <article class="panel">

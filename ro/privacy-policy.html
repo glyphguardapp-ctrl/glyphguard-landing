@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="Pictograma AlertLinkGuard" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Politica de confidențialitate AlertLinkGuard</h1>
-          <p class="hero-meta" data-policy-key="effective">Data intrării în vigoare: 15 decembrie 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Data intrării în vigoare: 27 decembrie 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard este o aplicație mobilă care funcționează în primul rând offline și ajută utilizatorii să examineze linkuri, domenii, conținut QR, texte și fișiere suspecte înainte de a le deschide. Analiza de bază a caracterelor și a textului se desfășoară local, pe dispozitiv. Când un utilizator efectuează o verificare online, aplicația trimite date limitate ale cererii către serviciile AlertLinkGuard, care consultă furnizori de informații despre amenințări, de reputație a domeniilor și de servicii AI aleși de AlertLinkGuard, pentru a finaliza verificarea. Atunci când funcția „Verifică acest mesaj cu IA” este disponibilă în versiunea ta a aplicației, textul unui mesaj este trimis doar dacă atingi acest buton și confirmi avertismentul afișat pentru acel mesaj.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Fără urmărire publicitară</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard nu include SDK-uri publicitare sau analize ale terților în verificările de securitate.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard nu include SDK-uri publicitare sau instrumente de urmărire publicitară. Pe Android, componenta integrată Google ML Kit trimite către Google date tehnice despre propria utilizare.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Diagnosticarea opțională a erorilor</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Conținut local</td>
-            <td data-policy-key="sections.1.rows.1.1">Textul lipit, fișierele deschise, conținutul QR, istoricul local și setările</td>
+            <td data-policy-key="sections.1.rows.1.1">Textul lipit, fișierele deschise, conținutul QR, istoricul local și setările; imaginile alese de dumneavoastră și textul citit din ele</td>
             <td data-policy-key="sections.1.rows.1.2">În principal pe dispozitivul dumneavoastră</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Telemetrie de securitate</td>
-            <td data-policy-key="sections.1.rows.6.1">Semnale de abuz sau încercări repetate de depășire a limitelor, rapoarte pentru URL-uri periculoase confirmate</td>
+            <td data-policy-key="sections.1.rows.6.1">Semnale de abuz sau încercări repetate de depășire a limitelor, rapoarte pentru URL-uri periculoase confirmate; raportări ale rezultatelor trimise cu „Raportează acest rezultat” (adresa linkului fără parametri, rezultatul afișat și răspunsul dumneavoastră)</td>
             <td data-policy-key="sections.1.rows.6.2">Trimisă către punctele de securitate AlertLinkGuard când este necesar pentru protejarea serviciului</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Metadate de rețea</td>
-            <td data-policy-key="sections.1.rows.7.1">Metadate standard ale cererilor, precum adresa IP și informațiile de timp văzute de infrastructura de găzduire sau securitate</td>
-            <td data-policy-key="sections.1.rows.7.2">Prelucrate ca parte a furnizării și securizării serviciilor de rețea</td>
+            <td data-policy-key="sections.1.rows.7.1">Metadate standard ale cererilor, precum adresa IP și informațiile de timp văzute de infrastructura de găzduire sau securitate; țara stabilită pe baza adresei IP</td>
+            <td data-policy-key="sections.1.rows.7.2">Prelucrate ca parte a furnizării și securizării serviciilor de rețea. Codul țării este transmis serviciilor de analiză AI împreună cu adresa verificată, pentru a recunoaște imitarea mărcilor locale; adresa IP nu le este transmisă</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Integritatea aplicației</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Rapoarte de erori</td>
             <td data-policy-key="sections.1.rows.10.1">Când sunt activate explicit în aplicație: tipul erorii JavaScript și poziția din stivă, curățate de informații sensibile, versiunea aplicației și versiunea sistemului de operare</td>
             <td data-policy-key="sections.1.rows.10.2">Trimise către Sentry pentru diagnosticarea și remedierea erorilor aplicației. Funcția este dezactivată implicit; activarea are efect după repornirea aplicației. Linkurile verificate, textul lipit și conținutul fișierelor sunt excluse. Sentry primește adresa IP asociată conexiunii. Dezactivarea setării oprește înregistrările viitoare, dar rapoartele deja trimise nu pot fi retrase.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Imagini și capturi de ecran (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">O imagine pe care o alegeți sau o trimiteți către aplicație, precum și textul și codurile QR din ea</td>
+            <td data-policy-key="sections.1.rows.11.2">Sunt citite pe telefonul dumneavoastră de Google ML Kit și, pentru textul chirilic, și de motorul open-source Tesseract. Aplicația nu încarcă imaginea. Textul citit este păstrat în istoricul local ca orice alt text verificat; linkurile găsite în el pot fi trimise pentru o verificare online.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Date tehnice Google ML Kit (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Informații despre dispozitiv și aplicație, un identificator al instalării aplicației și date despre performanța, utilizarea și erorile componentei</td>
+            <td data-policy-key="sections.1.rows.12.2">Trimise către Google chiar de componentă, printr-o conexiune criptată, pentru diagnosticare și analiza utilizării. Potrivit Google, imaginile și textul recunoscut în ele nu sunt trimise.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Datele pot părăsi dispozitivul în următoarele situații:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Efectuați o verificare online a unui URL, domeniu sau reputații.</li>
-        <li data-policy-key="sections.4.list.1">O verificare online ajunge la etapa de evaluare AI, în care adresa fără valorile parametrilor și informații despre pagina publică sunt trimise furnizorilor AI.</li>
+        <li data-policy-key="sections.4.list.1">O verificare online ajunge la etapa de evaluare AI, în care adresa fără valorile parametrilor și informații despre pagina publică sunt trimise furnizorilor AI. Împreună cu acestea este trimis codul țării stabilit pe baza adresei IP.</li>
         <li data-policy-key="sections.4.list.2">Atingi „Verifică acest mesaj cu IA” și confirmi avertismentul: textul acelui mesaj este trimis către serviciile AlertLinkGuard și către un furnizor de serviciu de analiză cu IA. Nu este trimis niciodată automat, în fundal sau ca parte a unei verificări de linkuri.</li>
         <li data-policy-key="sections.4.list.3">Aplicația actualizează copiile de date despre amenințări sau manifestele necesare.</li>
         <li data-policy-key="sections.4.list.4">Aplicația trimite telemetrie pentru prevenirea abuzurilor sau privind depășirea limitelor.</li>
         <li data-policy-key="sections.4.list.5">Aplicația raportează un URL sau domeniu periculos confirmat către serviciile AlertLinkGuard.</li>
         <li data-policy-key="sections.4.list.6">Aplicația verifică integritatea aplicației, un abonament sau o achiziție unică prin serviciul platformei relevante.</li>
         <li data-policy-key="sections.4.list.7">Dacă generați un raport PDF și alegeți să îl distribuiți, acesta poate include până la primele 1000 de caractere ale conținutului analizat și constatări derivate precum evaluarea, domeniul detectat, indicatorii de amenințare, statisticile caracterelor, data și versiunea aplicației. PDF-ul este scris temporar în memoria cache a aplicației. În iOS, aplicația încearcă să îl șteargă după închiderea ferestrei de distribuire a sistemului; după revenirea din fluxul de distribuire Android, PDF-ul rămâne în memoria cache pentru ca aplicația destinatară aleasă să poată termina importul și poate rămâne până când sistemul de operare golește memoria cache sau aplicația este eliminată. Sistemul de operare și aplicația destinatară aleasă prelucrează copia distribuită conform propriilor condiții; distribuirea nu trimite acea copie către AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">Trimiteți o raportare a unui rezultat cu „Raportează acest rezultat”.</li>
+        <li data-policy-key="sections.4.list.9">Independent de acțiunile de securitate: pe Android, la citirea imaginilor sau a codurilor QR, componenta Google ML Kit trimite către Google date tehnice despre utilizarea sa.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">În aceste cazuri, aplicația trimite doar informațiile necesare pentru finalizarea acțiunii de securitate. AlertLinkGuard nu folosește SDK-uri publicitare și nu vinde date personale.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Perioada de păstrare</h2>
       <p data-policy-key="sections.6.paragraphs.0">Setările locale, istoricul și datele cache rămân pe dispozitiv până la ștergere, resetare sau eliminare împreună cu aplicația. Dacă selectați o perioadă de ștergere automată a istoricului, istoricul expirat se elimină la următoarea accesare a Istoricului sau salvare a unei înregistrări noi; nu este un proces de fundal când aplicația este închisă. PDF-ul temporar al raportului se șterge după finalizarea distribuirii în iOS dacă curățarea reușește. După revenirea din distribuire în Android, PDF-ul rămâne în memoria cache pentru a proteja importul aplicației destinatare alese; poate rămâne până când sistemul de operare golește memoria cache sau aplicația este eliminată. PDF-ul se șterge după o distribuire eșuată ori indisponibilă dacă curățarea reușește.</p>
       <p data-policy-key="sections.6.paragraphs.1">Înregistrările serverului privind verificările, prevenirea abuzurilor și securitatea sunt păstrate doar atât timp cât este în mod rezonabil necesar pentru operarea serviciului, investigarea abuzurilor, menținerea fiabilității și îndeplinirea obligațiilor legale. Textul unui mesaj trimis pentru o verificare cu IA nu este stocat de serverele AlertLinkGuard. Păstrăm doar contoare și înregistrarea operațiunii din evidența cotei, care nu conține nici textul, nici o amprentă a lui.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Înregistrările din jurnal privind verificările online și protecția împotriva abuzurilor, care conțin hashuri ale identificatorului aplicației și ale adresei IP, sunt șterse după cel mult 180 de zile. Raportările rezultatelor sunt șterse după aproximativ 90 de zile.</p>
     </article>
 
     <article class="panel">

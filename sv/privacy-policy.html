@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuard-ikon" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">AlertLinkGuards integritetspolicy</h1>
-          <p class="hero-meta" data-policy-key="effective">Gäller från: 15 december 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Gäller från: 27 december 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard är en mobilapp som främst fungerar offline och hjälper användare att granska misstänkta länkar, domäner, QR-innehåll, text och filer innan de öppnas. Grundläggande tecken- och textanalys körs lokalt på enheten. När användaren kör en onlinekontroll skickar appen begränsade begärandedata till AlertLinkGuards tjänster, som i sin tur anlitar leverantörer av hotinformation, domänrykte och AI-tjänster som AlertLinkGuard valt för att kontrollen ska kunna slutföras. När funktionen ”Kontrollera det här meddelandet med AI” finns i din version av appen skickas texten i ett meddelande bara om du trycker på den knappen och bekräftar varningen som visas för det meddelandet.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Ingen reklamspårning</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuard innehåller inga reklam-SDK:er eller tredjepartsanalyser i säkerhetskontrollerna.</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuard innehåller inga reklam-SDK:er eller reklamspårare. På Android skickar den inbyggda komponenten Google ML Kit tekniska uppgifter om sin egen användning till Google.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Valfri feldiagnostik</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Lokalt innehåll</td>
-            <td data-policy-key="sections.1.rows.1.1">Text du klistrar in, filer du öppnar, QR-innehåll, lokal historik och inställningar</td>
+            <td data-policy-key="sections.1.rows.1.1">Text du klistrar in, filer du öppnar, QR-innehåll, lokal historik och inställningar; bilder du väljer och texten som läses från dem</td>
             <td data-policy-key="sections.1.rows.1.2">Främst på din enhet</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Säkerhetstelemetri</td>
-            <td data-policy-key="sections.1.rows.6.1">Signaler om missbruk eller upprepade försök att överskrida gränser, hotrapporter för bekräftat farliga URL:er</td>
+            <td data-policy-key="sections.1.rows.6.1">Signaler om missbruk eller upprepade försök att överskrida gränser, hotrapporter för bekräftat farliga URL:er; rapporter om resultat som du skickar med ”Rapportera det här resultatet” (länkens adress utan parametrar, det visade resultatet och ditt svar)</td>
             <td data-policy-key="sections.1.rows.6.2">Skickas till AlertLinkGuards säkerhetsändpunkter när det behövs för att skydda tjänsten</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Nätverksmetadata</td>
-            <td data-policy-key="sections.1.rows.7.1">Vanliga begärandemetadata, såsom IP-adress och tidsuppgifter, som värd- eller säkerhetsinfrastrukturen ser</td>
-            <td data-policy-key="sections.1.rows.7.2">Behandlas som en del av att leverera och säkra nätverkstjänster</td>
+            <td data-policy-key="sections.1.rows.7.1">Vanliga begärandemetadata, såsom IP-adress och tidsuppgifter, som värd- eller säkerhetsinfrastrukturen ser; landet som fastställs utifrån IP-adressen</td>
+            <td data-policy-key="sections.1.rows.7.2">Behandlas som en del av att leverera och säkra nätverkstjänster. Landskoden skickas till AI-analystjänster tillsammans med den kontrollerade adressen, så att efterlikningar av lokala varumärken kan upptäckas; IP-adressen skickas inte till dem</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Appintegritet</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Felrapporter</td>
             <td data-policy-key="sections.1.rows.10.1">När det uttryckligen aktiverats i appen: JavaScript-feltyp och plats i stacken som rensats från känslig information, appversion och operativsystemversion</td>
             <td data-policy-key="sections.1.rows.10.2">Skickas till Sentry för att diagnostisera och åtgärda appfel. Detta är avstängt som standard; aktivering får effekt efter att appen startats om. Kontrollerade länkar, inklistrad text och filinnehåll ingår inte. Sentry får IP-adressen som hör till anslutningen. Om inställningen stängs av stoppas framtida insamling, men redan skickade rapporter kan inte återkallas.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Bilder och skärmbilder (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">En bild som du väljer eller delar med appen samt texten och QR-koderna i den</td>
+            <td data-policy-key="sections.1.rows.11.2">Läses på din telefon av Google ML Kit och, för kyrillisk text, även av Tesseract, som har öppen källkod. Appen laddar inte upp bilden. Den lästa texten sparas i den lokala historiken som annan kontrollerad text; länkar som hittas i den kan skickas för en onlinekontroll.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Tekniska uppgifter från Google ML Kit (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Enhets- och appinformation, en identifierare för appinstallationen samt uppgifter om komponentens prestanda, användning och fel</td>
+            <td data-policy-key="sections.1.rows.12.2">Skickas till Google av komponenten själv via en krypterad anslutning för diagnostik och användningsanalys. Enligt Google skickas inte bilder eller den text som känns igen i dem.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Uppgifter kan lämna enheten i följande situationer:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Du kör en onlinekontroll av URL, domän eller rykte.</li>
-        <li data-policy-key="sections.4.list.1">En onlinekontroll når steget med AI-bedömning, där adressen utan parametervärden och uppgifter om den offentliga sidan skickas till AI-leverantörerna.</li>
+        <li data-policy-key="sections.4.list.1">En onlinekontroll når steget med AI-bedömning, där adressen utan parametervärden och uppgifter om den offentliga sidan skickas till AI-leverantörerna. Landskoden som fastställs utifrån IP-adressen skickas med.</li>
         <li data-policy-key="sections.4.list.2">Du trycker på ”Kontrollera det här meddelandet med AI” och bekräftar varningen: texten i det meddelandet skickas till AlertLinkGuards tjänster och till en leverantör av en AI-analystjänst. Den skickas aldrig automatiskt, i bakgrunden eller som en del av en länkkontroll.</li>
         <li data-policy-key="sections.4.list.3">Appen uppdaterar nödvändiga ögonblicksbilder av hotdata eller manifest.</li>
         <li data-policy-key="sections.4.list.4">Appen skickar telemetri för att förebygga missbruk eller om överskridna gränser.</li>
         <li data-policy-key="sections.4.list.5">Appen rapporterar en bekräftat farlig URL eller domän till AlertLinkGuards tjänster.</li>
         <li data-policy-key="sections.4.list.6">Appen verifierar appintegritet, en prenumeration eller ett engångsköp med relevant plattformstjänst.</li>
         <li data-policy-key="sections.4.list.7">Om du skapar en PDF-rapport och väljer att dela den kan rapporten innehålla upp till de första 1000 tecknen i det analyserade innehållet samt härledda resultat, såsom bedömning, upptäckt domän, hotindikatorer, teckenstatistik, datum och appversion. PDF-filen skrivs tillfälligt till appens cache. På iOS försöker appen radera den när systemets delningsruta stängs; när delningsflödet i Android återvänder ligger PDF-filen kvar i appens cache så att en mottagarapp du valt kan slutföra importen, och den kan ligga kvar tills operativsystemet tömmer cachen eller appen tas bort. Operativsystemet och appen du väljer som mottagare behandlar den delade kopian enligt sina egna villkor; delningen skickar inte kopian till AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">Du skickar en rapport om ett resultat med ”Rapportera det här resultatet”.</li>
+        <li data-policy-key="sections.4.list.9">Oberoende av säkerhetsåtgärderna: på Android skickar komponenten Google ML Kit tekniska uppgifter om sin användning till Google när bilder eller QR-koder läses.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">I dessa fall skickar appen endast den information som behövs för säkerhetsåtgärden. AlertLinkGuard använder inga reklam-SDK:er och säljer inte personuppgifter.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Lagringstid</h2>
       <p data-policy-key="sections.6.paragraphs.0">Lokala inställningar, historik och cachedata finns kvar på din enhet tills de raderas, återställs eller tas bort med appen. Om du väljer en tidsgräns för automatisk historikradering tas utgången historik bort nästa gång Historik öppnas eller en ny post sparas; detta sker inte som en bakgrundsprocess medan appen är stängd. En tillfällig rapport-PDF raderas efter avslutad delning i iOS om rensningen lyckas. När delningsflödet i Android återvänder ligger PDF-filen kvar i appens cache för att skydda importen till en mottagarapp du valt; den kan ligga kvar tills operativsystemet tömmer cachen eller appen tas bort. Efter en misslyckad eller otillgänglig delning raderas PDF-filen om rensningen lyckas.</p>
       <p data-policy-key="sections.6.paragraphs.1">Serverposter för kontroller, missbruksförebyggande och säkerhet lagras endast så länge det skäligen behövs för att driva tjänsten, utreda missbruk, upprätthålla tillförlitlighet och uppfylla lagkrav. Meddelandetext som skickats för en AI-kontroll lagras inte på AlertLinkGuards servrar. Vi behåller bara räknare och kvotposten för åtgärden, som varken innehåller texten eller ett fingeravtryck av den.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Loggposter om onlinekontroller och skydd mot missbruk, som innehåller hashvärden av appens identifierare och IP-adressen, raderas senast efter 180 dagar. Rapporter om resultat raderas efter ungefär 90 dagar.</p>
     </article>
 
     <article class="panel">

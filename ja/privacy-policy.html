@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuardのアイコン" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">AlertLinkGuardのプライバシーポリシー</h1>
-          <p class="hero-meta" data-policy-key="effective">施行日：2026年12月15日</p>
+          <p class="hero-meta" data-policy-key="effective">施行日：2026年12月27日</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuardは、不審なリンク、ドメイン、QRの内容、テキスト、ファイルを開く前に確認するための、オフライン処理を優先したモバイルアプリです。基本的な文字・テキスト解析は端末内で行います。ユーザーがオンライン検査を実行すると、アプリは限定的なリクエストデータをAlertLinkGuardのサービスへ送信します。同サービスは検査を完了するために、AlertLinkGuardが選んだ脅威情報、ドメインの評判、AIの各サービス提供者に照会します。お使いのバージョンのアプリで「このメッセージをAIでチェック」機能が利用できる場合、メッセージの本文が送信されるのは、そのボタンをタップし、そのメッセージについて表示される警告を確認したときだけです。</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">広告による追跡なし</p>
-          <p data-policy-key="summaries.2.1">AlertLinkGuardのセキュリティ検査には、広告SDKや第三者の解析ツールを組み込んでいません。</p>
+          <p data-policy-key="summaries.2.1">AlertLinkGuardには、広告SDKや広告トラッカーは含まれていません。Androidでは、内蔵のGoogle ML Kitコンポーネントが、自身の利用に関する技術データをGoogleに送信します。</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">任意のエラー診断</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">端末内の内容</td>
-            <td data-policy-key="sections.1.rows.1.1">貼り付けたテキスト、開いたファイル、QRの内容、端末内の履歴、設定</td>
+            <td data-policy-key="sections.1.rows.1.1">貼り付けたテキスト、開いたファイル、QRの内容、端末内の履歴、設定、選択した画像とそこから読み取ったテキスト</td>
             <td data-policy-key="sections.1.rows.1.2">主にユーザーの端末内</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">セキュリティの測定情報</td>
-            <td data-policy-key="sections.1.rows.6.1">不正利用や制限超過の繰り返し試行の信号、危険と確認されたURLの脅威報告</td>
+            <td data-policy-key="sections.1.rows.6.1">不正利用や制限超過の繰り返し試行の信号、危険と確認されたURLの脅威報告、「この結果を報告」から送信された結果の報告（パラメータを除いたリンクのアドレス、表示された結果、お客様の回答）</td>
             <td data-policy-key="sections.1.rows.6.2">サービスを保護する必要がある場合に、AlertLinkGuardのセキュリティ用エンドポイントへ送信</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">ネットワークのメタデータ</td>
-            <td data-policy-key="sections.1.rows.7.1">ホスティングやセキュリティ基盤が確認するIPアドレス、時刻などの標準的なリクエスト情報</td>
-            <td data-policy-key="sections.1.rows.7.2">ネットワークサービスの提供と保護の一環として処理</td>
+            <td data-policy-key="sections.1.rows.7.1">ホスティングやセキュリティ基盤が確認するIPアドレス、時刻などの標準的なリクエスト情報、IPアドレスから判定した国</td>
+            <td data-policy-key="sections.1.rows.7.2">ネットワークサービスの提供と保護の一環として処理。国コードは、現地ブランドの偽装を見分けるため、検査対象のアドレスとともにAI分析サービスへ渡されます。IPアドレスは渡されません</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">アプリの完全性</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">エラー報告</td>
             <td data-policy-key="sections.1.rows.10.1">アプリ内で明示的に有効にした場合：機密情報を取り除いたJavaScriptエラーの種類とスタック内の位置、アプリのバージョン、OSのバージョン</td>
             <td data-policy-key="sections.1.rows.10.2">アプリのエラーを診断・修正するためにSentryへ送信します。初期設定では無効で、有効化はアプリの再起動後に反映されます。検査したリンク、貼り付けたテキスト、ファイルの内容は含めません。Sentryは接続に関連するIPアドレスを受け取ります。設定を無効にすると以後の記録は停止しますが、送信済みの報告は取り消せません。</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">画像とスクリーンショット（Android）</td>
+            <td data-policy-key="sections.1.rows.11.1">選択した画像、またはアプリに共有した画像と、その中のテキストおよびQRコード</td>
+            <td data-policy-key="sections.1.rows.11.2">端末上でGoogle ML Kitが読み取ります。キリル文字のテキストは、オープンソースのエンジンTesseractでも読み取ります。アプリは画像をアップロードしません。読み取ったテキストは、検査したほかのテキストと同様に端末内の履歴に保存されます。その中で見つかったリンクは、オンライン検査のために送信されることがあります。</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Google ML Kitの技術データ（Android）</td>
+            <td data-policy-key="sections.1.rows.12.1">端末とアプリの情報、アプリのインストール識別子、コンポーネントの性能・利用・エラーに関するデータ</td>
+            <td data-policy-key="sections.1.rows.12.2">診断と利用状況の分析のため、コンポーネント自身が暗号化された接続でGoogleに送信します。Googleによると、画像とそこから認識されたテキストは送信されません。</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">次の場合、データが端末外へ送られることがあります。</p>
       <ul>
         <li data-policy-key="sections.4.list.0">URL、ドメイン、評判をオンラインで検査するとき。</li>
-        <li data-policy-key="sections.4.list.1">オンライン検査がAIによる審査の段階に達したとき。この段階では、パラメータの値を除いたアドレスと公開ページに関する情報がAI提供者へ送信されます。</li>
+        <li data-policy-key="sections.4.list.1">オンライン検査がAIによる審査の段階に達したとき。この段階では、パラメータの値を除いたアドレスと公開ページに関する情報がAI提供者へ送信されます。IPアドレスから判定した国コードも併せて送信されます。</li>
         <li data-policy-key="sections.4.list.2">「このメッセージをAIでチェック」をタップして警告を確認したとき：そのメッセージの本文がAlertLinkGuardのサービスとAI分析サービスの提供者に送信されます。自動的に、バックグラウンドで、またはリンクチェックの一部として送信されることはありません。</li>
         <li data-policy-key="sections.4.list.3">必要な脅威データのスナップショットやマニフェストを更新するとき。</li>
         <li data-policy-key="sections.4.list.4">不正利用防止や制限超過に関する測定情報を送信するとき。</li>
         <li data-policy-key="sections.4.list.5">危険と確認されたURLまたはドメインをAlertLinkGuardのサービスに報告するとき。</li>
         <li data-policy-key="sections.4.list.6">関連するプラットフォームのサービスを使って、アプリの完全性、サブスクリプション、買い切り購入を検証するとき。</li>
         <li data-policy-key="sections.4.list.7">PDFレポートを生成して共有する場合、レポートには解析した内容の先頭から最大1000文字と、判定、検出したドメイン、脅威の指標、文字の統計、日付、アプリのバージョンなどの解析結果が含まれることがあります。PDFは一時的にアプリのキャッシュに書き込まれます。iOSでは、システムの共有画面が閉じた後に削除を試みます。Androidでは共有処理から戻った後も、選択した受信アプリが読み込みを完了できるようキャッシュに残り、OSがキャッシュを消去するかアプリが削除されるまで残る場合があります。OSと選択した受信アプリはそれぞれの条件に基づいて共有したコピーを処理します。共有によってこのコピーがAlertLinkGuardに送信されることはありません。</li>
+        <li data-policy-key="sections.4.list.8">「この結果を報告」から結果の報告を送信したとき。</li>
+        <li data-policy-key="sections.4.list.9">セキュリティ処理とは別に、Androidで画像やQRコードを読み取る際、Google ML Kitコンポーネントが利用に関する技術データをGoogleに送信します。</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">これらの場合、アプリはセキュリティ上の処理を完了するために必要な情報だけを送信します。AlertLinkGuardは広告SDKを使用せず、個人データを販売しません。</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. 保存期間</h2>
       <p data-policy-key="sections.6.paragraphs.0">端末内の設定、履歴、キャッシュデータは、削除、リセット、またはアプリとともに削除されるまで端末に残ります。履歴の自動削除期間を選択した場合、期限切れの履歴は次に履歴を開くとき、または新しい項目を保存するときに削除されます。アプリが閉じている間に動くバックグラウンド処理ではありません。一時的なレポートPDFは、iOSの共有処理が完了し、後処理が成功したときに削除されます。Androidでは共有処理から戻った後も、選択した受信アプリの読み込みを妨げないようPDFをキャッシュに残し、OSがキャッシュを消去するかアプリが削除されるまで残る場合があります。共有に失敗した場合や共有機能が利用できない場合も、後処理が成功すればPDFを削除します。</p>
       <p data-policy-key="sections.6.paragraphs.1">サーバー上の照会、不正利用防止、セキュリティの記録は、サービスの運営、不正利用の調査、信頼性の維持、法的義務の履行に合理的に必要な期間だけ保存します。AIチェックに送信されたメッセージの本文は、AlertLinkGuardのサーバーには保存されません。当社が保持するのは、カウンターと、その操作の利用回数の記録だけで、そこには本文もそのフィンガープリントも含まれません。</p>
+      <p data-policy-key="sections.6.paragraphs.2">オンライン検査と不正利用防止のログ記録には、アプリの識別子とIPアドレスのハッシュが含まれ、最長180日で削除されます。結果の報告は約90日後に削除されます。</p>
     </article>
 
     <article class="panel">

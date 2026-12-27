@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="Ícone do AlertLinkGuard" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Política de privacidade do AlertLinkGuard</h1>
-          <p class="hero-meta" data-policy-key="effective">Data de entrada em vigor: 15 de dezembro de 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Data de entrada em vigor: 27 de dezembro de 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">O AlertLinkGuard é uma aplicação móvel que privilegia o processamento local e ajuda a examinar ligações, domínios, conteúdo QR, texto e ficheiros suspeitos antes de os abrir. A análise básica de caracteres e texto decorre no dispositivo. Quando o utilizador realiza uma verificação online, a aplicação envia dados limitados do pedido aos serviços do AlertLinkGuard, que consultam fornecedores de informação sobre ameaças, de reputação de domínios e de serviços de IA escolhidos pelo AlertLinkGuard para que a verificação possa ser concluída. Quando a função «Verificar esta mensagem com IA» está disponível na sua versão da aplicação, o texto de uma mensagem só é enviado se tocar nesse botão e confirmar o aviso apresentado para essa mensagem.</p>
@@ -342,7 +342,7 @@
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.2.0">Sem rastreio publicitário</p>
-          <p data-policy-key="summaries.2.1">O AlertLinkGuard não inclui SDK publicitários nem análise de terceiros nas verificações de segurança.</p>
+          <p data-policy-key="summaries.2.1">O AlertLinkGuard não inclui SDK publicitários nem rastreadores publicitários. No Android, o componente integrado Google ML Kit envia à Google dados técnicos sobre a sua própria utilização.</p>
         </div>
         <div class="summary-card">
           <p class="summary-title" data-policy-key="summaries.3.0">Diagnóstico opcional de falhas</p>
@@ -371,7 +371,7 @@
         <tbody>
           <tr>
             <td data-policy-key="sections.1.rows.1.0">Conteúdo local</td>
-            <td data-policy-key="sections.1.rows.1.1">Texto colado, ficheiros abertos, conteúdo QR, histórico local e definições</td>
+            <td data-policy-key="sections.1.rows.1.1">Texto colado, ficheiros abertos, conteúdo QR, histórico local e definições; imagens que escolhe e o texto lido nelas</td>
             <td data-policy-key="sections.1.rows.1.2">Principalmente no seu dispositivo</td>
           </tr>
           <tr>
@@ -396,13 +396,13 @@
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.6.0">Telemetria de segurança</td>
-            <td data-policy-key="sections.1.rows.6.1">Sinais de abuso ou tentativas repetidas de ultrapassar limites e relatórios de URL perigosos confirmados</td>
+            <td data-policy-key="sections.1.rows.6.1">Sinais de abuso ou tentativas repetidas de ultrapassar limites e relatórios de URL perigosos confirmados; comunicações sobre resultados que envia com «Reportar este resultado» (o endereço da ligação sem parâmetros, o resultado apresentado e a sua resposta)</td>
             <td data-policy-key="sections.1.rows.6.2">Enviada aos pontos de segurança do AlertLinkGuard quando necessária para proteger o serviço</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.7.0">Metadados de rede</td>
-            <td data-policy-key="sections.1.rows.7.1">Metadados habituais dos pedidos, como endereço IP e tempos visíveis pela infraestrutura de alojamento ou segurança</td>
-            <td data-policy-key="sections.1.rows.7.2">Processados para prestar e proteger os serviços de rede</td>
+            <td data-policy-key="sections.1.rows.7.1">Metadados habituais dos pedidos, como endereço IP e tempos visíveis pela infraestrutura de alojamento ou segurança; o país determinado a partir do endereço IP</td>
+            <td data-policy-key="sections.1.rows.7.2">Processados para prestar e proteger os serviços de rede. O código do país é transmitido aos serviços de análise por IA juntamente com o endereço verificado, para reconhecer imitações de marcas locais; o endereço IP não lhes é transmitido</td>
           </tr>
           <tr>
             <td data-policy-key="sections.1.rows.8.0">Integridade da aplicação</td>
@@ -418,6 +418,16 @@
             <td data-policy-key="sections.1.rows.10.0">Relatórios de falhas</td>
             <td data-policy-key="sections.1.rows.10.1">Quando explicitamente ativados na aplicação: tipo de erro JavaScript e localização na pilha expurgados, versão da aplicação e do sistema operativo</td>
             <td data-policy-key="sections.1.rows.10.2">Enviados ao Sentry para diagnosticar e corrigir erros. Estão desativados por predefinição; a ativação produz efeito após reiniciar a aplicação. As ligações verificadas, o texto colado e o conteúdo de ficheiros são excluídos. O Sentry recebe o endereço IP da ligação. Desativar a opção impede futuras recolhas, mas os relatórios já enviados não podem ser retirados.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.11.0">Imagens e capturas de ecrã (Android)</td>
+            <td data-policy-key="sections.1.rows.11.1">Uma imagem que escolhe ou partilha com a aplicação, bem como o texto e os códigos QR nela contidos</td>
+            <td data-policy-key="sections.1.rows.11.2">Lidos no seu telefone pelo Google ML Kit e, no caso de texto cirílico, também pelo motor de código aberto Tesseract. A aplicação não carrega a imagem para um servidor. O texto lido é guardado no histórico local como qualquer outro texto verificado; as ligações nele encontradas podem ser enviadas para uma verificação online.</td>
+          </tr>
+          <tr>
+            <td data-policy-key="sections.1.rows.12.0">Dados técnicos do Google ML Kit (Android)</td>
+            <td data-policy-key="sections.1.rows.12.1">Informações sobre o dispositivo e a aplicação, um identificador da instalação e dados sobre o desempenho, a utilização e os erros do componente</td>
+            <td data-policy-key="sections.1.rows.12.2">Enviados à Google pelo próprio componente, através de uma ligação cifrada, para diagnóstico e análise de utilização. Segundo a Google, as imagens e o texto nelas reconhecido não são enviados.</td>
           </tr>
         </tbody>
       </table>
@@ -455,13 +465,15 @@
       <p data-policy-key="sections.4.paragraphs.0">Os dados podem sair do dispositivo nas seguintes situações:</p>
       <ul>
         <li data-policy-key="sections.4.list.0">Efetua uma verificação online de URL, domínio ou reputação.</li>
-        <li data-policy-key="sections.4.list.1">Uma verificação online chega à etapa de análise por IA, na qual o endereço sem os valores dos parâmetros e dados sobre a página pública são enviados aos fornecedores de IA.</li>
+        <li data-policy-key="sections.4.list.1">Uma verificação online chega à etapa de análise por IA, na qual o endereço sem os valores dos parâmetros e dados sobre a página pública são enviados aos fornecedores de IA. Com eles é enviado o código do país determinado a partir do endereço IP.</li>
         <li data-policy-key="sections.4.list.2">Toca em «Verificar esta mensagem com IA» e confirma o aviso: o texto dessa mensagem é enviado para os serviços da AlertLinkGuard e para um prestador de serviço de análise por IA. Nunca é enviado automaticamente, em segundo plano ou como parte de uma verificação de links.</li>
         <li data-policy-key="sections.4.list.3">A aplicação atualiza os instantâneos ou manifestos de ameaças necessários.</li>
         <li data-policy-key="sections.4.list.4">A aplicação envia telemetria de prevenção de abuso ou de excesso de limites.</li>
         <li data-policy-key="sections.4.list.5">A aplicação comunica um URL ou domínio perigoso confirmado aos serviços do AlertLinkGuard.</li>
         <li data-policy-key="sections.4.list.6">A aplicação verifica a sua integridade, uma subscrição ou uma compra única através do serviço de plataforma relevante.</li>
         <li data-policy-key="sections.4.list.7">Se gerar um relatório PDF e escolher partilhá-lo, este pode incluir até aos primeiros 1 000 caracteres do conteúdo analisado e conclusões como veredicto, domínio detetado, indicadores de ameaças, estatísticas de caracteres, data e versão da aplicação. O PDF é escrito temporariamente na cache da aplicação. No iOS, a aplicação tenta eliminá-lo após o fecho da folha de partilha do sistema; após o regresso do fluxo de partilha Android, o PDF permanece na cache para que a aplicação destinatária escolhida termine a importação e pode permanecer até o sistema operativo limpar a cache ou a aplicação ser removida. O sistema operativo e a aplicação destinatária processam a cópia partilhada segundo os seus próprios termos; esta partilha não envia a cópia ao AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.8">Envia uma comunicação sobre um resultado com «Reportar este resultado».</li>
+        <li data-policy-key="sections.4.list.9">Independentemente das ações de segurança: no Android, ao ler imagens ou códigos QR, o componente Google ML Kit envia à Google dados técnicos sobre a sua utilização.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">Nestes casos, a aplicação envia apenas a informação necessária à ação de segurança. O AlertLinkGuard não utiliza SDK publicitários nem vende dados pessoais.</p>
     </article>
@@ -478,6 +490,7 @@
       <h2 data-policy-key="sections.6.heading">7. Conservação</h2>
       <p data-policy-key="sections.6.paragraphs.0">As definições, o histórico e os dados em cache locais permanecem no dispositivo até serem eliminados, repostos ou removidos com a aplicação. Se escolher um prazo de eliminação automática, o histórico expirado é removido no próximo acesso ao Histórico ou ao guardar uma entrada; não é um processo em segundo plano com a aplicação fechada. O PDF temporário é eliminado após a partilha no iOS quando a limpeza é bem-sucedida. Após a partilha Android, permanece na cache para proteger a importação da aplicação destinatária escolhida; pode permanecer até o sistema limpar a cache ou a aplicação ser removida. Após uma partilha falhada ou indisponível, o PDF é eliminado quando a limpeza é bem-sucedida.</p>
       <p data-policy-key="sections.6.paragraphs.1">Os registos do servidor de consultas, prevenção de abuso e segurança são conservados apenas durante o tempo razoavelmente necessário para operar o serviço, investigar abusos, manter a fiabilidade e cumprir obrigações legais. O texto de uma mensagem enviado para verificação com IA não é armazenado pelos servidores da AlertLinkGuard. Conservamos apenas contadores e o registo da operação na contagem da quota, que não contém o texto nem uma impressão digital dele.</p>
+      <p data-policy-key="sections.6.paragraphs.2">Os registos de verificações online e de proteção contra abusos, que contêm hashes do identificador da aplicação e do endereço IP, são eliminados ao fim de, no máximo, 180 dias. As comunicações sobre resultados são eliminadas ao fim de cerca de 90 dias.</p>
     </article>
 
     <article class="panel">
