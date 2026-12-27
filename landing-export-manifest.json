@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "complete": true,
-  "generatedAt": "2026-12-27T10:31:25.244Z",
+  "generatedAt": "2026-12-27T23:12:49.189Z",
   "requiredEntries": [
     {
       "source": "landing/site/index.html",
@@ -304,6 +304,38 @@
       "destination": "store-buttons-en.html"
     },
     {
+      "source": "landing/github-pages/fon_1024x1024.webp",
+      "destination": "fon_1024x1024.webp"
+    },
+    {
+      "source": "landing/github-pages/icon-512.webp",
+      "destination": "icon-512.webp"
+    },
+    {
+      "source": "landing/github-pages/gallery/dark-theme-4k.webp",
+      "destination": "gallery/dark-theme-4k.webp"
+    },
+    {
+      "source": "landing/github-pages/gallery/light-theme-4k.webp",
+      "destination": "gallery/light-theme-4k.webp"
+    },
+    {
+      "source": "landing/github-pages/gallery/royal-gold-4k.webp",
+      "destination": "gallery/royal-gold-4k.webp"
+    },
+    {
+      "source": "landing/github-pages/gallery/robot-buddy-4k.webp",
+      "destination": "gallery/robot-buddy-4k.webp"
+    },
+    {
+      "source": "landing/github-pages/gallery/obsidian-titan-4k.webp",
+      "destination": "gallery/obsidian-titan-4k.webp"
+    },
+    {
+      "source": "landing/github-pages/gallery/emerald-vault-4k.webp",
+      "destination": "gallery/emerald-vault-4k.webp"
+    },
+    {
       "source": "landing/github-pages/gallery/dark-theme-4k.png",
       "destination": "gallery/dark-theme-4k.png"
     },
@@ -338,344 +370,344 @@
     {
       "source": "landing/site/index.html",
       "destination": "index.html",
-      "bytes": 83390,
-      "sha256": "e51a1fe1bfec4e51a90d0ec7d915c548893bca6710593cc2e2ed49cf20584a0e"
+      "bytes": 83010,
+      "sha256": "281e78c3051b7273247cc2917595aee7585dd1b26b2f237f7f5b3e09557bfdca"
     },
     {
       "source": "landing/site/ru/index.html",
       "destination": "ru/index.html",
-      "bytes": 94418,
-      "sha256": "1e305589b4c7f93d8d5395bbd091ffbda5acc3405c1db88becbc0dcf73664c4d"
+      "bytes": 94058,
+      "sha256": "eff16a6f4e1189c9e9882d6a175c753cd0ae54e7ae5a78a8e0ee018e21cc6667"
     },
     {
       "source": "landing/site/uk/index.html",
       "destination": "uk/index.html",
-      "bytes": 94825,
-      "sha256": "be9dc17bb24f57ddd0542f53f8ce23e22e4bba500cddbc2c57b338db3468dbf8"
+      "bytes": 94435,
+      "sha256": "c9ad29de016bd9479686c1e65396e9b611827a8528a75e21fafacdd5a85cdebe"
     },
     {
       "source": "landing/site/bg/index.html",
       "destination": "bg/index.html",
-      "bytes": 95028,
-      "sha256": "6862b913b7237139c9394764b8e65936df1644febc64d97cbb3df15948086c7f"
+      "bytes": 94636,
+      "sha256": "c5999d19573d6df0abf5079edb6577591b9af3f483c4791fe9d7af8d4f86145c"
     },
     {
       "source": "landing/site/zh/index.html",
       "destination": "zh/index.html",
-      "bytes": 81470,
-      "sha256": "08bade638cf1c43ea2fd40c896ba320cd832ab0c8af9c79adf862fdaaa486240"
+      "bytes": 81080,
+      "sha256": "31805f94b8df07ab87aed49e6b7de3cb7f8005fee1fa8eb22bbf4e1beacff114"
     },
     {
       "source": "landing/site/es/index.html",
       "destination": "es/index.html",
-      "bytes": 84118,
-      "sha256": "981d15c4deca731627f9097a4d08382011add31ee992d326a77156bf43d7cb81"
+      "bytes": 83728,
+      "sha256": "5030958d613ea4149ab194ff98377d636b8224137700426c80eaab0142af15b7"
     },
     {
       "source": "landing/site/fr/index.html",
       "destination": "fr/index.html",
-      "bytes": 85260,
-      "sha256": "774ab59b1cac3cabec4b2a2d205ac63be6d449f60eaeda14b99948d5ce1fc87b"
+      "bytes": 84870,
+      "sha256": "f53dbfa12e74cc08e879e695b4776cac26bdc129a40687431dc603a61fcf4473"
     },
     {
       "source": "landing/site/ar/index.html",
       "destination": "ar/index.html",
-      "bytes": 89129,
-      "sha256": "a7c17feb0c23e9d046efea2c50dd07307636b6deadd38ec77488215cf07d97a8"
+      "bytes": 88739,
+      "sha256": "f48714225441918b602f464a3c71980f7244ec814e78d1a74da37855ec9d0174"
     },
     {
       "source": "landing/site/pt/index.html",
       "destination": "pt/index.html",
-      "bytes": 83770,
-      "sha256": "e48223a7bc2f4adf8f68b1d7e3a3d7ad986d5ead2ab8471878e6297f2bd63641"
+      "bytes": 83380,
+      "sha256": "fe3cb264efdd171d0b6bddb34ec021bc6a598d194f5653e88a7c6c15a5af546a"
     },
     {
       "source": "landing/site/de/index.html",
       "destination": "de/index.html",
-      "bytes": 84189,
-      "sha256": "8273a7a97689323611fc4bd7bea70a5e6c07fecca289fd8863d2b51a38ce854f"
+      "bytes": 83799,
+      "sha256": "a93fd4c96c12ad923e9ca5e59e0241a54ee29c2266e0e59c60a4a15d3e128d43"
     },
     {
       "source": "landing/site/hi/index.html",
       "destination": "hi/index.html",
-      "bytes": 101989,
-      "sha256": "defa9609c30c2805077fba3a77b791cd69cc603f694e2d46b6613d9e0eff2de5"
+      "bytes": 101599,
+      "sha256": "f8309da485d0801634db2fec1092cde39f5668172b362e43ec610832aa5b0c33"
     },
     {
       "source": "landing/site/ko/index.html",
       "destination": "ko/index.html",
-      "bytes": 85219,
-      "sha256": "ec96d5806163615fa6f8c59a6a9497ada534a6ec681280628d8662e45b8caab2"
+      "bytes": 84829,
+      "sha256": "afaf2034e7ef59b181f64fa14824f559e86c504409081ec128f2b0135c120e6d"
     },
     {
       "source": "landing/site/ja/index.html",
       "destination": "ja/index.html",
-      "bytes": 87247,
-      "sha256": "a6048bce1c6ee0d59c4d79907edc1c82a09e33ed1b52adccddb394f2afd7a4f0"
+      "bytes": 86857,
+      "sha256": "b7022e95f10052efdaf9ef837a8cae8005e13b08e8b5145d0c5c3b509676cc35"
     },
     {
       "source": "landing/site/it/index.html",
       "destination": "it/index.html",
-      "bytes": 83764,
-      "sha256": "c238d9e5136b6cae781d040b17406b8d4bafe0db026ac02d5713853cfcc51c63"
+      "bytes": 83374,
+      "sha256": "19663c256529e9a41fa755024561b2bf319e24ca59386b0a89a0041954df4ba0"
     },
     {
       "source": "landing/site/tr/index.html",
       "destination": "tr/index.html",
-      "bytes": 84672,
-      "sha256": "3bf634f02ceee145d38973dbf31366bce70dbec7a3de6ae5acd646c42a377b7a"
+      "bytes": 84282,
+      "sha256": "7a3f1c51703018b6d0b1effce116c655af7ebe3f51355863ebad6134c86a1706"
     },
     {
       "source": "landing/site/id/index.html",
       "destination": "id/index.html",
-      "bytes": 83436,
-      "sha256": "b5c8f21c3240b2c0e0c151f706f753bf015f86d54477159858dd41c858412463"
+      "bytes": 83046,
+      "sha256": "49fe600fb9f59b3c48a937d1fa8b636346d1860617956d81b701bcb02cea9226"
     },
     {
       "source": "landing/site/vi/index.html",
       "destination": "vi/index.html",
-      "bytes": 87364,
-      "sha256": "1fa4ae8a89bae790d067e87b7c5252d06701cdd627bcb2bf41f78921b053d438"
+      "bytes": 86974,
+      "sha256": "8d0ef30d2d811dff14cd58d569c8a4072a0af40e2cdd34a1640fcdad9f8dfa16"
     },
     {
       "source": "landing/site/th/index.html",
       "destination": "th/index.html",
-      "bytes": 102213,
-      "sha256": "c2b017e4e43142df2ee4f9589a56cf0bb41d9e224040d5e5a65b8d0f5adfde30"
+      "bytes": 101823,
+      "sha256": "6e638fa16267cdf9b7492925ab7ba46bf159333a043eecff5d2a6e1c4eba8660"
     },
     {
       "source": "landing/site/pl/index.html",
       "destination": "pl/index.html",
-      "bytes": 83221,
-      "sha256": "59d037796964efbaa990a168ed35867c2339305fde682a8baab6333d5c4883be"
+      "bytes": 82831,
+      "sha256": "664e729191a2efe495e165ca7c7062eb3390c0ab4cc423e933737ceeaeced70a"
     },
     {
       "source": "landing/site/nl/index.html",
       "destination": "nl/index.html",
-      "bytes": 83555,
-      "sha256": "6e04e193ec2bb11bf1e7647be36c1793e4154edc652ba5f5f84d4fd32818c937"
+      "bytes": 83165,
+      "sha256": "eae552cbe0a361e91426d16df31ce2d2a85aa6bd1cd2a40389c174cce51a498b"
     },
     {
       "source": "landing/site/sv/index.html",
       "destination": "sv/index.html",
-      "bytes": 83392,
-      "sha256": "c99ac9609e29244e28a1d3753457868486618e324c7cde535028ba793f1702ce"
+      "bytes": 83002,
+      "sha256": "93d6a7449222696c284b827fc1413ce95015949346140cf781fcfdceb135319d"
     },
     {
       "source": "landing/site/no/index.html",
       "destination": "no/index.html",
-      "bytes": 82809,
-      "sha256": "167187e393099e3fab0e6cd11f2de25e47cd2ee7d5f25bc5fc9a4277b4d6fc6e"
+      "bytes": 82419,
+      "sha256": "91e78b72450a831e87494b601edbd02e2471260e60ecd4bc81d7c51fbd6e9649"
     },
     {
       "source": "landing/site/da/index.html",
       "destination": "da/index.html",
-      "bytes": 82763,
-      "sha256": "887c087cc7b971751d23e27c8d5e6fcf1835abe72f1ba718442faa5053b007db"
+      "bytes": 82373,
+      "sha256": "535f8fe7d0b0ee1cc23c2019b49ee0ea822d9a6489d5586773abb9439532e8bd"
     },
     {
       "source": "landing/site/cs/index.html",
       "destination": "cs/index.html",
-      "bytes": 83406,
-      "sha256": "f1a88a8cf4cb0487245597e3156c6db9aac593f25ca49775d1d78c99e2c36699"
+      "bytes": 83016,
+      "sha256": "705fcfb2462215f38bcb742eba9f3f252ec98f7a2a05463e096e83aaa01509e1"
     },
     {
       "source": "landing/site/ro/index.html",
       "destination": "ro/index.html",
-      "bytes": 84756,
-      "sha256": "097dc4aa619686492e4d12c4c56dbae5d3750d83c066d96ceabf06e58e96b25a"
+      "bytes": 84366,
+      "sha256": "a3618467727a09eafc3d0cb3eaa62a24b0ce74317be5f421b1af8619e81e3ce2"
     },
     {
       "source": "landing/site/hu/index.html",
       "destination": "hu/index.html",
-      "bytes": 85917,
-      "sha256": "4151ebc48639a0ba17582f197a5cde10f5ab905e59d35201799eb514c906676e"
+      "bytes": 85527,
+      "sha256": "af50f9d24c7e592e2a9cbe8882427d0853d4376c76f1c51a04597a1634b87574"
     },
     {
       "source": "landing/site/fa/index.html",
       "destination": "fa/index.html",
-      "bytes": 91525,
-      "sha256": "4bd838b843e7202e31b8572c39f146b8180ad42d57779e608104e4a9f1a7de14"
+      "bytes": 91135,
+      "sha256": "4c3adccc9c11f6efc0f755f2c55bcc1d8db6ce89e1f7487ac6c280dc79f13071"
     },
     {
       "source": "landing/site/ms/index.html",
       "destination": "ms/index.html",
-      "bytes": 83495,
-      "sha256": "1993a9231c2bda6c3ecb3903b7b08b9389fd0240f33b824a6e79c555d2ed59d5"
+      "bytes": 83105,
+      "sha256": "0cd62611d5db836ae487d4b6d4faf6857f64b9dce72b08cd2bbcf9cb6adf46df"
     },
     {
       "source": "landing/site/privacy-policy.html",
       "destination": "privacy-policy.html",
-      "bytes": 35837,
-      "sha256": "e373b181b9261efd2470c3a359d09480039805d3ffe7397c31cddb156823d273"
+      "bytes": 36440,
+      "sha256": "fddf25afee9a6aa6f663e4a77db8a501b48005ea7cb4b3453fab8aaf1e91633d"
     },
     {
       "source": "landing/site/ru/privacy-policy.html",
       "destination": "ru/privacy-policy.html",
-      "bytes": 46369,
-      "sha256": "9c5a7276bce582a7d3d2464e5bde97e11e0ac08dbc3423b4c076d69030f0df10"
+      "bytes": 47405,
+      "sha256": "1098fa3ac2aec25738f65078064d4182eb514b6db545e7de72156f50ee60cb97"
     },
     {
       "source": "landing/site/uk/privacy-policy.html",
       "destination": "uk/privacy-policy.html",
-      "bytes": 46035,
-      "sha256": "1fa2ec45390d03580fc5d4cfc6da8e8e867596963942977c8c0215839d5c8c47"
+      "bytes": 47083,
+      "sha256": "756e1b10e656248c87105f9247aaa28d282ed0c5de2c2929fbd21f8ab3b01bd4"
     },
     {
       "source": "landing/site/bg/privacy-policy.html",
       "destination": "bg/privacy-policy.html",
-      "bytes": 46750,
-      "sha256": "b795ee2483cf78b7939a904f06ce6c52d8e566debbd8a94925d560d7341a58cf"
+      "bytes": 47825,
+      "sha256": "62165a9a696a7c1bdece14cd560d41df120ffd35783dcd0b3b9d189b6e4e5f52"
     },
     {
       "source": "landing/site/zh/privacy-policy.html",
       "destination": "zh/privacy-policy.html",
-      "bytes": 32621,
-      "sha256": "5ba21307c0a9f4972c455e5346ce356a038e18007846d398117d2cac817a800e"
+      "bytes": 33219,
+      "sha256": "9de5a0ba1884fd20188d04d06ef181311b65a9f5c814ced31dbb9a08949bdb0e"
     },
     {
       "source": "landing/site/es/privacy-policy.html",
       "destination": "es/privacy-policy.html",
-      "bytes": 36703,
-      "sha256": "a91d68f5320d72fcc4ddca8ecaa130e7bc7dc5e901e719c8179c2e078f05a597"
+      "bytes": 37402,
+      "sha256": "b6da2a1b79712169e3a23e0f3250118392aad1458f53b57c36a581fbd1295de4"
     },
     {
       "source": "landing/site/fr/privacy-policy.html",
       "destination": "fr/privacy-policy.html",
-      "bytes": 37823,
-      "sha256": "7332f362820cb745767405ff4d620051a16c1936ca1751614c0b7585e71d095f"
+      "bytes": 38506,
+      "sha256": "3fe80f0894d4daea77d324c3f02d15d65a6895e39bfa64b1935495f968fc3319"
     },
     {
       "source": "landing/site/ar/privacy-policy.html",
       "destination": "ar/privacy-policy.html",
-      "bytes": 41468,
-      "sha256": "a8db6ee69bab8deb7a44ad6a2c1c244fff0759f207018f77180aa6e36f278255"
+      "bytes": 42328,
+      "sha256": "8759fd96d883df6b973f5cc5b1b219048088dd1ec1118963c6a4b0bb36fd5dd1"
     },
     {
       "source": "landing/site/pt/privacy-policy.html",
       "destination": "pt/privacy-policy.html",
-      "bytes": 36478,
-      "sha256": "617494e60bda4de44cdb0432b0effb4cc96d9ccb7d980c43c402b2138a4a40e0"
+      "bytes": 37166,
+      "sha256": "4af48a9def8d2a5a949bdcb566642aaf0f7f58a1e532cbee4b1d19b3a43a6469"
     },
     {
       "source": "landing/site/de/privacy-policy.html",
       "destination": "de/privacy-policy.html",
-      "bytes": 36231,
-      "sha256": "b9768f56d01a024617e5935f2ef75e0f16c0457e16273844d773c346cd385d13"
+      "bytes": 36881,
+      "sha256": "ca1a0cab97f00c6114907a1d0c703b77b16e9c83ed1c62315ac6c6dc22185fd0"
     },
     {
       "source": "landing/site/hi/privacy-policy.html",
       "destination": "hi/privacy-policy.html",
-      "bytes": 53710,
-      "sha256": "9f63cb7dc2b009524ec0674a48f94c896f2db3b41dcf7363facdcb849158c645"
+      "bytes": 55075,
+      "sha256": "df28fa6a4dc81153c56f69079dfe0804c7a05b9f0647a0c861791382ebc7fb7c"
     },
     {
       "source": "landing/site/ko/privacy-policy.html",
       "destination": "ko/privacy-policy.html",
-      "bytes": 36313,
-      "sha256": "9009112e62df062b4b6fd3de7ba9021eb31eb0252d90b45c178793478e1634d8"
+      "bytes": 37087,
+      "sha256": "e71f399bf490e544630d00bdf4f636d79d173d307c8f5a91eafe2680314b6c03"
     },
     {
       "source": "landing/site/ja/privacy-policy.html",
       "destination": "ja/privacy-policy.html",
-      "bytes": 38695,
-      "sha256": "0d25794ddb28feaa574573648875360a20cba611f14ad5289332717fa3132854"
+      "bytes": 39580,
+      "sha256": "601e131444e8262b35407eec06378d5564e18b15103af01b9fca6e767b003769"
     },
     {
       "source": "landing/site/it/privacy-policy.html",
       "destination": "it/privacy-policy.html",
-      "bytes": 36268,
-      "sha256": "d57aec80f7c4770c3847d0e6fa8ec050e2f0cb4745938dba95cf3dafa9813527"
+      "bytes": 36946,
+      "sha256": "f4f36c7ee7dca8ffabc3b6a119be1e688ca1b98997dc208ed713823a5ec8562f"
     },
     {
       "source": "landing/site/tr/privacy-policy.html",
       "destination": "tr/privacy-policy.html",
-      "bytes": 36721,
-      "sha256": "4fb161d8a95af6b8b731809ed8848292062e890bdefba82abfb2a804168e7808"
+      "bytes": 37396,
+      "sha256": "c64599c203bbd52a4a665243eaa8be6bb10009aa2f08cf98322891d4ad909c15"
     },
     {
       "source": "landing/site/id/privacy-policy.html",
       "destination": "id/privacy-policy.html",
-      "bytes": 35771,
-      "sha256": "455e02ee83dfb5460a145021a94e7793855e730519f3db6f23a1d1993ce6112b"
+      "bytes": 36436,
+      "sha256": "3e58c478722cfdcc86dcfcb4dc4dfbd2dd411cd2b32a31b1bf41b13ab8ee1eec"
     },
     {
       "source": "landing/site/vi/privacy-policy.html",
       "destination": "vi/privacy-policy.html",
-      "bytes": 39410,
-      "sha256": "28fb2b5ecff19f7bf38c314e9413739fa5b702fb54de56e8a6af1fc373415f08"
+      "bytes": 40274,
+      "sha256": "92875c1ba167d67825604ba562256cfb1a788133621b9476284248fa1da8687f"
     },
     {
       "source": "landing/site/th/privacy-policy.html",
       "destination": "th/privacy-policy.html",
-      "bytes": 54765,
-      "sha256": "467aa8129a7c81a85171e0c46f1bbf5c4cc49aead6035fbcdc99803ec018cc05"
+      "bytes": 56177,
+      "sha256": "51e87715f697cfa4a7f9b38aa698b48d6e74bb02f286e47031001df81276dc16"
     },
     {
       "source": "landing/site/pl/privacy-policy.html",
       "destination": "pl/privacy-policy.html",
-      "bytes": 36399,
-      "sha256": "6e6f00e3c5d861659a8a69ab47a68567e418440b21a190f4992e7e7e2fc87730"
+      "bytes": 37052,
+      "sha256": "64ee8c0831abe89fc4e52c1eb1d5bc4da2bf4bd748d81d9526de5b590da1ce9a"
     },
     {
       "source": "landing/site/nl/privacy-policy.html",
       "destination": "nl/privacy-policy.html",
-      "bytes": 36131,
-      "sha256": "33f054d3a8f60223ad4826c3e339953fbae17c607f557a3007ee9194d9f2ff7d"
+      "bytes": 36773,
+      "sha256": "bbd9d319798d55be766cef76b715081c1404e121ad5f00c00de5bba8ad989211"
     },
     {
       "source": "landing/site/sv/privacy-policy.html",
       "destination": "sv/privacy-policy.html",
-      "bytes": 35487,
-      "sha256": "ed90b25ff79b334b2cb9d23003bb88233f61b875fe76a848c30895a6f619965f"
+      "bytes": 36109,
+      "sha256": "143ac3ba7bb25e7652fc63f987bee92b7829bbb6a8c41157c8ec651ff6597c9e"
     },
     {
       "source": "landing/site/no/privacy-policy.html",
       "destination": "no/privacy-policy.html",
-      "bytes": 35116,
-      "sha256": "3b802182a614e99dff88a3034765cc6c44254520f3f2a075365f2c6e96edd6ba"
+      "bytes": 35745,
+      "sha256": "dcd4cf7ebb721b20fddcf19b7a96ea5c545dcb4cd80d7c30c991afcad079fc0f"
     },
     {
       "source": "landing/site/da/privacy-policy.html",
       "destination": "da/privacy-policy.html",
-      "bytes": 35167,
-      "sha256": "b573690b30f574c5805fdbac4e862570440040389f9eb814fc77411cea46e1f7"
+      "bytes": 35791,
+      "sha256": "055d33f2408eef3ab811f46945063383f9dd16646e19a3fa3e3d14e8620a544a"
     },
     {
       "source": "landing/site/cs/privacy-policy.html",
       "destination": "cs/privacy-policy.html",
-      "bytes": 36085,
-      "sha256": "e52202b8a7a686bd17f212ef15b3c4c9d62e560fb60c0392e0a48d5d748f56ee"
+      "bytes": 36744,
+      "sha256": "b0c9d2f667dc6498f24fdab02b14a228e55a1e2ec641cefafa778aa4b9e43fbd"
     },
     {
       "source": "landing/site/ro/privacy-policy.html",
       "destination": "ro/privacy-policy.html",
-      "bytes": 37424,
-      "sha256": "398a09ad7915e75c7b2d5c5f2bbb054198e409c4f7051b18293c872b93db6f35"
+      "bytes": 38141,
+      "sha256": "479d517389e0916d0f397d09015c0c6fe95fe1623ac22d3eff273fc13f547e0e"
     },
     {
       "source": "landing/site/hu/privacy-policy.html",
       "destination": "hu/privacy-policy.html",
-      "bytes": 37836,
-      "sha256": "40a594a2115d9a553c3217fa3526ec669f86e938d3eae7dbd0f33efa516f4bbd"
+      "bytes": 38545,
+      "sha256": "87f214015385d9083ca2ebfe7028d18521d8fe7cd121df8bce01f805506d1aba"
     },
     {
       "source": "landing/site/fa/privacy-policy.html",
       "destination": "fa/privacy-policy.html",
-      "bytes": 44499,
-      "sha256": "ff3004b94083374a39e53e91388c703f9291654ebf9f723322cf72a8b5622ed0"
+      "bytes": 45510,
+      "sha256": "7331be8b97ab4eca2447705fae1dfb4bd64c35391eb77bb0957605683de16a85"
     },
     {
       "source": "landing/site/ms/privacy-policy.html",
       "destination": "ms/privacy-policy.html",
-      "bytes": 36403,
-      "sha256": "f671c167520786608aaffba338709f13def6ee95143bc080b4dfe4e518a1df0a"
+      "bytes": 37101,
+      "sha256": "0910382d9edeb0d481c96b1a41539fda761f2f1128b27f48418be9058b04398b"
     },
     {
       "source": "landing/site/site.js",
       "destination": "site.js",
-      "bytes": 24294,
-      "sha256": "62e2d83ebb9dfe388786ee7b6b27b5493b9b5e680c731efc8f56a8c88de0d25e"
+      "bytes": 24552,
+      "sha256": "488a9e6e1680085afd6fc09b41ef6ece80bf6cee0c54f5dd981f3976954c161c"
     },
     {
       "source": "landing/site/sitemap.xml",
@@ -692,8 +724,8 @@
     {
       "source": "landing/github-pages/llms.txt",
       "destination": "llms.txt",
-      "bytes": 1622,
-      "sha256": "d7ccb27cfb86640c6581ce0fd6cf22a1bb57e32df125a875b53f5c4105ff06b6"
+      "bytes": 1612,
+      "sha256": "5f022bb03a4712b94c45f3494d5b06346cc99cdd363c062e97d283fcf73d8b14"
     },
     {
       "source": "landing/github-pages/app-update.json",
@@ -711,13 +743,13 @@
       "source": "landing/github-pages/product-copy.js",
       "destination": "product-copy.js",
       "bytes": 73579,
-      "sha256": "7f0cfc5471f3c1162dfa7cdc774bee8afe7d1972c4b7f6f08dfcd3cd189ce4b6"
+      "sha256": "067043972d1cbc89babcbca5f000e19633f9f9d143aa8fd1b32b3deaf2cb2b8a"
     },
     {
       "source": "landing/github-pages/privacy-copy.js",
       "destination": "privacy-copy.js",
-      "bytes": 548652,
-      "sha256": "34a21956551b5b1368548180f6e0f436ba3cd459427d8df05f9a982fd7cedebe"
+      "bytes": 567934,
+      "sha256": "1fc1318c4b721cc24f66b263562a9825af5d1e384e2f583498ac9f13725c6837"
     },
     {
       "source": "landing/github-pages/privacy.js",
@@ -776,14 +808,62 @@
     {
       "source": "landing/store-buttons.html",
       "destination": "store-buttons.html",
-      "bytes": 4957,
-      "sha256": "4386a225dc086460ab09c8e6780f03e509f61e2cb4be13b0598663679a39f4b8"
+      "bytes": 5151,
+      "sha256": "e236918674d1afcbbd2c9f4ed57356d80fa1dac9fcfdad96d3f0a45053a52830"
     },
     {
       "source": "landing/store-buttons-en.html",
       "destination": "store-buttons-en.html",
-      "bytes": 4504,
-      "sha256": "fcce0e7117c74a54ab87ade42fb8bb16612191db1b2eb0dadce7fec05f73f789"
+      "bytes": 4710,
+      "sha256": "68b171a83c390b75da48da602eaa1d4581c3c4910e6aefc45af087ffb9abc1b6"
+    },
+    {
+      "source": "landing/github-pages/fon_1024x1024.webp",
+      "destination": "fon_1024x1024.webp",
+      "bytes": 205994,
+      "sha256": "ec73b24db4b2cebd6a75752d24d9cc096b166814661b4e3453a86cefbd697afe"
+    },
+    {
+      "source": "landing/github-pages/icon-512.webp",
+      "destination": "icon-512.webp",
+      "bytes": 60566,
+      "sha256": "3e0bf987eb431217aae5f1a6c5034f2f369bfef82db2a4ad48b298a5ab0ac990"
+    },
+    {
+      "source": "landing/github-pages/gallery/dark-theme-4k.webp",
+      "destination": "gallery/dark-theme-4k.webp",
+      "bytes": 120226,
+      "sha256": "c9f42066455afd2475389d6a22548e0a2f10bca38363094e6d06fc045829a7ce"
+    },
+    {
+      "source": "landing/github-pages/gallery/light-theme-4k.webp",
+      "destination": "gallery/light-theme-4k.webp",
+      "bytes": 113572,
+      "sha256": "cd827ca631f62cfb1517e8eeeb0e6d8768f7db181d2920d075c9868c1108813f"
+    },
+    {
+      "source": "landing/github-pages/gallery/royal-gold-4k.webp",
+      "destination": "gallery/royal-gold-4k.webp",
+      "bytes": 129120,
+      "sha256": "ec787b59b5c54320ea17808c5178bf2303b583318ce874c8f96df4fb5d5d3f8f"
+    },
+    {
+      "source": "landing/github-pages/gallery/robot-buddy-4k.webp",
+      "destination": "gallery/robot-buddy-4k.webp",
+      "bytes": 127274,
+      "sha256": "0e9db80e9c3c52d3ab3b5e72578d77c7bb8328f0ab7601ff83608753e026efd5"
+    },
+    {
+      "source": "landing/github-pages/gallery/obsidian-titan-4k.webp",
+      "destination": "gallery/obsidian-titan-4k.webp",
+      "bytes": 96580,
+      "sha256": "933d7f572aaa276aa3346b65cc55b3107e2ce3246ffc266166c93fd5405b608f"
+    },
+    {
+      "source": "landing/github-pages/gallery/emerald-vault-4k.webp",
+      "destination": "gallery/emerald-vault-4k.webp",
+      "bytes": 185548,
+      "sha256": "97a8dc4671cf0a1860e6d67a60596ac8ac152d23645a5f2fe9090544f1b659fc"
     },
     {
       "source": "landing/github-pages/gallery/dark-theme-4k.png",

@@ -204,7 +204,7 @@
     },
     {
       "@type": "DonateAction",
-      "name": "Nova Payments से क्रिप्टो दान करें",
+      "name": "NOWPayments से क्रिप्टो दान करें",
       "target": "https://nowpayments.io/donation/glyphguard"
     },
     {
@@ -214,7 +214,6 @@
     }
   ]
 }</script>
-  <script async="" src="https://js.stripe.com/v3/buy-button.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
@@ -276,7 +275,7 @@
       background:
         linear-gradient(160deg, rgba(7, 14, 36, 0.7), rgba(5, 10, 26, 0.78)),
         radial-gradient(65vw 65vw at 50% 35%, rgba(38, 205, 255, 0.2) 0%, rgba(38, 205, 255, 0) 72%),
-        url("../fon_1024x1024.png") center / cover no-repeat;
+        url("../fon_1024x1024.webp") center / cover no-repeat;
       /* The element itself is fixed.  A normal background layer avoids the
          jumpy background-attachment implementation on mobile Safari. */
       background-attachment: scroll;
@@ -771,10 +770,6 @@
       height: 100%;
     }
 
-    .stripe-buy-wrap stripe-buy-button {
-      display: none;
-    }
-
     .stripe-button {
       border-color: rgba(103, 114, 229, 0.58);
       background: linear-gradient(135deg, rgba(103, 114, 229, 0.28), rgba(247, 198, 78, 0.1));
@@ -1160,7 +1155,7 @@
       content: "";
       position: absolute;
       inset: 26%;
-      background: url("../icon-512.png") center / contain no-repeat;
+      background: url("../icon-512.webp") center / contain no-repeat;
       opacity: 0.72;
       filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.35));
       pointer-events: none;
@@ -1538,7 +1533,7 @@
         </label>
       </div>
 
-      <img class="logo" id="logoImage" src="../icon-512.png" data-i18n-alt="appIcon" alt="AlertLinkGuard ऐप का आइकन" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='../icon.png'; return; } this.onerror=null;">
+      <img class="logo" id="logoImage" src="../icon-512.webp" data-i18n-alt="appIcon" alt="AlertLinkGuard ऐप का आइकन" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='../icon.png'; return; } this.onerror=null;">
       <h1 data-i18n="title">AlertLinkGuard</h1>
       <p class="subtitle" data-i18n="subtitle">खोलने से पहले जाँचें। संदिग्ध अक्षर पहचानें और लिंक के ऑनलाइन जोखिम परखें।</p>
 
@@ -1680,7 +1675,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="0" data-i18n-aria="galleryOpen" aria-label="स्क्रीनशॉट खोलें">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/dark-theme-4k.png" alt="डार्क थीम में परिणाम का उदाहरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/dark-theme-4k.webp" alt="डार्क थीम में परिणाम का उदाहरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotDark">डार्क थीम में परिणाम का उदाहरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।</p>
@@ -1690,7 +1685,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="1" data-i18n-aria="galleryOpen" aria-label="स्क्रीनशॉट खोलें">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/light-theme-4k.png" alt="लाइट थीम में परिणाम और काउंटर — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/light-theme-4k.webp" alt="लाइट थीम में परिणाम और काउंटर — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotLight">लाइट थीम में परिणाम और काउंटर — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।</p>
@@ -1700,7 +1695,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="2" data-i18n-aria="galleryOpen" aria-label="स्क्रीनशॉट खोलें">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/royal-gold-4k.png" alt="गोल्ड थीम में जाँच स्क्रीन — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/royal-gold-4k.webp" alt="गोल्ड थीम में जाँच स्क्रीन — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotRoyal">गोल्ड थीम में जाँच स्क्रीन — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।</p>
@@ -1710,7 +1705,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="3" data-i18n-aria="galleryOpen" aria-label="स्क्रीनशॉट खोलें">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/robot-buddy-4k.png" alt="खतरनाक लिंक की चेतावनी — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/robot-buddy-4k.webp" alt="खतरनाक लिंक की चेतावनी — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotRobot">खतरनाक लिंक की चेतावनी — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।</p>
@@ -1720,7 +1715,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="4" data-i18n-aria="galleryOpen" aria-label="स्क्रीनशॉट खोलें">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/obsidian-titan-4k.png" alt="मेन्यू: प्लान, भाषा, इतिहास और सेटिंग — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/obsidian-titan-4k.webp" alt="मेन्यू: प्लान, भाषा, इतिहास और सेटिंग — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotObsidian">मेन्यू: प्लान, भाषा, इतिहास और सेटिंग — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।</p>
@@ -1730,7 +1725,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="5" data-i18n-aria="galleryOpen" aria-label="स्क्रीनशॉट खोलें">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/emerald-vault-4k.png" alt="चिह्नित लिंक और विश्लेषण का विवरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/emerald-vault-4k.webp" alt="चिह्नित लिंक और विश्लेषण का विवरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotEmerald">चिह्नित लिंक और विश्लेषण का विवरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।</p>
@@ -1791,11 +1786,9 @@
           <p class="support-donate-text" data-i18n="donateBlockText">आपका सहयोग AlertLinkGuard को ऑनलाइन रखने, खतरे की जाँच बेहतर करने और सुरक्षा अपडेट जल्दी जारी करने में मदद करता है।</p>
           <div class="donate-actions">
             <div class="stripe-buy-wrap" aria-label="Stripe">
-              <stripe-buy-button buy-button-id="buy_btn_1TY4XGLp0phqItOrBHA91ehK" publishable-key="pk_live_51H90BELp0phqItOr4WwDLvE5ZRhaBzQX1e8iTTKtSxMZ5tUnAIFSHs5R2doHLfqAPXTSgow2U3DMNRj6a4pY8wg600e2oNoCxZ">
-              </stripe-buy-button>
               <a class="donate-button stripe-button soon" id="donateCardLink" rel="noopener noreferrer" data-i18n="donateCard" aria-disabled="true" data-soon="जल्द आ रहा है">💳 कार्ड</a>
             </div>
-            <button class="donate-button donate-button-with-logo soon" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="जल्द आ रहा है" aria-label="Nova Payments से क्रिप्टो दान करें">
+            <button class="donate-button donate-button-with-logo soon" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="जल्द आ रहा है" aria-label="NOWPayments से क्रिप्टो दान करें">
               <span data-i18n="donateCryptoDonateLead">इसके जरिए दान करें</span>
               <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
             </button>
@@ -1869,7 +1862,7 @@
         <h3 class="support-donate-title" data-i18n="donateBlockTitle">AlertLinkGuard का समर्थन करें</h3>
         <div class="donate-actions">
           <a class="donate-button stripe-button soon" id="donateCardFooterLink" rel="noopener noreferrer" data-i18n="donateCard" aria-disabled="true" data-soon="जल्द आ रहा है">💳 कार्ड</a>
-          <button class="donate-button donate-button-with-logo soon" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="जल्द आ रहा है" aria-label="Nova Payments से क्रिप्टो दान करें">
+          <button class="donate-button donate-button-with-logo soon" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="जल्द आ रहा है" aria-label="NOWPayments से क्रिप्टो दान करें">
             <span data-i18n="donateCryptoDonateLead">इसके जरिए दान करें</span>
             <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
           </button>
@@ -1883,7 +1876,7 @@
       <button class="modal-close" id="donateModalClose" type="button" aria-label="क्रिप्टो विकल्प बंद करें">×</button>
       <h3 id="donateModalTitle">क्रिप्टो से समर्थन</h3>
       <div class="modal-actions">
-        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria" style="display: none;" aria-label="Nova Payments से क्रिप्टो दान करें">
+        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria" style="display: none;" aria-label="NOWPayments से क्रिप्टो दान करें">
           <span data-i18n="donateCryptoDonateLead">इसके जरिए दान करें</span>
           <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
         </a>
@@ -1893,8 +1886,8 @@
   </div>
 
   <script src="../gallery.js?v=20261003-circular"></script>
-  <script type="application/json" id="landingPageData">{"lang":"hi","copy":{"hi":{"title":"AlertLinkGuard","subtitle":"खोलने से पहले जाँचें। संदिग्ध अक्षर पहचानें और लिंक के ऑनलाइन जोखिम परखें।","keywords":"AlertLinkGuard, मिलते-जुलते और छिपे अक्षरों की पहचान, लिंक, वेबसाइट और डोमेन के जोखिम की ऑनलाइन जाँच, टेक्स्ट और दस्तावेज़ों की तुलना; टेक्स्ट और कोड संपादन, Alert Link Guard, alertlinkguard, alert link guard, Alertlinkguard, AlertLink Guard, Alert LinkGuard, Alert Link, Link Guard, Alert Guard, AlertLinkGard, Alert Link Gard, AlertLinkGaurd, Alert Link Gaurd, AlertLinkGuard app, Alert Link Guard scam scanner, अलर्ट लिंक गार्ड, अलर्टलिंकगार्ड, लिंक गार्ड","appStore":"App Store पर डाउनलोड करें","googlePlay":"Google Play पर पाएं","appGallery":"AppGallery पर देखें","storeHint":"अपने ऐप स्टोर में उपलब्धता और कीमत देखें।","whyTitle":"अधिक जानकारी के साथ निर्णय लें","f1":"मिलते-जुलते और छिपे अक्षरों की पहचान","f2":"लिंक, वेबसाइट और डोमेन के जोखिम की ऑनलाइन जाँच","f3":"हर पते का स्पष्ट परिणाम","f4":"हर पूरी तरह जाँचा गया पता एक जाँच इकाई खर्च करता है","f5":"टेक्स्ट और दस्तावेज़ों की तुलना; टेक्स्ट और कोड संपादन","f6":"हल्की, गहरी और रंगीन थीम","studioTitle":"विकास में सहयोग दें","studioText":"प्रतिक्रिया भेजें या परियोजना का समर्थन करें।","moreApps":"सभी ऐप्स देखें","donate":"सपोर्ट / डोनेट","donateBlockTitle":"AlertLinkGuard का समर्थन करें","donateBlockText":"आपका सहयोग AlertLinkGuard को ऑनलाइन रखने, खतरे की जाँच बेहतर करने और सुरक्षा अपडेट जल्दी जारी करने में मदद करता है।","donateCrypto":"₿ क्रिप्टो","donateCryptoAria":"Nova Payments से क्रिप्टो दान करें","donateCard":"💳 कार्ड","donateCryptoModalTitle":"क्रिप्टो से समर्थन","donateCryptoModalClose":"क्रिप्टो विकल्प बंद करें","donateCryptoDonateLead":"इसके जरिए दान करें","donateCryptoDonate":"Nova payments","donateCryptoSignup":"वॉलेट बनाएं","donateCardSoon":"💳 कार्ड — जल्द ही","galleryTitle":"AlertLinkGuard को काम करते देखें","gallerySubtitle":"परिणामों, चेतावनियों, योजनाओं और मेनू के उदाहरण।","shotDark":"डार्क थीम में परिणाम का उदाहरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotLight":"लाइट थीम में परिणाम और काउंटर — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotRoyal":"गोल्ड थीम में जाँच स्क्रीन — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotRobot":"खतरनाक लिंक की चेतावनी — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotObsidian":"मेन्यू: प्लान, भाषा, इतिहास और सेटिंग — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotEmerald":"चिह्नित लिंक और विश्लेषण का विवरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotHint":"ऐप का पूर्वावलोकन; संस्करण के अनुसार स्क्रीन बदल सकती हैं।","langLabel":"भाषा","langAria":"भाषा चुनें","pageTagline":"क्लिक करने से पहले जाँचें","pricingTitle":"अपनी योजना चुनें","pricingSubtitle":"हर पूरी तरह जाँचा गया पता एक जाँच इकाई खर्च करता है","pricingFreeBadge":"स्थानीय अक्षर विश्लेषण","pricingFreePlan":"Free","pricingFreePrice":"$0","pricingFreeSubprice":"उपलब्धता के अनुसार हर 24 घंटे में 2 तक पूरी जाँच","pricingFreeDesc":"स्थानीय अक्षर विश्लेषण और सीमित परीक्षण जाँच","pricingFreeFeature1":"उपलब्धता के अनुसार हर 24 घंटे में 2 तक पूरी जाँच","pricingFreeFeature2":"स्थानीय अक्षर विश्लेषण","pricingFreeFeature3":"स्थानीय अक्षर जाँच में क्लाउड कोटा नहीं लगता","pricingProBadge":"रोज़ की जाँच","pricingProPlan":"PRO","pricingProPrice":"$9.99 / $107.99","pricingProSubprice":"मासिक या वार्षिक सदस्यता","pricingProDesc":"लिंक, वेबसाइट और डोमेन के जोखिम की ऑनलाइन जाँच","pricingProFeature1":"हर 24 घंटे में अधिकतम 5 पूरी जाँच","pricingProFeature2":"QR स्कैनर","pricingProFeature3":"फ़ाइल विश्लेषण; निकाले गए URL जाँच कोटा इस्तेमाल करते हैं","pricingPlusBadge":"ज़्यादा जाँच","pricingPlusPlan":"PRO+","pricingPlusPrice":"$19.99 / $214.99","pricingPlusSubprice":"मासिक या वार्षिक सदस्यता","pricingPlusDesc":"हर पते का स्पष्ट परिणाम","pricingPlusFeature1":"हर 24 घंटे में अधिकतम 15 पूरी जाँच","pricingPlusFeature2":"QR स्कैनर","pricingPlusFeature3":"टेक्स्ट और दस्तावेज़ों की तुलना; टेक्स्ट और कोड संपादन","pricingMaxBadge":"सबसे अधिक सीमा","pricingMaxPlan":"PRO MAX","pricingMaxPrice":"$39.99 / $429.99","pricingMaxSubprice":"मासिक या वार्षिक सदस्यता","pricingMaxDesc":"अधिक दैनिक सीमा और वैकल्पिक अतिरिक्त जाँच पैक","pricingMaxFeature1":"हर 24 घंटे में अधिकतम 30 पूरी जाँच","pricingMaxFeature2":"QR स्कैनर","pricingMaxFeature3":"PRO+ की सभी सुविधाएँ","pricingNote":"कीमत और उपलब्धता स्टोर पर निर्भर हैं। फ़ाइलों से निकले पते भी जाँच इकाइयाँ खर्च करते हैं।","factsTitle":"जाँच के परिणाम समझें","factsSubtitle":"हर पते का स्पष्ट परिणाम","factValue1":"3 सेकंड","factLabel1":"अंतिम बदलाव के 3 सेकंड बाद स्वचालित जाँच शुरू होती है; पूरी जाँच में अधिक समय लग सकता है","factValue2":"28","factLabel2":"इंटरफ़ेस की भाषाएँ","factValue3":"ऑनलाइन + ऑफलाइन","factLabel3":"अक्षर विश्लेषण स्थानीय है; ऑनलाइन जोखिम जाँच के लिए इंटरनेट चाहिए","factValue4":"3","factLabel4":"खतरनाक, जाँच के समय सुरक्षित या अनिर्धारित","faqTitle":"प्रश्न और उत्तर","faqQ1":"क्या जाँचा जाता है?","faqA1":"खोलने से पहले जाँचें। संदिग्ध अक्षर पहचानें और लिंक के ऑनलाइन जोखिम परखें।","faqQ2":"क्या बिना इंटरनेट इस्तेमाल कर सकते हैं?","faqA2":"अक्षर विश्लेषण ऑफलाइन काम करता है। पूरी ऑनलाइन जाँच के लिए इंटरनेट और उपलब्ध जाँच इकाई चाहिए।","faqQ3":"जाँच की सीमा खत्म होने पर क्या होगा?","faqA3":"अक्षर विश्लेषण उपलब्ध रहता है। जिन पतों की पूरी जाँच नहीं हुई उन्हें स्पष्ट चिह्नित किया जाता है।","faqQ4":"क्या सुरक्षित परिणाम सुरक्षा की गारंटी है?","faqA4":"नहीं। परिणाम जाँच के समय उपलब्ध साक्ष्य दिखाते हैं। अनिर्धारित का मतलब सुरक्षित नहीं है।","footer":"© 2026 AlertLinkGuard · AlertLinkGuard","footerRights":"सर्वाधिकार सुरक्षित। लिखित अनुमति के बिना पाठ, चित्र और कोड की नकल करना मना है।","privacyPolicy":"गोपनीयता नीति","contactUs":"डेवलपर को लिखें","shotChipDark":"सुरक्षित","shotChipLight":"सुरक्षित","shotChipRoyal":"प्लान","shotChipRobot":"मेन्यू","shotChipObsidian":"खतरा","shotChipEmerald":"विश्लेषण","galleryHelp":"खींचें, तीरों का उपयोग करें या स्क्रीनशॉट पर टैप करें। 10 सेकंड निष्क्रिय रहने पर ऑटो-स्क्रॉल फिर शुरू होगा।","galleryPrev":"पिछला स्क्रीनशॉट","galleryNext":"अगला स्क्रीनशॉट","galleryClose":"स्क्रीनशॉट बंद करें","galleryOpen":"स्क्रीनशॉट खोलें","pricingMaxTopup":"10 अतिरिक्त जाँच वाले वैकल्पिक पैक उपलब्ध होने पर बार-बार खरीद सकते हैं। कीमत स्टोर में देखें।","adv1":"एक राय नहीं, बल्कि लगातार कई स्वतंत्र जाँचें","adv2":"AI केवल एक चरण है, और उसके जवाब की दोबारा जाँच होती है","adv3":"एक ही काम के लिए बना: असली पते को नकली से अलग पहचानना","adv4":"ईमानदार जवाब: भरोसा न हो तो अनुमान लगाने के बजाय साफ़ बताता है","adv5":"लिंक की जाँच के दौरान उसके पैरामीटर और उसमें मौजूद लॉगिन व पासवर्ड आपके फ़ोन से बाहर नहीं जाते","appIcon":"AlertLinkGuard ऐप का आइकन","pricingFreeFeature4":"QR स्कैनर","galleryZoomIn":"बड़ा करें","galleryZoomOut":"छोटा करें","galleryZoomReset":"स्क्रीन में समायोजित करें","galleryCounter":"स्क्रीनशॉट {current}, कुल {total}","galleryViewerHelp":"स्क्रीनशॉट देखने के लिए स्वाइप करें। दो उंगलियों, दो बार टैप या + से बड़ा करें। बड़े चित्र को खींचकर घुमाएँ।","galleryImageUnavailable":"चित्र लोड नहीं हो सका।"}},"soon":{"hi":"जल्द आ रहा है"},"copyEmail":{"hi":["कॉपी करें","कॉपी हो गया"]},"eta":{"hi":"{date} तक स्टोर में आने की उम्मीद"},"nameVariants":["Alert Link Guard","alertlinkguard","alert link guard","Alertlinkguard","AlertLink Guard","Alert LinkGuard","Alert Link","Link Guard","Alert Guard","AlertLinkGard","Alert Link Gard","AlertLinkGaurd","Alert Link Gaurd","AlertLinkGuard app","Alert Link Guard scam scanner","Алерт Линк Гард","АлертЛинкГард","алерт линк гард","Алерт Линк Гуард","Алерт Линк","Линк Гард","Алерт Лінк Гард","АлертЛінкГард","алерт лінк гард","Алерт Лінк","Лінк Гард","Алърт Линк Гард","Алерт Линк Гард","алерт линк гард","Линк Гард","أليرت لينك جارد","اليرت لينك غارد","لينك جارد","الرت لینک گارد","الرت‌لینک‌گارد","لینک گارد","अलर्ट लिंक गार्ड","अलर्टलिंकगार्ड","लिंक गार्ड","アラートリンクガード","アラート リンク ガード","リンクガード","얼러트링크가드","얼럿 링크 가드","알럿링크가드","링크가드","อเลิร์ทลิงก์การ์ด","อเลิร์ท ลิงก์ การ์ด","ลิงก์การ์ด","Alert Link Guard 链接卫士","警报链接卫士","链接卫士"]}</script>
-  <script src="../site.js?v=62e2d83e"></script>
+  <script type="application/json" id="landingPageData">{"lang":"hi","copy":{"hi":{"title":"AlertLinkGuard","subtitle":"खोलने से पहले जाँचें। संदिग्ध अक्षर पहचानें और लिंक के ऑनलाइन जोखिम परखें।","keywords":"AlertLinkGuard, मिलते-जुलते और छिपे अक्षरों की पहचान, लिंक, वेबसाइट और डोमेन के जोखिम की ऑनलाइन जाँच, टेक्स्ट और दस्तावेज़ों की तुलना; टेक्स्ट और कोड संपादन, Alert Link Guard, alertlinkguard, alert link guard, Alertlinkguard, AlertLink Guard, Alert LinkGuard, Alert Link, Link Guard, Alert Guard, AlertLinkGard, Alert Link Gard, AlertLinkGaurd, Alert Link Gaurd, AlertLinkGuard app, Alert Link Guard scam scanner, अलर्ट लिंक गार्ड, अलर्टलिंकगार्ड, लिंक गार्ड","appStore":"App Store पर डाउनलोड करें","googlePlay":"Google Play पर पाएं","appGallery":"AppGallery पर देखें","storeHint":"अपने ऐप स्टोर में उपलब्धता और कीमत देखें।","whyTitle":"अधिक जानकारी के साथ निर्णय लें","f1":"मिलते-जुलते और छिपे अक्षरों की पहचान","f2":"लिंक, वेबसाइट और डोमेन के जोखिम की ऑनलाइन जाँच","f3":"हर पते का स्पष्ट परिणाम","f4":"हर पूरी तरह जाँचा गया पता एक जाँच इकाई खर्च करता है","f5":"टेक्स्ट और दस्तावेज़ों की तुलना; टेक्स्ट और कोड संपादन","f6":"हल्की, गहरी और रंगीन थीम","studioTitle":"विकास में सहयोग दें","studioText":"प्रतिक्रिया भेजें या परियोजना का समर्थन करें।","moreApps":"सभी ऐप्स देखें","donate":"सपोर्ट / डोनेट","donateBlockTitle":"AlertLinkGuard का समर्थन करें","donateBlockText":"आपका सहयोग AlertLinkGuard को ऑनलाइन रखने, खतरे की जाँच बेहतर करने और सुरक्षा अपडेट जल्दी जारी करने में मदद करता है।","donateCrypto":"₿ क्रिप्टो","donateCryptoAria":"NOWPayments से क्रिप्टो दान करें","donateCard":"💳 कार्ड","donateCryptoModalTitle":"क्रिप्टो से समर्थन","donateCryptoModalClose":"क्रिप्टो विकल्प बंद करें","donateCryptoDonateLead":"इसके जरिए दान करें","donateCryptoDonate":"NOWPayments","donateCryptoSignup":"वॉलेट बनाएं","donateCardSoon":"💳 कार्ड — जल्द ही","galleryTitle":"AlertLinkGuard को काम करते देखें","gallerySubtitle":"परिणामों, चेतावनियों, योजनाओं और मेनू के उदाहरण।","shotDark":"डार्क थीम में परिणाम का उदाहरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotLight":"लाइट थीम में परिणाम और काउंटर — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotRoyal":"गोल्ड थीम में जाँच स्क्रीन — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotRobot":"खतरनाक लिंक की चेतावनी — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotObsidian":"मेन्यू: प्लान, भाषा, इतिहास और सेटिंग — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotEmerald":"चिह्नित लिंक और विश्लेषण का विवरण — यह स्क्रीन दिखाती है कि लिंक खोलने से पहले AlertLinkGuard सुरक्षित निर्णय लेने में कैसे मदद करता है।","shotHint":"ऐप का पूर्वावलोकन; संस्करण के अनुसार स्क्रीन बदल सकती हैं।","langLabel":"भाषा","langAria":"भाषा चुनें","pageTagline":"क्लिक करने से पहले जाँचें","pricingTitle":"अपनी योजना चुनें","pricingSubtitle":"हर पूरी तरह जाँचा गया पता एक जाँच इकाई खर्च करता है","pricingFreeBadge":"स्थानीय अक्षर विश्लेषण","pricingFreePlan":"Free","pricingFreePrice":"$0","pricingFreeSubprice":"उपलब्धता के अनुसार हर 24 घंटे में 2 तक पूरी जाँच","pricingFreeDesc":"स्थानीय अक्षर विश्लेषण और सीमित परीक्षण जाँच","pricingFreeFeature1":"उपलब्धता के अनुसार हर 24 घंटे में 2 तक पूरी जाँच","pricingFreeFeature2":"स्थानीय अक्षर विश्लेषण","pricingFreeFeature3":"स्थानीय अक्षर जाँच में क्लाउड कोटा नहीं लगता","pricingProBadge":"रोज़ की जाँच","pricingProPlan":"PRO","pricingProPrice":"$9.99 / $107.99","pricingProSubprice":"मासिक या वार्षिक सदस्यता","pricingProDesc":"लिंक, वेबसाइट और डोमेन के जोखिम की ऑनलाइन जाँच","pricingProFeature1":"हर 24 घंटे में अधिकतम 5 पूरी जाँच","pricingProFeature2":"QR स्कैनर","pricingProFeature3":"फ़ाइल विश्लेषण; निकाले गए URL जाँच कोटा इस्तेमाल करते हैं","pricingPlusBadge":"ज़्यादा जाँच","pricingPlusPlan":"PRO+","pricingPlusPrice":"$19.99 / $214.99","pricingPlusSubprice":"मासिक या वार्षिक सदस्यता","pricingPlusDesc":"हर पते का स्पष्ट परिणाम","pricingPlusFeature1":"हर 24 घंटे में अधिकतम 15 पूरी जाँच","pricingPlusFeature2":"QR स्कैनर","pricingPlusFeature3":"टेक्स्ट और दस्तावेज़ों की तुलना; टेक्स्ट और कोड संपादन","pricingMaxBadge":"सबसे अधिक सीमा","pricingMaxPlan":"PRO MAX","pricingMaxPrice":"$39.99 / $429.99","pricingMaxSubprice":"मासिक या वार्षिक सदस्यता","pricingMaxDesc":"अधिक दैनिक सीमा और वैकल्पिक अतिरिक्त जाँच पैक","pricingMaxFeature1":"हर 24 घंटे में अधिकतम 30 पूरी जाँच","pricingMaxFeature2":"QR स्कैनर","pricingMaxFeature3":"PRO+ की सभी सुविधाएँ","pricingNote":"कीमत और उपलब्धता स्टोर पर निर्भर हैं। फ़ाइलों से निकले पते भी जाँच इकाइयाँ खर्च करते हैं।","factsTitle":"जाँच के परिणाम समझें","factsSubtitle":"हर पते का स्पष्ट परिणाम","factValue1":"3 सेकंड","factLabel1":"अंतिम बदलाव के 3 सेकंड बाद स्वचालित जाँच शुरू होती है; पूरी जाँच में अधिक समय लग सकता है","factValue2":"28","factLabel2":"इंटरफ़ेस की भाषाएँ","factValue3":"ऑनलाइन + ऑफलाइन","factLabel3":"अक्षर विश्लेषण स्थानीय है; ऑनलाइन जोखिम जाँच के लिए इंटरनेट चाहिए","factValue4":"3","factLabel4":"खतरनाक, जाँच के समय सुरक्षित या अनिर्धारित","faqTitle":"प्रश्न और उत्तर","faqQ1":"क्या जाँचा जाता है?","faqA1":"खोलने से पहले जाँचें। संदिग्ध अक्षर पहचानें और लिंक के ऑनलाइन जोखिम परखें।","faqQ2":"क्या बिना इंटरनेट इस्तेमाल कर सकते हैं?","faqA2":"अक्षर विश्लेषण ऑफलाइन काम करता है। पूरी ऑनलाइन जाँच के लिए इंटरनेट और उपलब्ध जाँच इकाई चाहिए।","faqQ3":"जाँच की सीमा खत्म होने पर क्या होगा?","faqA3":"अक्षर विश्लेषण उपलब्ध रहता है। जिन पतों की पूरी जाँच नहीं हुई उन्हें स्पष्ट चिह्नित किया जाता है।","faqQ4":"क्या सुरक्षित परिणाम सुरक्षा की गारंटी है?","faqA4":"नहीं। परिणाम जाँच के समय उपलब्ध साक्ष्य दिखाते हैं। अनिर्धारित का मतलब सुरक्षित नहीं है।","footer":"© 2026 AlertLinkGuard · AlertLinkGuard","footerRights":"सर्वाधिकार सुरक्षित। लिखित अनुमति के बिना पाठ, चित्र और कोड की नकल करना मना है।","privacyPolicy":"गोपनीयता नीति","contactUs":"डेवलपर को लिखें","shotChipDark":"सुरक्षित","shotChipLight":"सुरक्षित","shotChipRoyal":"प्लान","shotChipRobot":"मेन्यू","shotChipObsidian":"खतरा","shotChipEmerald":"विश्लेषण","galleryHelp":"खींचें, तीरों का उपयोग करें या स्क्रीनशॉट पर टैप करें। 10 सेकंड निष्क्रिय रहने पर ऑटो-स्क्रॉल फिर शुरू होगा।","galleryPrev":"पिछला स्क्रीनशॉट","galleryNext":"अगला स्क्रीनशॉट","galleryClose":"स्क्रीनशॉट बंद करें","galleryOpen":"स्क्रीनशॉट खोलें","pricingMaxTopup":"10 अतिरिक्त जाँच वाले वैकल्पिक पैक उपलब्ध होने पर बार-बार खरीद सकते हैं। कीमत स्टोर में देखें।","adv1":"एक राय नहीं, बल्कि लगातार कई स्वतंत्र जाँचें","adv2":"AI केवल एक चरण है, और उसके जवाब की दोबारा जाँच होती है","adv3":"एक ही काम के लिए बना: असली पते को नकली से अलग पहचानना","adv4":"ईमानदार जवाब: भरोसा न हो तो अनुमान लगाने के बजाय साफ़ बताता है","adv5":"लिंक की जाँच के दौरान उसके पैरामीटर और उसमें मौजूद लॉगिन व पासवर्ड आपके फ़ोन से बाहर नहीं जाते","appIcon":"AlertLinkGuard ऐप का आइकन","pricingFreeFeature4":"QR स्कैनर","galleryZoomIn":"बड़ा करें","galleryZoomOut":"छोटा करें","galleryZoomReset":"स्क्रीन में समायोजित करें","galleryCounter":"स्क्रीनशॉट {current}, कुल {total}","galleryViewerHelp":"स्क्रीनशॉट देखने के लिए स्वाइप करें। दो उंगलियों, दो बार टैप या + से बड़ा करें। बड़े चित्र को खींचकर घुमाएँ।","galleryImageUnavailable":"चित्र लोड नहीं हो सका।"}},"soon":{"hi":"जल्द आ रहा है"},"copyEmail":{"hi":["कॉपी करें","कॉपी हो गया"]},"eta":{"hi":"{date} तक स्टोर में आने की उम्मीद"},"nameVariants":["Alert Link Guard","alertlinkguard","alert link guard","Alertlinkguard","AlertLink Guard","Alert LinkGuard","Alert Link","Link Guard","Alert Guard","AlertLinkGard","Alert Link Gard","AlertLinkGaurd","Alert Link Gaurd","AlertLinkGuard app","Alert Link Guard scam scanner","Алерт Линк Гард","АлертЛинкГард","алерт линк гард","Алерт Линк Гуард","Алерт Линк","Линк Гард","Алерт Лінк Гард","АлертЛінкГард","алерт лінк гард","Алерт Лінк","Лінк Гард","Алърт Линк Гард","Алерт Линк Гард","алерт линк гард","Линк Гард","أليرت لينك جارد","اليرت لينك غارد","لينك جارد","الرت لینک گارد","الرت‌لینک‌گارد","لینک گارد","अलर्ट लिंक गार्ड","अलर्टलिंकगार्ड","लिंक गार्ड","アラートリンクガード","アラート リンク ガード","リンクガード","얼러트링크가드","얼럿 링크 가드","알럿링크가드","링크가드","อเลิร์ทลิงก์การ์ด","อเลิร์ท ลิงก์ การ์ด","ลิงก์การ์ด","Alert Link Guard 链接卫士","警报链接卫士","链接卫士"]}</script>
+  <script src="../site.js?v=488a9e6e"></script>
 
 
 </body></html>

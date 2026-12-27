@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuard-ikon" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">AlertLinkGuards personvernerklæring</h1>
-          <p class="hero-meta" data-policy-key="effective">Gjelder fra: 27. desember 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Gjelder fra: 28. desember 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard er en mobilapp som først og fremst fungerer frakoblet og hjelper brukere med å undersøke mistenkelige lenker, domener, QR-innhold, tekst og filer før de åpnes. Grunnleggende tegn- og tekstanalyse skjer lokalt på enheten. Når en bruker kjører en nettkontroll, sender appen begrensede forespørselsdata til AlertLinkGuards tjenester, som innhenter opplysninger fra leverandører av trusselinformasjon, domeneomdømme og AI-tjenester valgt av AlertLinkGuard, slik at kontrollen kan fullføres. Når funksjonen «Sjekk denne meldingen med KI» er tilgjengelig i din versjon av appen, sendes teksten i en melding bare hvis du trykker på den knappen og bekrefter advarselen som vises for den meldingen.</p>
@@ -466,14 +466,15 @@
       <ul>
         <li data-policy-key="sections.4.list.0">Du utfører en URL-, domene- eller omdømmekontroll på nett.</li>
         <li data-policy-key="sections.4.list.1">En nettkontroll når trinnet med AI-vurdering, der adressen uten parameterverdier og opplysninger om den offentlige siden sendes til AI-leverandørene. Landkoden som fastslås ut fra IP-adressen, sendes sammen med dette.</li>
-        <li data-policy-key="sections.4.list.2">Du trykker på «Sjekk denne meldingen med KI» og bekrefter advarselen: teksten i den meldingen sendes til AlertLinkGuards tjenester og til en leverandør av en KI-analysetjeneste. Den sendes aldri automatisk, i bakgrunnen eller som en del av en lenkesjekk.</li>
-        <li data-policy-key="sections.4.list.3">Appen oppdaterer nødvendige øyeblikksbilder av trusseldata eller manifester.</li>
-        <li data-policy-key="sections.4.list.4">Appen sender telemetri for å forebygge misbruk eller om grenseoverskridelser.</li>
-        <li data-policy-key="sections.4.list.5">Appen rapporterer en bekreftet farlig URL eller et domene til AlertLinkGuards tjenester.</li>
-        <li data-policy-key="sections.4.list.6">Appen verifiserer appintegritet, et abonnement eller et engangskjøp med den aktuelle plattformtjenesten.</li>
-        <li data-policy-key="sections.4.list.7">Hvis du oppretter en PDF-rapport og velger å dele den, kan rapporten inneholde opptil de første 1000 tegnene av det analyserte innholdet og avledede funn som vurdering, oppdaget domene, trusselindikatorer, tegnstatistikk, dato og appversjon. PDF-en skrives midlertidig til appens hurtigbuffer. På iOS forsøker appen å slette den når systemets delingsvindu lukkes; når delingsflyten i Android returnerer, blir PDF-en liggende i appens hurtigbuffer slik at en mottakerapp du har valgt kan fullføre importen, og den kan bli liggende til operativsystemet tømmer hurtigbufferen eller appen fjernes. Operativsystemet og appen du velger som mottaker behandler den delte kopien etter egne vilkår; delingen sender ikke kopien til AlertLinkGuard.</li>
-        <li data-policy-key="sections.4.list.8">Du sender en rapport om et resultat med «Rapporter dette resultatet».</li>
-        <li data-policy-key="sections.4.list.9">Uavhengig av sikkerhetshandlinger: På Android sender komponenten Google ML Kit tekniske data om bruken sin til Google når bilder eller QR-koder leses.</li>
+        <li data-policy-key="sections.4.list.2">Hvis den kontrollerte adressen tilhører en kjent tjeneste for korte lenker, kan serveren vår spørre tjenesten hvor lenken fører (opptil 3 trinn). Tjenesten ser forespørselen fra serveren vår, ikke fra enheten din. Adressen lenken fører til, uten parametere, kontrolleres deretter via de samme tjenesteleverandørene, og serveren vår kan åpne den siden.</li>
+        <li data-policy-key="sections.4.list.3">Du trykker på «Sjekk denne meldingen med KI» og bekrefter advarselen: teksten i den meldingen sendes til AlertLinkGuards tjenester og til en leverandør av en KI-analysetjeneste. Den sendes aldri automatisk, i bakgrunnen eller som en del av en lenkesjekk.</li>
+        <li data-policy-key="sections.4.list.4">Appen oppdaterer nødvendige øyeblikksbilder av trusseldata eller manifester.</li>
+        <li data-policy-key="sections.4.list.5">Appen sender telemetri for å forebygge misbruk eller om grenseoverskridelser.</li>
+        <li data-policy-key="sections.4.list.6">Appen rapporterer en bekreftet farlig URL eller et domene til AlertLinkGuards tjenester.</li>
+        <li data-policy-key="sections.4.list.7">Appen verifiserer appintegritet, et abonnement eller et engangskjøp med den aktuelle plattformtjenesten.</li>
+        <li data-policy-key="sections.4.list.8">Hvis du oppretter en PDF-rapport og velger å dele den, kan rapporten inneholde opptil de første 1000 tegnene av det analyserte innholdet og avledede funn som vurdering, oppdaget domene, trusselindikatorer, tegnstatistikk, dato og appversjon. PDF-en skrives midlertidig til appens hurtigbuffer. På iOS forsøker appen å slette den når systemets delingsvindu lukkes; når delingsflyten i Android returnerer, blir PDF-en liggende i appens hurtigbuffer slik at en mottakerapp du har valgt kan fullføre importen, og den kan bli liggende til operativsystemet tømmer hurtigbufferen eller appen fjernes. Operativsystemet og appen du velger som mottaker behandler den delte kopien etter egne vilkår; delingen sender ikke kopien til AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.9">Du sender en rapport om et resultat med «Rapporter dette resultatet».</li>
+        <li data-policy-key="sections.4.list.10">Uavhengig av sikkerhetshandlinger: På Android sender komponenten Google ML Kit tekniske data om bruken sin til Google når bilder eller QR-koder leses.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">I disse tilfellene sender appen bare opplysningene som trengs for å utføre sikkerhetshandlingen. AlertLinkGuard bruker ikke reklame-SDK-er og selger ikke personopplysninger.</p>
     </article>
@@ -484,6 +485,7 @@
       <p data-policy-key="sections.5.paragraphs.1">En rapport du velger å dele overleveres til målet valgt i systemets delingsvindu. AlertLinkGuard mottar ingen kopi gjennom denne delingshandlingen, og mottakerappen eller tjenesten kan håndtere den etter egne regler.</p>
       <p data-policy-key="sections.5.paragraphs.2">Vi kan også utlevere opplysninger når loven krever det eller når det er rimelig nødvendig for å forhindre svindel, misbruk eller sikkerhetsskade.</p>
       <p data-policy-key="sections.5.paragraphs.3">Vi bruker ikke reklame-SDK-er fra tredjeparter i appen og selger ikke personopplysninger.</p>
+      <p data-policy-key="sections.5.paragraphs.4">Dette nettstedet laster inn skrifttyper fra en ekstern skrifttypetjeneste. Når du åpner en side, mottar tjenesten IP-adressen din og vanlige nettleserdata.</p>
     </article>
 
     <article class="panel">

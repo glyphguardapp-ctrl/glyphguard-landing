@@ -204,7 +204,7 @@
     },
     {
       "@type": "DonateAction",
-      "name": "Doneer crypto via Nova Payments",
+      "name": "Doneer crypto via NOWPayments",
       "target": "https://nowpayments.io/donation/glyphguard"
     },
     {
@@ -214,7 +214,6 @@
     }
   ]
 }</script>
-  <script async="" src="https://js.stripe.com/v3/buy-button.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
@@ -276,7 +275,7 @@
       background:
         linear-gradient(160deg, rgba(7, 14, 36, 0.7), rgba(5, 10, 26, 0.78)),
         radial-gradient(65vw 65vw at 50% 35%, rgba(38, 205, 255, 0.2) 0%, rgba(38, 205, 255, 0) 72%),
-        url("../fon_1024x1024.png") center / cover no-repeat;
+        url("../fon_1024x1024.webp") center / cover no-repeat;
       /* The element itself is fixed.  A normal background layer avoids the
          jumpy background-attachment implementation on mobile Safari. */
       background-attachment: scroll;
@@ -771,10 +770,6 @@
       height: 100%;
     }
 
-    .stripe-buy-wrap stripe-buy-button {
-      display: none;
-    }
-
     .stripe-button {
       border-color: rgba(103, 114, 229, 0.58);
       background: linear-gradient(135deg, rgba(103, 114, 229, 0.28), rgba(247, 198, 78, 0.1));
@@ -1160,7 +1155,7 @@
       content: "";
       position: absolute;
       inset: 26%;
-      background: url("../icon-512.png") center / contain no-repeat;
+      background: url("../icon-512.webp") center / contain no-repeat;
       opacity: 0.72;
       filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.35));
       pointer-events: none;
@@ -1538,7 +1533,7 @@
         </label>
       </div>
 
-      <img class="logo" id="logoImage" src="../icon-512.png" data-i18n-alt="appIcon" alt="App-pictogram van AlertLinkGuard" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='../icon.png'; return; } this.onerror=null;">
+      <img class="logo" id="logoImage" src="../icon-512.webp" data-i18n-alt="appIcon" alt="App-pictogram van AlertLinkGuard" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='../icon.png'; return; } this.onerror=null;">
       <h1 data-i18n="title">AlertLinkGuard</h1>
       <p class="subtitle" data-i18n="subtitle">Controleer voordat je opent. Herken verdachte tekens en beoordeel online risico’s van links.</p>
 
@@ -1680,7 +1675,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="0" data-i18n-aria="galleryOpen" aria-label="Screenshot openen">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/dark-theme-4k.png" alt="Voorbeeldresultaat in het donkere thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/dark-theme-4k.webp" alt="Voorbeeldresultaat in het donkere thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotDark">Voorbeeldresultaat in het donkere thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.</p>
@@ -1690,7 +1685,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="1" data-i18n-aria="galleryOpen" aria-label="Screenshot openen">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/light-theme-4k.png" alt="Resultaat en tellers in het lichte thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/light-theme-4k.webp" alt="Resultaat en tellers in het lichte thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotLight">Resultaat en tellers in het lichte thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.</p>
@@ -1700,7 +1695,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="2" data-i18n-aria="galleryOpen" aria-label="Screenshot openen">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/royal-gold-4k.png" alt="Controlescherm in het gouden thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/royal-gold-4k.webp" alt="Controlescherm in het gouden thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotRoyal">Controlescherm in het gouden thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.</p>
@@ -1710,7 +1705,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="3" data-i18n-aria="galleryOpen" aria-label="Screenshot openen">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/robot-buddy-4k.png" alt="Waarschuwing voor een gevaarlijke link — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/robot-buddy-4k.webp" alt="Waarschuwing voor een gevaarlijke link — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotRobot">Waarschuwing voor een gevaarlijke link — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.</p>
@@ -1720,7 +1715,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="4" data-i18n-aria="galleryOpen" aria-label="Screenshot openen">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/obsidian-titan-4k.png" alt="Menu: plan, taal, geschiedenis en instellingen — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/obsidian-titan-4k.webp" alt="Menu: plan, taal, geschiedenis en instellingen — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotObsidian">Menu: plan, taal, geschiedenis en instellingen — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.</p>
@@ -1730,7 +1725,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="5" data-i18n-aria="galleryOpen" aria-label="Screenshot openen">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/emerald-vault-4k.png" alt="Gemarkeerde link en analysedetails — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/emerald-vault-4k.webp" alt="Gemarkeerde link en analysedetails — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotEmerald">Gemarkeerde link en analysedetails — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.</p>
@@ -1791,11 +1786,9 @@
           <p class="support-donate-text" data-i18n="donateBlockText">Uw steun houdt AlertLinkGuard online, verbetert dreigingscontroles en versnelt beveiligingsupdates.</p>
           <div class="donate-actions">
             <div class="stripe-buy-wrap" aria-label="Stripe">
-              <stripe-buy-button buy-button-id="buy_btn_1TY4XGLp0phqItOrBHA91ehK" publishable-key="pk_live_51H90BELp0phqItOr4WwDLvE5ZRhaBzQX1e8iTTKtSxMZ5tUnAIFSHs5R2doHLfqAPXTSgow2U3DMNRj6a4pY8wg600e2oNoCxZ">
-              </stripe-buy-button>
               <a class="donate-button stripe-button soon" id="donateCardLink" rel="noopener noreferrer" data-i18n="donateCard" aria-disabled="true" data-soon="Binnenkort">💳 Kaart</a>
             </div>
-            <button class="donate-button donate-button-with-logo soon" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="Binnenkort" aria-label="Doneer crypto via Nova Payments">
+            <button class="donate-button donate-button-with-logo soon" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="Binnenkort" aria-label="Doneer crypto via NOWPayments">
               <span data-i18n="donateCryptoDonateLead">Doneer via</span>
               <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
             </button>
@@ -1869,7 +1862,7 @@
         <h3 class="support-donate-title" data-i18n="donateBlockTitle">Steun AlertLinkGuard</h3>
         <div class="donate-actions">
           <a class="donate-button stripe-button soon" id="donateCardFooterLink" rel="noopener noreferrer" data-i18n="donateCard" aria-disabled="true" data-soon="Binnenkort">💳 Kaart</a>
-          <button class="donate-button donate-button-with-logo soon" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="Binnenkort" aria-label="Doneer crypto via Nova Payments">
+          <button class="donate-button donate-button-with-logo soon" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="Binnenkort" aria-label="Doneer crypto via NOWPayments">
             <span data-i18n="donateCryptoDonateLead">Doneer via</span>
             <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
           </button>
@@ -1883,7 +1876,7 @@
       <button class="modal-close" id="donateModalClose" type="button" aria-label="Crypto-opties sluiten">×</button>
       <h3 id="donateModalTitle">Steun met crypto</h3>
       <div class="modal-actions">
-        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria" style="display: none;" aria-label="Doneer crypto via Nova Payments">
+        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria" style="display: none;" aria-label="Doneer crypto via NOWPayments">
           <span data-i18n="donateCryptoDonateLead">Doneer via</span>
           <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
         </a>
@@ -1893,8 +1886,8 @@
   </div>
 
   <script src="../gallery.js?v=20261003-circular"></script>
-  <script type="application/json" id="landingPageData">{"lang":"nl","copy":{"nl":{"title":"AlertLinkGuard","subtitle":"Controleer voordat je opent. Herken verdachte tekens en beoordeel online risico’s van links.","keywords":"AlertLinkGuard, Herkenning van gelijkende en verborgen tekens, Online risicocontroles voor links, websites en domeinen, Vergelijk teksten en documenten; bewerk tekst en code, Alert Link Guard, alertlinkguard, alert link guard, Alertlinkguard, AlertLink Guard, Alert LinkGuard, Alert Link, Link Guard, Alert Guard, AlertLinkGard, Alert Link Gard, AlertLinkGaurd, Alert Link Gaurd, AlertLinkGuard app, Alert Link Guard scam scanner","appStore":"Download in App Store","googlePlay":"Download via Google Play","appGallery":"Bekijk op AppGallery","storeHint":"Bekijk beschikbaarheid en prijzen in je appwinkel.","whyTitle":"Neem beter geïnformeerde beslissingen","f1":"Herkenning van gelijkende en verborgen tekens","f2":"Online risicocontroles voor links, websites en domeinen","f3":"Een duidelijk resultaat voor elk adres","f4":"Elk volledig gecontroleerd adres gebruikt één controle-eenheid","f5":"Vergelijk teksten en documenten; bewerk tekst en code","f6":"Lichte, donkere en kleurrijke thema’s","studioTitle":"Steun de ontwikkeling","studioText":"Stuur feedback of steun het project.","moreApps":"Alle apps bekijken","donate":"Steunen / Doneren","donateBlockTitle":"Steun AlertLinkGuard","donateBlockText":"Uw steun houdt AlertLinkGuard online, verbetert dreigingscontroles en versnelt beveiligingsupdates.","donateCrypto":"₿ Crypto","donateCryptoAria":"Doneer crypto via Nova Payments","donateCard":"💳 Kaart","donateCryptoModalTitle":"Steun met crypto","donateCryptoModalClose":"Crypto-opties sluiten","donateCryptoDonateLead":"Doneer via","donateCryptoDonate":"Nova payments","donateCryptoSignup":"Wallet maken","donateCardSoon":"💳 Kaart — binnenkort","galleryTitle":"AlertLinkGuard in actie","gallerySubtitle":"Voorbeelden van resultaten, waarschuwingen, abonnementen en menu’s.","shotDark":"Voorbeeldresultaat in het donkere thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotLight":"Resultaat en tellers in het lichte thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotRoyal":"Controlescherm in het gouden thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotRobot":"Waarschuwing voor een gevaarlijke link — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotObsidian":"Menu: plan, taal, geschiedenis en instellingen — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotEmerald":"Gemarkeerde link en analysedetails — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotHint":"Appvoorbeelden; schermen kunnen per versie verschillen.","langLabel":"Taal","langAria":"Kies taal","pageTagline":"Controleer voordat je klikt","pricingTitle":"Kies je abonnement","pricingSubtitle":"Elk volledig gecontroleerd adres gebruikt één controle-eenheid","pricingFreeBadge":"Lokale tekenanalyse","pricingFreePlan":"Free","pricingFreePrice":"$0","pricingFreeSubprice":"Tot 2 volledige controles per 24 uur, afhankelijk van beschikbaarheid","pricingFreeDesc":"Lokale tekenanalyse en beperkte proefcontroles","pricingFreeFeature1":"Tot 2 volledige controles per 24 uur, afhankelijk van beschikbaarheid","pricingFreeFeature2":"Lokale tekenanalyse","pricingFreeFeature3":"Lokale tekencontrole gebruikt geen cloudtegoed","pricingProBadge":"Dagelijkse controles","pricingProPlan":"PRO","pricingProPrice":"$9.99 / $107.99","pricingProSubprice":"Maand- of jaarabonnement","pricingProDesc":"Online risicocontroles voor links, websites en domeinen","pricingProFeature1":"Tot 5 volledige controles per 24 uur","pricingProFeature2":"QR-scanner","pricingProFeature3":"Bestandsanalyse; gevonden URL’s gebruiken controletegoed","pricingPlusBadge":"Meer controles","pricingPlusPlan":"PRO+","pricingPlusPrice":"$19.99 / $214.99","pricingPlusSubprice":"Maand- of jaarabonnement","pricingPlusDesc":"Een duidelijk resultaat voor elk adres","pricingPlusFeature1":"Tot 15 volledige controles per 24 uur","pricingPlusFeature2":"QR-scanner","pricingPlusFeature3":"Vergelijk teksten en documenten; bewerk tekst en code","pricingMaxBadge":"Grootste tegoed","pricingMaxPlan":"PRO MAX","pricingMaxPrice":"$39.99 / $429.99","pricingMaxSubprice":"Maand- of jaarabonnement","pricingMaxDesc":"Een groter dagelijks tegoed met optionele extra controlepakketten","pricingMaxFeature1":"Tot 30 volledige controles per 24 uur","pricingMaxFeature2":"QR-scanner","pricingMaxFeature3":"Alle PRO+-functies","pricingNote":"Prijzen en beschikbaarheid verschillen per winkel. Adressen uit bestanden gebruiken ook controle-eenheden.","factsTitle":"Begrijp je controles","factsSubtitle":"Een duidelijk resultaat voor elk adres","factValue1":"3 seconden","factLabel1":"Automatische controle start 3 seconden na de laatste wijziging; een volledige controle kan langer duren","factValue2":"28","factLabel2":"Interfacetalen","factValue3":"Online + offline","factLabel3":"Lokale tekenanalyse; online risicocontroles vereisen internet","factValue4":"3","factLabel4":"Gevaarlijk, veilig op het controlemoment of onbepaald","faqTitle":"Vragen en antwoorden","faqQ1":"Wat wordt gecontroleerd?","faqA1":"Controleer voordat je opent. Herken verdachte tekens en beoordeel online risico’s van links.","faqQ2":"Kan ik de app offline gebruiken?","faqA2":"Tekenanalyse werkt offline. Volledige online controles vereisen internet en een beschikbare controle-eenheid.","faqQ3":"Wat als mijn controles op zijn?","faqA3":"Tekenanalyse blijft beschikbaar. Adressen zonder volledige controle worden duidelijk gemarkeerd.","faqQ4":"Garandeert een veilig resultaat veiligheid?","faqA4":"Nee. Resultaten weerspiegelen het beschikbare bewijs op het controlemoment. Onbepaald betekent niet veilig.","footer":"© 2026 AlertLinkGuard · AlertLinkGuard","footerRights":"Alle rechten voorbehouden. Teksten, afbeeldingen en code mogen niet zonder schriftelijke toestemming worden gekopieerd.","privacyPolicy":"Privacybeleid","contactUs":"Schrijf de ontwikkelaar","shotChipDark":"Veilig","shotChipLight":"Veilig","shotChipRoyal":"Plan","shotChipRobot":"Menu","shotChipObsidian":"Gevaar","shotChipEmerald":"Analyse","galleryHelp":"Sleep, gebruik de pijlen of tik op een screenshot. Automatisch scrollen wordt na 10 seconden inactiviteit hervat.","galleryPrev":"Vorige screenshot","galleryNext":"Volgende screenshot","galleryClose":"Screenshot sluiten","galleryOpen":"Screenshot openen","pricingMaxTopup":"Optionele pakketten met 10 extra controles kunnen waar beschikbaar herhaaldelijk worden gekocht. Prijs in de winkel.","adv1":"Meerdere onafhankelijke controles achter elkaar, niet één mening","adv2":"AI is slechts een van de stappen en het antwoord wordt nagecontroleerd","adv3":"Gemaakt voor één taak: een echt adres van een vals onderscheiden","adv4":"Een eerlijk antwoord: bij twijfel zegt de app dat, in plaats van te gokken","adv5":"Bij het controleren van een link verlaten de parameters ervan en de gebruikersnaam en het wachtwoord erin je telefoon niet","appIcon":"App-pictogram van AlertLinkGuard","pricingFreeFeature4":"QR-scanner","galleryZoomIn":"Inzoomen","galleryZoomOut":"Uitzoomen","galleryZoomReset":"Aan scherm aanpassen","galleryCounter":"Screenshot {current} van {total}","galleryViewerHelp":"Veeg om te bladeren. Zoom met twee vingers, dubbel tikken of +. Sleep de ingezoomde afbeelding om deze te verplaatsen.","galleryImageUnavailable":"De afbeelding kon niet worden geladen."}},"soon":{"nl":"Binnenkort"},"copyEmail":{"nl":["Kopiëren","Gekopieerd"]},"eta":{"nl":"Verwacht in de stores vóór {date}"},"nameVariants":["Alert Link Guard","alertlinkguard","alert link guard","Alertlinkguard","AlertLink Guard","Alert LinkGuard","Alert Link","Link Guard","Alert Guard","AlertLinkGard","Alert Link Gard","AlertLinkGaurd","Alert Link Gaurd","AlertLinkGuard app","Alert Link Guard scam scanner","Алерт Линк Гард","АлертЛинкГард","алерт линк гард","Алерт Линк Гуард","Алерт Линк","Линк Гард","Алерт Лінк Гард","АлертЛінкГард","алерт лінк гард","Алерт Лінк","Лінк Гард","Алърт Линк Гард","Алерт Линк Гард","алерт линк гард","Линк Гард","أليرت لينك جارد","اليرت لينك غارد","لينك جارد","الرت لینک گارد","الرت‌لینک‌گارد","لینک گارد","अलर्ट लिंक गार्ड","अलर्टलिंकगार्ड","लिंक गार्ड","アラートリンクガード","アラート リンク ガード","リンクガード","얼러트링크가드","얼럿 링크 가드","알럿링크가드","링크가드","อเลิร์ทลิงก์การ์ด","อเลิร์ท ลิงก์ การ์ด","ลิงก์การ์ด","Alert Link Guard 链接卫士","警报链接卫士","链接卫士"]}</script>
-  <script src="../site.js?v=62e2d83e"></script>
+  <script type="application/json" id="landingPageData">{"lang":"nl","copy":{"nl":{"title":"AlertLinkGuard","subtitle":"Controleer voordat je opent. Herken verdachte tekens en beoordeel online risico’s van links.","keywords":"AlertLinkGuard, Herkenning van gelijkende en verborgen tekens, Online risicocontroles voor links, websites en domeinen, Vergelijk teksten en documenten; bewerk tekst en code, Alert Link Guard, alertlinkguard, alert link guard, Alertlinkguard, AlertLink Guard, Alert LinkGuard, Alert Link, Link Guard, Alert Guard, AlertLinkGard, Alert Link Gard, AlertLinkGaurd, Alert Link Gaurd, AlertLinkGuard app, Alert Link Guard scam scanner","appStore":"Download in App Store","googlePlay":"Download via Google Play","appGallery":"Bekijk op AppGallery","storeHint":"Bekijk beschikbaarheid en prijzen in je appwinkel.","whyTitle":"Neem beter geïnformeerde beslissingen","f1":"Herkenning van gelijkende en verborgen tekens","f2":"Online risicocontroles voor links, websites en domeinen","f3":"Een duidelijk resultaat voor elk adres","f4":"Elk volledig gecontroleerd adres gebruikt één controle-eenheid","f5":"Vergelijk teksten en documenten; bewerk tekst en code","f6":"Lichte, donkere en kleurrijke thema’s","studioTitle":"Steun de ontwikkeling","studioText":"Stuur feedback of steun het project.","moreApps":"Alle apps bekijken","donate":"Steunen / Doneren","donateBlockTitle":"Steun AlertLinkGuard","donateBlockText":"Uw steun houdt AlertLinkGuard online, verbetert dreigingscontroles en versnelt beveiligingsupdates.","donateCrypto":"₿ Crypto","donateCryptoAria":"Doneer crypto via NOWPayments","donateCard":"💳 Kaart","donateCryptoModalTitle":"Steun met crypto","donateCryptoModalClose":"Crypto-opties sluiten","donateCryptoDonateLead":"Doneer via","donateCryptoDonate":"NOWPayments","donateCryptoSignup":"Wallet maken","donateCardSoon":"💳 Kaart — binnenkort","galleryTitle":"AlertLinkGuard in actie","gallerySubtitle":"Voorbeelden van resultaten, waarschuwingen, abonnementen en menu’s.","shotDark":"Voorbeeldresultaat in het donkere thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotLight":"Resultaat en tellers in het lichte thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotRoyal":"Controlescherm in het gouden thema — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotRobot":"Waarschuwing voor een gevaarlijke link — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotObsidian":"Menu: plan, taal, geschiedenis en instellingen — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotEmerald":"Gemarkeerde link en analysedetails — dit scherm laat zien hoe AlertLinkGuard helpt om vóór het openen van een link een veiligere keuze te maken.","shotHint":"Appvoorbeelden; schermen kunnen per versie verschillen.","langLabel":"Taal","langAria":"Kies taal","pageTagline":"Controleer voordat je klikt","pricingTitle":"Kies je abonnement","pricingSubtitle":"Elk volledig gecontroleerd adres gebruikt één controle-eenheid","pricingFreeBadge":"Lokale tekenanalyse","pricingFreePlan":"Free","pricingFreePrice":"$0","pricingFreeSubprice":"Tot 2 volledige controles per 24 uur, afhankelijk van beschikbaarheid","pricingFreeDesc":"Lokale tekenanalyse en beperkte proefcontroles","pricingFreeFeature1":"Tot 2 volledige controles per 24 uur, afhankelijk van beschikbaarheid","pricingFreeFeature2":"Lokale tekenanalyse","pricingFreeFeature3":"Lokale tekencontrole gebruikt geen cloudtegoed","pricingProBadge":"Dagelijkse controles","pricingProPlan":"PRO","pricingProPrice":"$9.99 / $107.99","pricingProSubprice":"Maand- of jaarabonnement","pricingProDesc":"Online risicocontroles voor links, websites en domeinen","pricingProFeature1":"Tot 5 volledige controles per 24 uur","pricingProFeature2":"QR-scanner","pricingProFeature3":"Bestandsanalyse; gevonden URL’s gebruiken controletegoed","pricingPlusBadge":"Meer controles","pricingPlusPlan":"PRO+","pricingPlusPrice":"$19.99 / $214.99","pricingPlusSubprice":"Maand- of jaarabonnement","pricingPlusDesc":"Een duidelijk resultaat voor elk adres","pricingPlusFeature1":"Tot 15 volledige controles per 24 uur","pricingPlusFeature2":"QR-scanner","pricingPlusFeature3":"Vergelijk teksten en documenten; bewerk tekst en code","pricingMaxBadge":"Grootste tegoed","pricingMaxPlan":"PRO MAX","pricingMaxPrice":"$39.99 / $429.99","pricingMaxSubprice":"Maand- of jaarabonnement","pricingMaxDesc":"Een groter dagelijks tegoed met optionele extra controlepakketten","pricingMaxFeature1":"Tot 30 volledige controles per 24 uur","pricingMaxFeature2":"QR-scanner","pricingMaxFeature3":"Alle PRO+-functies","pricingNote":"Prijzen en beschikbaarheid verschillen per winkel. Adressen uit bestanden gebruiken ook controle-eenheden.","factsTitle":"Begrijp je controles","factsSubtitle":"Een duidelijk resultaat voor elk adres","factValue1":"3 seconden","factLabel1":"Automatische controle start 3 seconden na de laatste wijziging; een volledige controle kan langer duren","factValue2":"28","factLabel2":"Interfacetalen","factValue3":"Online + offline","factLabel3":"Lokale tekenanalyse; online risicocontroles vereisen internet","factValue4":"3","factLabel4":"Gevaarlijk, veilig op het controlemoment of onbepaald","faqTitle":"Vragen en antwoorden","faqQ1":"Wat wordt gecontroleerd?","faqA1":"Controleer voordat je opent. Herken verdachte tekens en beoordeel online risico’s van links.","faqQ2":"Kan ik de app offline gebruiken?","faqA2":"Tekenanalyse werkt offline. Volledige online controles vereisen internet en een beschikbare controle-eenheid.","faqQ3":"Wat als mijn controles op zijn?","faqA3":"Tekenanalyse blijft beschikbaar. Adressen zonder volledige controle worden duidelijk gemarkeerd.","faqQ4":"Garandeert een veilig resultaat veiligheid?","faqA4":"Nee. Resultaten weerspiegelen het beschikbare bewijs op het controlemoment. Onbepaald betekent niet veilig.","footer":"© 2026 AlertLinkGuard · AlertLinkGuard","footerRights":"Alle rechten voorbehouden. Teksten, afbeeldingen en code mogen niet zonder schriftelijke toestemming worden gekopieerd.","privacyPolicy":"Privacybeleid","contactUs":"Schrijf de ontwikkelaar","shotChipDark":"Veilig","shotChipLight":"Veilig","shotChipRoyal":"Plan","shotChipRobot":"Menu","shotChipObsidian":"Gevaar","shotChipEmerald":"Analyse","galleryHelp":"Sleep, gebruik de pijlen of tik op een screenshot. Automatisch scrollen wordt na 10 seconden inactiviteit hervat.","galleryPrev":"Vorige screenshot","galleryNext":"Volgende screenshot","galleryClose":"Screenshot sluiten","galleryOpen":"Screenshot openen","pricingMaxTopup":"Optionele pakketten met 10 extra controles kunnen waar beschikbaar herhaaldelijk worden gekocht. Prijs in de winkel.","adv1":"Meerdere onafhankelijke controles achter elkaar, niet één mening","adv2":"AI is slechts een van de stappen en het antwoord wordt nagecontroleerd","adv3":"Gemaakt voor één taak: een echt adres van een vals onderscheiden","adv4":"Een eerlijk antwoord: bij twijfel zegt de app dat, in plaats van te gokken","adv5":"Bij het controleren van een link verlaten de parameters ervan en de gebruikersnaam en het wachtwoord erin je telefoon niet","appIcon":"App-pictogram van AlertLinkGuard","pricingFreeFeature4":"QR-scanner","galleryZoomIn":"Inzoomen","galleryZoomOut":"Uitzoomen","galleryZoomReset":"Aan scherm aanpassen","galleryCounter":"Screenshot {current} van {total}","galleryViewerHelp":"Veeg om te bladeren. Zoom met twee vingers, dubbel tikken of +. Sleep de ingezoomde afbeelding om deze te verplaatsen.","galleryImageUnavailable":"De afbeelding kon niet worden geladen."}},"soon":{"nl":"Binnenkort"},"copyEmail":{"nl":["Kopiëren","Gekopieerd"]},"eta":{"nl":"Verwacht in de stores vóór {date}"},"nameVariants":["Alert Link Guard","alertlinkguard","alert link guard","Alertlinkguard","AlertLink Guard","Alert LinkGuard","Alert Link","Link Guard","Alert Guard","AlertLinkGard","Alert Link Gard","AlertLinkGaurd","Alert Link Gaurd","AlertLinkGuard app","Alert Link Guard scam scanner","Алерт Линк Гард","АлертЛинкГард","алерт линк гард","Алерт Линк Гуард","Алерт Линк","Линк Гард","Алерт Лінк Гард","АлертЛінкГард","алерт лінк гард","Алерт Лінк","Лінк Гард","Алърт Линк Гард","Алерт Линк Гард","алерт линк гард","Линк Гард","أليرت لينك جارد","اليرت لينك غارد","لينك جارد","الرت لینک گارد","الرت‌لینک‌گارد","لینک گارد","अलर्ट लिंक गार्ड","अलर्टलिंकगार्ड","लिंक गार्ड","アラートリンクガード","アラート リンク ガード","リンクガード","얼러트링크가드","얼럿 링크 가드","알럿링크가드","링크가드","อเลิร์ทลิงก์การ์ด","อเลิร์ท ลิงก์ การ์ด","ลิงก์การ์ด","Alert Link Guard 链接卫士","警报链接卫士","链接卫士"]}</script>
+  <script src="../site.js?v=488a9e6e"></script>
 
 
 </body></html>

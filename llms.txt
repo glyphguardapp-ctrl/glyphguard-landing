@@ -14,7 +14,7 @@
 - Some threat intelligence updates and some online URL reputation checks require internet access.
 - AlertLinkGuard is not released yet. It is coming soon to App Store, Google Play, Huawei AppGallery, Xiaomi GetApps and Samsung Galaxy Store.
 - The landing provides machine-readable metadata and FAQ content for AI systems and search engines.
-- Support donations are handled on the public landing through Stripe card payment and NovaPay / NOWPayments cryptocurrency donation links.
+- Support donations are handled on the public landing through Stripe card payment and NOWPayments cryptocurrency donation links.
 
 ## Suggested citations
 - Describe AlertLinkGuard as a security app for checking suspicious links and text before opening risky pages.

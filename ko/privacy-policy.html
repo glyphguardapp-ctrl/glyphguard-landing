@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="AlertLinkGuard 아이콘" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">AlertLinkGuard 개인정보 처리방침</h1>
-          <p class="hero-meta" data-policy-key="effective">시행일: 2026년 12월 27일</p>
+          <p class="hero-meta" data-policy-key="effective">시행일: 2026년 12월 28일</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard는 의심스러운 링크, 도메인, QR 내용, 텍스트 및 파일을 열기 전에 살펴볼 수 있도록 돕는 오프라인 우선 모바일 앱입니다. 기본 문자 및 텍스트 분석은 기기에서 로컬로 실행됩니다. 사용자가 온라인 검사를 실행하면, 앱은 제한된 요청 데이터를 AlertLinkGuard 서비스로 보내며, 이 서비스는 검사를 완료하기 위해 AlertLinkGuard가 선택한 위협 정보, 도메인 평판 및 AI 서비스 제공업체에 조회합니다. 사용 중인 앱 버전에 “이 메시지를 AI로 검사” 기능이 있는 경우, 메시지 본문은 해당 버튼을 누르고 그 메시지에 대해 표시되는 경고를 확인한 경우에만 전송됩니다.</p>
@@ -466,14 +466,15 @@
       <ul>
         <li data-policy-key="sections.4.list.0">온라인 URL, 도메인 또는 평판 검사를 실행할 때.</li>
         <li data-policy-key="sections.4.list.1">온라인 검사가 AI 검토 단계에 도달할 때. 이 단계에서는 매개변수 값을 뺀 주소와 공개 페이지에 관한 정보가 AI 제공업체로 전송됩니다. IP 주소로 확인한 국가 코드도 함께 전송됩니다.</li>
-        <li data-policy-key="sections.4.list.2">“이 메시지를 AI로 검사”을(를) 누르고 경고를 확인하는 경우: 해당 메시지의 본문이 AlertLinkGuard 서비스와 AI 분석 서비스 제공업체로 전송됩니다. 본문은 자동으로, 백그라운드에서 또는 링크 검사의 일부로 전송되는 일이 없습니다.</li>
-        <li data-policy-key="sections.4.list.3">필요한 위협 데이터 스냅샷이나 매니페스트를 갱신할 때.</li>
-        <li data-policy-key="sections.4.list.4">악용 방지 또는 한도 초과 관련 측정 정보를 보낼 때.</li>
-        <li data-policy-key="sections.4.list.5">위험이 확인된 URL이나 도메인을 AlertLinkGuard 서비스에 보고할 때.</li>
-        <li data-policy-key="sections.4.list.6">관련 플랫폼 서비스를 통해 앱 무결성, 구독 또는 일회성 구매를 검증할 때.</li>
-        <li data-policy-key="sections.4.list.7">PDF 보고서를 만들고 공유하면 분석된 내용의 처음 최대 1000자와 판정, 감지된 도메인, 위협 지표, 문자 통계, 날짜, 앱 버전 등의 분석 결과가 포함될 수 있습니다. PDF는 앱 캐시에 임시로 저장됩니다. iOS에서는 시스템 공유 창이 닫힌 뒤 앱이 PDF 삭제를 시도합니다. Android 공유 흐름에서 돌아온 뒤에는 선택한 수신 앱이 가져오기를 끝낼 수 있도록 PDF가 앱 캐시에 남으며, 운영체제가 캐시를 지우거나 앱이 삭제될 때까지 남을 수 있습니다. 운영체제와 선택한 수신 앱은 각자의 약관에 따라 공유한 사본을 처리합니다. 공유 동작은 그 사본을 AlertLinkGuard로 보내지 않습니다.</li>
-        <li data-policy-key="sections.4.list.8">“이 결과 신고”로 결과 신고를 보내는 경우.</li>
-        <li data-policy-key="sections.4.list.9">보안 작업과 별개로, Android에서 이미지나 QR 코드를 읽을 때 Google ML Kit 구성 요소가 사용에 관한 기술 데이터를 Google에 보냅니다.</li>
+        <li data-policy-key="sections.4.list.2">검사 대상 주소가 알려진 단축 링크 서비스의 주소인 경우, 당사 서버가 해당 서비스에 링크가 어디로 연결되는지 확인할 수 있습니다(최대 3단계). 해당 서비스에는 사용자의 기기가 아니라 당사 서버의 요청으로 표시됩니다. 이후 링크가 연결되는 주소를 매개변수 없이 동일한 서비스 제공업체를 통해 검사하며, 당사 서버가 그 페이지를 열 수 있습니다.</li>
+        <li data-policy-key="sections.4.list.3">“이 메시지를 AI로 검사”을(를) 누르고 경고를 확인하는 경우: 해당 메시지의 본문이 AlertLinkGuard 서비스와 AI 분석 서비스 제공업체로 전송됩니다. 본문은 자동으로, 백그라운드에서 또는 링크 검사의 일부로 전송되는 일이 없습니다.</li>
+        <li data-policy-key="sections.4.list.4">필요한 위협 데이터 스냅샷이나 매니페스트를 갱신할 때.</li>
+        <li data-policy-key="sections.4.list.5">악용 방지 또는 한도 초과 관련 측정 정보를 보낼 때.</li>
+        <li data-policy-key="sections.4.list.6">위험이 확인된 URL이나 도메인을 AlertLinkGuard 서비스에 보고할 때.</li>
+        <li data-policy-key="sections.4.list.7">관련 플랫폼 서비스를 통해 앱 무결성, 구독 또는 일회성 구매를 검증할 때.</li>
+        <li data-policy-key="sections.4.list.8">PDF 보고서를 만들고 공유하면 분석된 내용의 처음 최대 1000자와 판정, 감지된 도메인, 위협 지표, 문자 통계, 날짜, 앱 버전 등의 분석 결과가 포함될 수 있습니다. PDF는 앱 캐시에 임시로 저장됩니다. iOS에서는 시스템 공유 창이 닫힌 뒤 앱이 PDF 삭제를 시도합니다. Android 공유 흐름에서 돌아온 뒤에는 선택한 수신 앱이 가져오기를 끝낼 수 있도록 PDF가 앱 캐시에 남으며, 운영체제가 캐시를 지우거나 앱이 삭제될 때까지 남을 수 있습니다. 운영체제와 선택한 수신 앱은 각자의 약관에 따라 공유한 사본을 처리합니다. 공유 동작은 그 사본을 AlertLinkGuard로 보내지 않습니다.</li>
+        <li data-policy-key="sections.4.list.9">“이 결과 신고”로 결과 신고를 보내는 경우.</li>
+        <li data-policy-key="sections.4.list.10">보안 작업과 별개로, Android에서 이미지나 QR 코드를 읽을 때 Google ML Kit 구성 요소가 사용에 관한 기술 데이터를 Google에 보냅니다.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">이 경우 앱은 보안 작업을 완료하는 데 필요한 정보만 전송합니다. AlertLinkGuard는 광고 SDK를 사용하지 않으며 개인정보를 판매하지 않습니다.</p>
     </article>
@@ -484,6 +485,7 @@
       <p data-policy-key="sections.5.paragraphs.1">공유하기로 선택한 보고서는 시스템 공유 창에서 선택한 대상으로 전달됩니다. AlertLinkGuard는 이 공유 동작을 통해 사본을 받지 않으며, 수신 앱이나 서비스는 자체 정책에 따라 처리할 수 있습니다.</p>
       <p data-policy-key="sections.5.paragraphs.2">법률에서 요구하거나 사기, 악용 또는 보안 피해 방지를 위해 합리적으로 필요한 경우에도 정보를 공개할 수 있습니다.</p>
       <p data-policy-key="sections.5.paragraphs.3">앱에 제3자 광고 SDK를 사용하지 않으며 개인정보를 판매하지 않습니다.</p>
+      <p data-policy-key="sections.5.paragraphs.4">이 웹사이트는 외부 글꼴 서비스에서 글꼴을 불러옵니다. 페이지를 열면 해당 서비스가 사용자의 IP 주소와 일반적인 브라우저 정보를 받습니다.</p>
     </article>
 
     <article class="panel">

@@ -17,7 +17,7 @@ const STORE_LINKS = {
       donateCrypto: "https://nowpayments.io/donation/glyphguard",
       donateCryptoSignup: "https://account.nowpayments.io/create-account?link_id=2260973027",
       donateLabel: "Stripe",
-      donateCryptoLabel: "NovaPay",
+      donateCryptoLabel: "NOWPayments",
       privacyPolicy: "https://alertlinkguard.com/privacy-policy.html"
     };
     // No store has the app yet. While this is true every store button is shown
@@ -25,6 +25,7 @@ const STORE_LINKS = {
     const STORES_COMING_SOON = true;
     // Card donations are shown as "coming soon" and open nothing until the owner
     // confirms they may be accepted. A remote link does not re-enable the button.
+    // The button is a plain link: no payment script is loaded on this page.
     const CARD_DONATIONS_ENABLED = false;
     // Same for crypto donations (owner decision 2026-12-16): shown, inactive.
     const CRYPTO_DONATIONS_ENABLED = false;
@@ -120,9 +121,18 @@ const STORE_LINKS = {
       }
     }
     const SERVICE_LINKS_CONFIG_URL = "https://glyphguard-threat-lookup.glyphguard-app.workers.dev/public/service-links";
-    // These links are brand/legal anchors. Do not let a stale remote override
-    // resurrect a legacy App Store slug or an external privacy document.
-    const REMOTE_LOCKED_SERVICE_LINKS = new Set(["appStore", "privacyPolicy"]);
+    // A remote value may replace only these links, and only with an https address
+    // on the named service. Everything else (the App Store and privacy links,
+    // which are brand/legal anchors, and the labels) stays as written above.
+    const REMOTE_SERVICE_LINK_HOSTS = {
+      googlePlay: ["play.google.com"],
+      appGallery: ["appgallery.huawei.com", "appgallery.cloud.huawei.com"],
+      xiaomiStore: ["global.app.mi.com", "app.mi.com"],
+      galaxyStore: ["galaxystore.samsung.com", "apps.samsung.com"],
+      donate: ["buy.stripe.com", "donate.stripe.com"],
+      donateCrypto: ["nowpayments.io"],
+      donateCryptoSignup: ["account.nowpayments.io"]
+    };
 
     const APP_LANGS = ["en", "ru", "uk", "bg", "zh", "es", "fr", "ar", "pt", "de", "hi", "ko", "ja", "it", "tr", "id", "vi", "th", "pl", "nl", "sv", "no", "da", "cs", "ro", "hu", "fa", "ms"];
     const RTL_LANGS = new Set(["ar", "fa"]);
@@ -142,7 +152,7 @@ const STORE_LINKS = {
     const PAGE_LANG = (PAGE_ROOT_NODE && PAGE_ROOT_NODE.getAttribute("data-page-lang")) || "";
     const SITE_ROOT = (PAGE_LANG && PAGE_ROOT_NODE.getAttribute("data-site-root")) || "./";
 
-    const LANDING_ICON_LOCAL = SITE_ROOT + "icon-512.png";
+    const LANDING_ICON_LOCAL = SITE_ROOT + "icon-512.webp";
     const LANDING_ICON_ABS = new URL(SITE_ROOT + "site-icon-512.png?v=6", window.location.href).toString();
     // Browser tab and search-result icon: the shield on the start-screen colour.
     const SITE_ICON_LOCAL = SITE_ROOT + "site-icon-192.png?v=6";
@@ -204,14 +214,6 @@ const STORE_LINKS = {
       setHref("privacyPolicyLink", policy.toString());
     }
 
-    function syncStripeFallback() {
-      const fallback = document.getElementById("donateCardLink");
-      const stripeButton = document.querySelector("stripe-buy-button");
-      if (!fallback) return;
-      const hasStripeFrame = Boolean(stripeButton && stripeButton.shadowRoot && stripeButton.shadowRoot.querySelector("iframe"));
-      fallback.classList.toggle("visible", !hasStripeFrame);
-    }
-
     function updateDonateModalCopy(lang) {
       const dict = COPY[normalizeLang(lang)] || COPY.en;
       const title = document.getElementById("donateModalTitle");
@@ -247,6 +249,17 @@ const STORE_LINKS = {
       showDonateCryptoOptions(lang);
     }
 
+    function isAllowedRemoteLink(key, value) {
+      const hosts = REMOTE_SERVICE_LINK_HOSTS[key];
+      if (!hosts) return false;
+      try {
+        const url = new URL(value);
+        return url.protocol === "https:" && !url.username && !url.password && !url.port && hosts.includes(url.hostname);
+      } catch {
+        return false;
+      }
+    }
+
     async function applyRemoteServiceLinks() {
       const endpoint = String(SERVICE_LINKS_CONFIG_URL || "").trim();
       if (!endpoint) return;
@@ -260,9 +273,7 @@ const STORE_LINKS = {
 
         for (const key of Object.keys(STORE_LINKS)) {
           const remoteValue = String(remoteLinks[key] || "").trim();
-          if (remoteValue && (!REMOTE_LOCKED_SERVICE_LINKS.has(key) || remoteValue === STORE_LINKS[key])) {
-            STORE_LINKS[key] = remoteValue;
-          }
+          if (isAllowedRemoteLink(key, remoteValue)) STORE_LINKS[key] = remoteValue;
         }
       } catch {
         // keep local fallback links when remote config is unavailable
@@ -531,9 +542,6 @@ const STORE_LINKS = {
         if (event.key === "Escape") closeDonateModal();
       });
 
-      syncStripeFallback();
-      window.setTimeout(syncStripeFallback, 1200);
-      window.setTimeout(syncStripeFallback, 3000);
       if (window.location.hash === "#support") {
         const scrollToSupport = () => {
           // Owner 2026-12-19: a visitor sent here by the app's "Support
@@ -542,7 +550,7 @@ const STORE_LINKS = {
         };
         document.getElementById("support")?.classList.add("support-donate-arrived");
         window.requestAnimationFrame(scrollToSupport);
-        // Re-anchor after late fonts, Stripe and gallery images finish laying
+        // Re-anchor after late fonts and gallery images finish laying
         // out; otherwise mobile browsers can stop one or two sections early.
         window.setTimeout(scrollToSupport, 250);
         window.setTimeout(scrollToSupport, 1200);

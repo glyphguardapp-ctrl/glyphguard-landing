@@ -326,7 +326,7 @@
         <img class="logo" src="../icon.png" alt="Icono de AlertLinkGuard" onerror="this.style.display='none'" data-policy-key="iconAlt">
         <div>
           <h1 data-policy-key="title">Política de privacidad de AlertLinkGuard</h1>
-          <p class="hero-meta" data-policy-key="effective">Fecha de entrada en vigor: 27 de diciembre de 2026</p>
+          <p class="hero-meta" data-policy-key="effective">Fecha de entrada en vigor: 28 de diciembre de 2026</p>
         </div>
       </div>
       <p class="hero-copy" data-policy-key="intro">AlertLinkGuard es una aplicación móvil que prioriza el procesamiento local y ayuda a examinar enlaces, dominios, contenido QR, texto y archivos sospechosos antes de abrirlos. El análisis básico de caracteres y texto se ejecuta en el dispositivo. Cuando el usuario realiza una comprobación en línea, la aplicación envía datos limitados de la solicitud a los servicios de AlertLinkGuard, que consultan a proveedores de inteligencia sobre amenazas, de reputación de dominios y de servicios de IA elegidos por AlertLinkGuard para que la comprobación pueda completarse. Cuando la función «Comprobar este mensaje con IA» está disponible en tu versión de la app, el texto de un mensaje se envía solo si tocas ese botón y confirmas el aviso que se muestra para ese mensaje.</p>
@@ -466,14 +466,15 @@
       <ul>
         <li data-policy-key="sections.4.list.0">Realiza una comprobación en línea de URL, dominio o reputación.</li>
         <li data-policy-key="sections.4.list.1">Una comprobación en línea llega a la etapa de revisión mediante IA, en la que se envían a los proveedores de IA la dirección sin los valores de los parámetros y datos sobre la página pública. Junto con ellos se envía el código del país determinado a partir de la dirección IP.</li>
-        <li data-policy-key="sections.4.list.2">Tocas «Comprobar este mensaje con IA» y confirmas el aviso: el texto de ese mensaje se envía a los servicios de AlertLinkGuard y a un proveedor de servicio de análisis con IA. Nunca se envía automáticamente, en segundo plano ni como parte de una comprobación de enlaces.</li>
-        <li data-policy-key="sections.4.list.3">La aplicación actualiza las instantáneas o los manifiestos de amenazas necesarios.</li>
-        <li data-policy-key="sections.4.list.4">La aplicación envía telemetría de prevención de abusos o de exceso de límites.</li>
-        <li data-policy-key="sections.4.list.5">La aplicación informa a los servicios de AlertLinkGuard de una URL o un dominio peligroso confirmado.</li>
-        <li data-policy-key="sections.4.list.6">La aplicación verifica su integridad, una suscripción o una compra única con el servicio de plataforma correspondiente.</li>
-        <li data-policy-key="sections.4.list.7">Si genera un informe PDF y decide compartirlo, puede incluir hasta los primeros 1 000 caracteres del contenido analizado y conclusiones como el veredicto, el dominio detectado, indicadores de amenazas, estadísticas de caracteres, fecha y versión de la aplicación. El PDF se escribe temporalmente en la caché de la aplicación. En iOS, la aplicación intenta borrarlo al cerrar la hoja de compartir del sistema; al finalizar el flujo de compartir de Android, el PDF permanece en la caché para que la aplicación receptora elegida termine la importación y puede conservarse hasta que el sistema operativo limpie la caché o se elimine la aplicación. El sistema operativo y la aplicación receptora procesan la copia compartida según sus propias condiciones; compartirla no envía esa copia a AlertLinkGuard.</li>
-        <li data-policy-key="sections.4.list.8">Envías un informe sobre un resultado con «Informar sobre este resultado».</li>
-        <li data-policy-key="sections.4.list.9">Al margen de las acciones de seguridad: en Android, al leer imágenes o códigos QR, el componente Google ML Kit envía a Google datos técnicos sobre su uso.</li>
+        <li data-policy-key="sections.4.list.2">Si la dirección comprobada pertenece a un servicio conocido de enlaces cortos, nuestro servidor puede preguntar a ese servicio adónde lleva el enlace (hasta 3 pasos). El servicio ve la solicitud de nuestro servidor, no de su dispositivo. La dirección a la que lleva el enlace, sin sus parámetros, se comprueba después con los mismos proveedores de servicios, y nuestro servidor puede abrir esa página.</li>
+        <li data-policy-key="sections.4.list.3">Tocas «Comprobar este mensaje con IA» y confirmas el aviso: el texto de ese mensaje se envía a los servicios de AlertLinkGuard y a un proveedor de servicio de análisis con IA. Nunca se envía automáticamente, en segundo plano ni como parte de una comprobación de enlaces.</li>
+        <li data-policy-key="sections.4.list.4">La aplicación actualiza las instantáneas o los manifiestos de amenazas necesarios.</li>
+        <li data-policy-key="sections.4.list.5">La aplicación envía telemetría de prevención de abusos o de exceso de límites.</li>
+        <li data-policy-key="sections.4.list.6">La aplicación informa a los servicios de AlertLinkGuard de una URL o un dominio peligroso confirmado.</li>
+        <li data-policy-key="sections.4.list.7">La aplicación verifica su integridad, una suscripción o una compra única con el servicio de plataforma correspondiente.</li>
+        <li data-policy-key="sections.4.list.8">Si genera un informe PDF y decide compartirlo, puede incluir hasta los primeros 1 000 caracteres del contenido analizado y conclusiones como el veredicto, el dominio detectado, indicadores de amenazas, estadísticas de caracteres, fecha y versión de la aplicación. El PDF se escribe temporalmente en la caché de la aplicación. En iOS, la aplicación intenta borrarlo al cerrar la hoja de compartir del sistema; al finalizar el flujo de compartir de Android, el PDF permanece en la caché para que la aplicación receptora elegida termine la importación y puede conservarse hasta que el sistema operativo limpie la caché o se elimine la aplicación. El sistema operativo y la aplicación receptora procesan la copia compartida según sus propias condiciones; compartirla no envía esa copia a AlertLinkGuard.</li>
+        <li data-policy-key="sections.4.list.9">Envías un informe sobre un resultado con «Informar sobre este resultado».</li>
+        <li data-policy-key="sections.4.list.10">Al margen de las acciones de seguridad: en Android, al leer imágenes o códigos QR, el componente Google ML Kit envía a Google datos técnicos sobre su uso.</li>
       </ul>
       <p data-policy-key="sections.4.paragraphs.1">En estos casos, la aplicación solo envía la información necesaria para completar la acción de seguridad. AlertLinkGuard no utiliza SDK publicitarios ni vende datos personales.</p>
     </article>
@@ -484,6 +485,7 @@
       <p data-policy-key="sections.5.paragraphs.1">El informe que decida compartir se entrega al destino elegido en la hoja de compartir del sistema. AlertLinkGuard no recibe una copia mediante esa acción y la aplicación o servicio receptor puede tratarla según su propia política.</p>
       <p data-policy-key="sections.5.paragraphs.2">También podemos divulgar información si lo exige la ley o si es razonablemente necesario para prevenir fraude, abusos o daños a la seguridad.</p>
       <p data-policy-key="sections.5.paragraphs.3">No utilizamos SDK publicitarios de terceros en la aplicación ni vendemos datos personales.</p>
+      <p data-policy-key="sections.5.paragraphs.4">Este sitio web carga sus fuentes tipográficas desde un servicio de fuentes externo. Al abrir una página, ese servicio recibe su dirección IP y los datos habituales del navegador.</p>
     </article>
 
     <article class="panel">

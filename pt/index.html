@@ -204,7 +204,7 @@
     },
     {
       "@type": "DonateAction",
-      "name": "Doar com cripto via Nova Payments",
+      "name": "Doar com cripto via NOWPayments",
       "target": "https://nowpayments.io/donation/glyphguard"
     },
     {
@@ -214,7 +214,6 @@
     }
   ]
 }</script>
-  <script async="" src="https://js.stripe.com/v3/buy-button.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
@@ -276,7 +275,7 @@
       background:
         linear-gradient(160deg, rgba(7, 14, 36, 0.7), rgba(5, 10, 26, 0.78)),
         radial-gradient(65vw 65vw at 50% 35%, rgba(38, 205, 255, 0.2) 0%, rgba(38, 205, 255, 0) 72%),
-        url("../fon_1024x1024.png") center / cover no-repeat;
+        url("../fon_1024x1024.webp") center / cover no-repeat;
       /* The element itself is fixed.  A normal background layer avoids the
          jumpy background-attachment implementation on mobile Safari. */
       background-attachment: scroll;
@@ -771,10 +770,6 @@
       height: 100%;
     }
 
-    .stripe-buy-wrap stripe-buy-button {
-      display: none;
-    }
-
     .stripe-button {
       border-color: rgba(103, 114, 229, 0.58);
       background: linear-gradient(135deg, rgba(103, 114, 229, 0.28), rgba(247, 198, 78, 0.1));
@@ -1160,7 +1155,7 @@
       content: "";
       position: absolute;
       inset: 26%;
-      background: url("../icon-512.png") center / contain no-repeat;
+      background: url("../icon-512.webp") center / contain no-repeat;
       opacity: 0.72;
       filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.35));
       pointer-events: none;
@@ -1538,7 +1533,7 @@
         </label>
       </div>
 
-      <img class="logo" id="logoImage" src="../icon-512.png" data-i18n-alt="appIcon" alt="Ícone do aplicativo AlertLinkGuard" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='../icon.png'; return; } this.onerror=null;">
+      <img class="logo" id="logoImage" src="../icon-512.webp" data-i18n-alt="appIcon" alt="Ícone do aplicativo AlertLinkGuard" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='../icon.png'; return; } this.onerror=null;">
       <h1 data-i18n="title">AlertLinkGuard</h1>
       <p class="subtitle" data-i18n="subtitle">Verifique antes de abrir. Identifique caracteres suspeitos e avalie riscos online dos links.</p>
 
@@ -1680,7 +1675,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="0" data-i18n-aria="galleryOpen" aria-label="Abrir captura">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/dark-theme-4k.png" alt="Exemplo de resultado no tema escuro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/dark-theme-4k.webp" alt="Exemplo de resultado no tema escuro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotDark">Exemplo de resultado no tema escuro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.</p>
@@ -1690,7 +1685,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="1" data-i18n-aria="galleryOpen" aria-label="Abrir captura">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/light-theme-4k.png" alt="Resultado e contadores no tema claro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/light-theme-4k.webp" alt="Resultado e contadores no tema claro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotLight">Resultado e contadores no tema claro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.</p>
@@ -1700,7 +1695,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="2" data-i18n-aria="galleryOpen" aria-label="Abrir captura">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/royal-gold-4k.png" alt="Ecrã de verificação no tema dourado — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/royal-gold-4k.webp" alt="Ecrã de verificação no tema dourado — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotRoyal">Ecrã de verificação no tema dourado — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.</p>
@@ -1710,7 +1705,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="3" data-i18n-aria="galleryOpen" aria-label="Abrir captura">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/robot-buddy-4k.png" alt="Aviso sobre uma ligação perigosa — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/robot-buddy-4k.webp" alt="Aviso sobre uma ligação perigosa — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotRobot">Aviso sobre uma ligação perigosa — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.</p>
@@ -1720,7 +1715,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="4" data-i18n-aria="galleryOpen" aria-label="Abrir captura">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/obsidian-titan-4k.png" alt="Menu: plano, idioma, histórico e definições — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/obsidian-titan-4k.webp" alt="Menu: plano, idioma, histórico e definições — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotObsidian">Menu: plano, idioma, histórico e definições — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.</p>
@@ -1730,7 +1725,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="5" data-i18n-aria="galleryOpen" aria-label="Abrir captura">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/emerald-vault-4k.png" alt="Ligação sinalizada e detalhes da análise — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/emerald-vault-4k.webp" alt="Ligação sinalizada e detalhes da análise — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link." loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotEmerald">Ligação sinalizada e detalhes da análise — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.</p>
@@ -1791,11 +1786,9 @@
           <p class="support-donate-text" data-i18n="donateBlockText">Seu apoio mantém o AlertLinkGuard online, melhora as verificações de ameaças e acelera as atualizações de proteção.</p>
           <div class="donate-actions">
             <div class="stripe-buy-wrap" aria-label="Stripe">
-              <stripe-buy-button buy-button-id="buy_btn_1TY4XGLp0phqItOrBHA91ehK" publishable-key="pk_live_51H90BELp0phqItOr4WwDLvE5ZRhaBzQX1e8iTTKtSxMZ5tUnAIFSHs5R2doHLfqAPXTSgow2U3DMNRj6a4pY8wg600e2oNoCxZ">
-              </stripe-buy-button>
               <a class="donate-button stripe-button soon" id="donateCardLink" rel="noopener noreferrer" data-i18n="donateCard" aria-disabled="true" data-soon="Em breve">💳 Cartão</a>
             </div>
-            <button class="donate-button donate-button-with-logo soon" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="Em breve" aria-label="Doar com cripto via Nova Payments">
+            <button class="donate-button donate-button-with-logo soon" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="Em breve" aria-label="Doar com cripto via NOWPayments">
               <span data-i18n="donateCryptoDonateLead">Doar via</span>
               <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
             </button>
@@ -1869,7 +1862,7 @@
         <h3 class="support-donate-title" data-i18n="donateBlockTitle">Apoie o AlertLinkGuard</h3>
         <div class="donate-actions">
           <a class="donate-button stripe-button soon" id="donateCardFooterLink" rel="noopener noreferrer" data-i18n="donateCard" aria-disabled="true" data-soon="Em breve">💳 Cartão</a>
-          <button class="donate-button donate-button-with-logo soon" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="Em breve" aria-label="Doar com cripto via Nova Payments">
+          <button class="donate-button donate-button-with-logo soon" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="Em breve" aria-label="Doar com cripto via NOWPayments">
             <span data-i18n="donateCryptoDonateLead">Doar via</span>
             <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
           </button>
@@ -1883,7 +1876,7 @@
       <button class="modal-close" id="donateModalClose" type="button" aria-label="Fechar opções de cripto">×</button>
       <h3 id="donateModalTitle">Apoiar com cripto</h3>
       <div class="modal-actions">
-        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria" style="display: none;" aria-label="Doar com cripto via Nova Payments">
+        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria" style="display: none;" aria-label="Doar com cripto via NOWPayments">
           <span data-i18n="donateCryptoDonateLead">Doar via</span>
           <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
         </a>
@@ -1893,8 +1886,8 @@
   </div>
 
   <script src="../gallery.js?v=20261003-circular"></script>
-  <script type="application/json" id="landingPageData">{"lang":"pt","copy":{"pt":{"title":"AlertLinkGuard","subtitle":"Verifique antes de abrir. Identifique caracteres suspeitos e avalie riscos online dos links.","keywords":"AlertLinkGuard, Detecção de caracteres semelhantes e ocultos, Verificações online de riscos de links, sites e domínios, Compare textos e documentos; edite texto e código, Alert Link Guard, alertlinkguard, alert link guard, Alertlinkguard, AlertLink Guard, Alert LinkGuard, Alert Link, Link Guard, Alert Guard, AlertLinkGard, Alert Link Gard, AlertLinkGaurd, Alert Link Gaurd, AlertLinkGuard app, Alert Link Guard scam scanner","appStore":"Baixar na App Store","googlePlay":"Obter no Google Play","appGallery":"Explorar na AppGallery","storeHint":"Consulte a disponibilidade e os preços na sua loja de aplicativos.","whyTitle":"Tome decisões mais informadas","f1":"Detecção de caracteres semelhantes e ocultos","f2":"Verificações online de riscos de links, sites e domínios","f3":"Um resultado claro para cada endereço","f4":"Cada endereço verificado por completo consome uma unidade","f5":"Compare textos e documentos; edite texto e código","f6":"Temas claros, escuros e coloridos","studioTitle":"Apoie o desenvolvimento","studioText":"Envie comentários ou apoie o projeto.","moreApps":"Ver todos os apps","donate":"Apoiar / Doar","donateBlockTitle":"Apoie o AlertLinkGuard","donateBlockText":"Seu apoio mantém o AlertLinkGuard online, melhora as verificações de ameaças e acelera as atualizações de proteção.","donateCrypto":"₿ Cripto","donateCryptoAria":"Doar com cripto via Nova Payments","donateCard":"💳 Cartão","donateCryptoModalTitle":"Apoiar com cripto","donateCryptoModalClose":"Fechar opções de cripto","donateCryptoDonateLead":"Doar via","donateCryptoDonate":"Nova payments","donateCryptoSignup":"Criar carteira","donateCardSoon":"💳 Cartão — em breve","galleryTitle":"Veja o AlertLinkGuard em ação","gallerySubtitle":"Exemplos de resultados, alertas, planos e menus.","shotDark":"Exemplo de resultado no tema escuro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotLight":"Resultado e contadores no tema claro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotRoyal":"Ecrã de verificação no tema dourado — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotRobot":"Aviso sobre uma ligação perigosa — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotObsidian":"Menu: plano, idioma, histórico e definições — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotEmerald":"Ligação sinalizada e detalhes da análise — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotHint":"Prévia do aplicativo; as telas podem variar conforme a versão.","langLabel":"Idioma","langAria":"Escolher idioma","pageTagline":"Verifique antes de clicar","pricingTitle":"Escolha seu plano","pricingSubtitle":"Cada endereço verificado por completo consome uma unidade","pricingFreeBadge":"Análise local de caracteres","pricingFreePlan":"Free","pricingFreePrice":"$0","pricingFreeSubprice":"Até 2 verificações completas por 24 horas, conforme disponibilidade","pricingFreeDesc":"Análise local de caracteres e verificações de teste limitadas","pricingFreeFeature1":"Até 2 verificações completas por 24 horas, conforme disponibilidade","pricingFreeFeature2":"Análise local de caracteres","pricingFreeFeature3":"A análise local de caracteres não usa a quota na nuvem","pricingProBadge":"Verificações diárias","pricingProPlan":"PRO","pricingProPrice":"$9.99 / $107.99","pricingProSubprice":"Assinatura mensal ou anual","pricingProDesc":"Verificações online de riscos de links, sites e domínios","pricingProFeature1":"Até 5 verificações completas a cada 24 horas","pricingProFeature2":"Leitor QR","pricingProFeature3":"Análise de arquivos; URLs extraídas usam a quota","pricingPlusBadge":"Mais verificações","pricingPlusPlan":"PRO+","pricingPlusPrice":"$19.99 / $214.99","pricingPlusSubprice":"Assinatura mensal ou anual","pricingPlusDesc":"Um resultado claro para cada endereço","pricingPlusFeature1":"Até 15 verificações completas a cada 24 horas","pricingPlusFeature2":"Leitor QR","pricingPlusFeature3":"Compare textos e documentos; edite texto e código","pricingMaxBadge":"Maior cota","pricingMaxPlan":"PRO MAX","pricingMaxPrice":"$39.99 / $429.99","pricingMaxSubprice":"Assinatura mensal ou anual","pricingMaxDesc":"Uma cota diária maior com pacotes extras de verificações","pricingMaxFeature1":"Até 30 verificações completas a cada 24 horas","pricingMaxFeature2":"Leitor QR","pricingMaxFeature3":"Todas as funções PRO+","pricingNote":"Os preços e a disponibilidade variam por loja. Endereços extraídos de arquivos também consomem unidades.","factsTitle":"Entenda suas verificações","factsSubtitle":"Um resultado claro para cada endereço","factValue1":"3 segundos","factLabel1":"A verificação automática começa 3 segundos após a última edição; uma verificação completa pode demorar mais","factValue2":"28","factLabel2":"Idiomas da interface","factValue3":"Online + offline","factLabel3":"Análise local de caracteres; verificações de riscos online exigem internet","factValue4":"3","factLabel4":"Perigoso, seguro no momento da verificação ou indeterminado","faqTitle":"Perguntas e respostas","faqQ1":"O que é verificado?","faqA1":"Verifique antes de abrir. Identifique caracteres suspeitos e avalie riscos online dos links.","faqQ2":"Posso usar sem internet?","faqA2":"A análise de caracteres funciona offline. Verificações online completas exigem internet e uma unidade disponível.","faqQ3":"O que acontece quando minhas verificações acabam?","faqA3":"A análise de caracteres continua disponível. Endereços sem verificação completa são claramente marcados.","faqQ4":"Um resultado seguro garante segurança?","faqA4":"Não. Os resultados refletem as evidências disponíveis no momento da verificação. Indeterminado não significa seguro.","footer":"© 2026 AlertLinkGuard · AlertLinkGuard","footerRights":"Todos os direitos reservados. É proibido copiar textos, imagens e código sem autorização por escrito.","privacyPolicy":"Política de privacidade","contactUs":"Contate-nos","shotChipDark":"Seguro","shotChipLight":"Seguro","shotChipRoyal":"Plano","shotChipRobot":"Menu","shotChipObsidian":"Perigo","shotChipEmerald":"Análise","galleryHelp":"Arraste, use as setas ou toque numa captura. A rolagem automática volta após 10 segundos de inatividade.","galleryPrev":"Captura anterior","galleryNext":"Próxima captura","galleryClose":"Fechar captura","galleryOpen":"Abrir captura","pricingMaxTopup":"Pacotes opcionais de 10 verificações adicionais, com compras repetidas onde disponíveis. Preço na loja.","adv1":"Várias verificações independentes em sequência, não uma única opinião","adv2":"A IA é apenas uma das etapas, e a resposta dela é conferida","adv3":"Feito para uma tarefa: distinguir um endereço verdadeiro de um falso","adv4":"Uma resposta honesta: quando não tem certeza, diz isso em vez de adivinhar","adv5":"Ao verificar um link, os seus parâmetros e o utilizador e a palavra-passe nele incluídos não saem do seu telemóvel","appIcon":"Ícone do aplicativo AlertLinkGuard","pricingFreeFeature4":"Leitor QR","galleryZoomIn":"Ampliar","galleryZoomOut":"Reduzir","galleryZoomReset":"Ajustar à tela","galleryCounter":"Captura {current} de {total}","galleryViewerHelp":"Deslize para ver as capturas. Amplie com dois dedos, toque duplo ou +. Arraste a imagem ampliada para movê-la.","galleryImageUnavailable":"Não foi possível carregar a imagem."}},"soon":{"pt":"Em breve"},"copyEmail":{"pt":["Copiar","Copiado"]},"eta":{"pt":"Previsto nas lojas até {date}"},"nameVariants":["Alert Link Guard","alertlinkguard","alert link guard","Alertlinkguard","AlertLink Guard","Alert LinkGuard","Alert Link","Link Guard","Alert Guard","AlertLinkGard","Alert Link Gard","AlertLinkGaurd","Alert Link Gaurd","AlertLinkGuard app","Alert Link Guard scam scanner","Алерт Линк Гард","АлертЛинкГард","алерт линк гард","Алерт Линк Гуард","Алерт Линк","Линк Гард","Алерт Лінк Гард","АлертЛінкГард","алерт лінк гард","Алерт Лінк","Лінк Гард","Алърт Линк Гард","Алерт Линк Гард","алерт линк гард","Линк Гард","أليرت لينك جارد","اليرت لينك غارد","لينك جارد","الرت لینک گارد","الرت‌لینک‌گارد","لینک گارد","अलर्ट लिंक गार्ड","अलर्टलिंकगार्ड","लिंक गार्ड","アラートリンクガード","アラート リンク ガード","リンクガード","얼러트링크가드","얼럿 링크 가드","알럿링크가드","링크가드","อเลิร์ทลิงก์การ์ด","อเลิร์ท ลิงก์ การ์ด","ลิงก์การ์ด","Alert Link Guard 链接卫士","警报链接卫士","链接卫士"]}</script>
-  <script src="../site.js?v=62e2d83e"></script>
+  <script type="application/json" id="landingPageData">{"lang":"pt","copy":{"pt":{"title":"AlertLinkGuard","subtitle":"Verifique antes de abrir. Identifique caracteres suspeitos e avalie riscos online dos links.","keywords":"AlertLinkGuard, Detecção de caracteres semelhantes e ocultos, Verificações online de riscos de links, sites e domínios, Compare textos e documentos; edite texto e código, Alert Link Guard, alertlinkguard, alert link guard, Alertlinkguard, AlertLink Guard, Alert LinkGuard, Alert Link, Link Guard, Alert Guard, AlertLinkGard, Alert Link Gard, AlertLinkGaurd, Alert Link Gaurd, AlertLinkGuard app, Alert Link Guard scam scanner","appStore":"Baixar na App Store","googlePlay":"Obter no Google Play","appGallery":"Explorar na AppGallery","storeHint":"Consulte a disponibilidade e os preços na sua loja de aplicativos.","whyTitle":"Tome decisões mais informadas","f1":"Detecção de caracteres semelhantes e ocultos","f2":"Verificações online de riscos de links, sites e domínios","f3":"Um resultado claro para cada endereço","f4":"Cada endereço verificado por completo consome uma unidade","f5":"Compare textos e documentos; edite texto e código","f6":"Temas claros, escuros e coloridos","studioTitle":"Apoie o desenvolvimento","studioText":"Envie comentários ou apoie o projeto.","moreApps":"Ver todos os apps","donate":"Apoiar / Doar","donateBlockTitle":"Apoie o AlertLinkGuard","donateBlockText":"Seu apoio mantém o AlertLinkGuard online, melhora as verificações de ameaças e acelera as atualizações de proteção.","donateCrypto":"₿ Cripto","donateCryptoAria":"Doar com cripto via NOWPayments","donateCard":"💳 Cartão","donateCryptoModalTitle":"Apoiar com cripto","donateCryptoModalClose":"Fechar opções de cripto","donateCryptoDonateLead":"Doar via","donateCryptoDonate":"NOWPayments","donateCryptoSignup":"Criar carteira","donateCardSoon":"💳 Cartão — em breve","galleryTitle":"Veja o AlertLinkGuard em ação","gallerySubtitle":"Exemplos de resultados, alertas, planos e menus.","shotDark":"Exemplo de resultado no tema escuro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotLight":"Resultado e contadores no tema claro — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotRoyal":"Ecrã de verificação no tema dourado — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotRobot":"Aviso sobre uma ligação perigosa — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotObsidian":"Menu: plano, idioma, histórico e definições — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotEmerald":"Ligação sinalizada e detalhes da análise — esta tela mostra como o AlertLinkGuard ajuda a tomar uma decisão mais segura antes de abrir um link.","shotHint":"Prévia do aplicativo; as telas podem variar conforme a versão.","langLabel":"Idioma","langAria":"Escolher idioma","pageTagline":"Verifique antes de clicar","pricingTitle":"Escolha seu plano","pricingSubtitle":"Cada endereço verificado por completo consome uma unidade","pricingFreeBadge":"Análise local de caracteres","pricingFreePlan":"Free","pricingFreePrice":"$0","pricingFreeSubprice":"Até 2 verificações completas por 24 horas, conforme disponibilidade","pricingFreeDesc":"Análise local de caracteres e verificações de teste limitadas","pricingFreeFeature1":"Até 2 verificações completas por 24 horas, conforme disponibilidade","pricingFreeFeature2":"Análise local de caracteres","pricingFreeFeature3":"A análise local de caracteres não usa a quota na nuvem","pricingProBadge":"Verificações diárias","pricingProPlan":"PRO","pricingProPrice":"$9.99 / $107.99","pricingProSubprice":"Assinatura mensal ou anual","pricingProDesc":"Verificações online de riscos de links, sites e domínios","pricingProFeature1":"Até 5 verificações completas a cada 24 horas","pricingProFeature2":"Leitor QR","pricingProFeature3":"Análise de arquivos; URLs extraídas usam a quota","pricingPlusBadge":"Mais verificações","pricingPlusPlan":"PRO+","pricingPlusPrice":"$19.99 / $214.99","pricingPlusSubprice":"Assinatura mensal ou anual","pricingPlusDesc":"Um resultado claro para cada endereço","pricingPlusFeature1":"Até 15 verificações completas a cada 24 horas","pricingPlusFeature2":"Leitor QR","pricingPlusFeature3":"Compare textos e documentos; edite texto e código","pricingMaxBadge":"Maior cota","pricingMaxPlan":"PRO MAX","pricingMaxPrice":"$39.99 / $429.99","pricingMaxSubprice":"Assinatura mensal ou anual","pricingMaxDesc":"Uma cota diária maior com pacotes extras de verificações","pricingMaxFeature1":"Até 30 verificações completas a cada 24 horas","pricingMaxFeature2":"Leitor QR","pricingMaxFeature3":"Todas as funções PRO+","pricingNote":"Os preços e a disponibilidade variam por loja. Endereços extraídos de arquivos também consomem unidades.","factsTitle":"Entenda suas verificações","factsSubtitle":"Um resultado claro para cada endereço","factValue1":"3 segundos","factLabel1":"A verificação automática começa 3 segundos após a última edição; uma verificação completa pode demorar mais","factValue2":"28","factLabel2":"Idiomas da interface","factValue3":"Online + offline","factLabel3":"Análise local de caracteres; verificações de riscos online exigem internet","factValue4":"3","factLabel4":"Perigoso, seguro no momento da verificação ou indeterminado","faqTitle":"Perguntas e respostas","faqQ1":"O que é verificado?","faqA1":"Verifique antes de abrir. Identifique caracteres suspeitos e avalie riscos online dos links.","faqQ2":"Posso usar sem internet?","faqA2":"A análise de caracteres funciona offline. Verificações online completas exigem internet e uma unidade disponível.","faqQ3":"O que acontece quando minhas verificações acabam?","faqA3":"A análise de caracteres continua disponível. Endereços sem verificação completa são claramente marcados.","faqQ4":"Um resultado seguro garante segurança?","faqA4":"Não. Os resultados refletem as evidências disponíveis no momento da verificação. Indeterminado não significa seguro.","footer":"© 2026 AlertLinkGuard · AlertLinkGuard","footerRights":"Todos os direitos reservados. É proibido copiar textos, imagens e código sem autorização por escrito.","privacyPolicy":"Política de privacidade","contactUs":"Contate-nos","shotChipDark":"Seguro","shotChipLight":"Seguro","shotChipRoyal":"Plano","shotChipRobot":"Menu","shotChipObsidian":"Perigo","shotChipEmerald":"Análise","galleryHelp":"Arraste, use as setas ou toque numa captura. A rolagem automática volta após 10 segundos de inatividade.","galleryPrev":"Captura anterior","galleryNext":"Próxima captura","galleryClose":"Fechar captura","galleryOpen":"Abrir captura","pricingMaxTopup":"Pacotes opcionais de 10 verificações adicionais, com compras repetidas onde disponíveis. Preço na loja.","adv1":"Várias verificações independentes em sequência, não uma única opinião","adv2":"A IA é apenas uma das etapas, e a resposta dela é conferida","adv3":"Feito para uma tarefa: distinguir um endereço verdadeiro de um falso","adv4":"Uma resposta honesta: quando não tem certeza, diz isso em vez de adivinhar","adv5":"Ao verificar um link, os seus parâmetros e o utilizador e a palavra-passe nele incluídos não saem do seu telemóvel","appIcon":"Ícone do aplicativo AlertLinkGuard","pricingFreeFeature4":"Leitor QR","galleryZoomIn":"Ampliar","galleryZoomOut":"Reduzir","galleryZoomReset":"Ajustar à tela","galleryCounter":"Captura {current} de {total}","galleryViewerHelp":"Deslize para ver as capturas. Amplie com dois dedos, toque duplo ou +. Arraste a imagem ampliada para movê-la.","galleryImageUnavailable":"Não foi possível carregar a imagem."}},"soon":{"pt":"Em breve"},"copyEmail":{"pt":["Copiar","Copiado"]},"eta":{"pt":"Previsto nas lojas até {date}"},"nameVariants":["Alert Link Guard","alertlinkguard","alert link guard","Alertlinkguard","AlertLink Guard","Alert LinkGuard","Alert Link","Link Guard","Alert Guard","AlertLinkGard","Alert Link Gard","AlertLinkGaurd","Alert Link Gaurd","AlertLinkGuard app","Alert Link Guard scam scanner","Алерт Линк Гард","АлертЛинкГард","алерт линк гард","Алерт Линк Гуард","Алерт Линк","Линк Гард","Алерт Лінк Гард","АлертЛінкГард","алерт лінк гард","Алерт Лінк","Лінк Гард","Алърт Линк Гард","Алерт Линк Гард","алерт линк гард","Линк Гард","أليرت لينك جارد","اليرت لينك غارد","لينك جارد","الرت لینک گارد","الرت‌لینک‌گارد","لینک گارد","अलर्ट लिंक गार्ड","अलर्टलिंकगार्ड","लिंक गार्ड","アラートリンクガード","アラート リンク ガード","リンクガード","얼러트링크가드","얼럿 링크 가드","알럿링크가드","링크가드","อเลิร์ทลิงก์การ์ด","อเลิร์ท ลิงก์ การ์ด","ลิงก์การ์ด","Alert Link Guard 链接卫士","警报链接卫士","链接卫士"]}</script>
+  <script src="../site.js?v=488a9e6e"></script>
 
 
 </body></html>

@@ -204,7 +204,7 @@
     },
     {
       "@type": "DonateAction",
-      "name": "通过 Nova Payments 加密货币捐赠",
+      "name": "通过 NOWPayments 加密货币捐赠",
       "target": "https://nowpayments.io/donation/glyphguard"
     },
     {
@@ -214,7 +214,6 @@
     }
   ]
 }</script>
-  <script async="" src="https://js.stripe.com/v3/buy-button.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
@@ -276,7 +275,7 @@
       background:
         linear-gradient(160deg, rgba(7, 14, 36, 0.7), rgba(5, 10, 26, 0.78)),
         radial-gradient(65vw 65vw at 50% 35%, rgba(38, 205, 255, 0.2) 0%, rgba(38, 205, 255, 0) 72%),
-        url("../fon_1024x1024.png") center / cover no-repeat;
+        url("../fon_1024x1024.webp") center / cover no-repeat;
       /* The element itself is fixed.  A normal background layer avoids the
          jumpy background-attachment implementation on mobile Safari. */
       background-attachment: scroll;
@@ -771,10 +770,6 @@
       height: 100%;
     }
 
-    .stripe-buy-wrap stripe-buy-button {
-      display: none;
-    }
-
     .stripe-button {
       border-color: rgba(103, 114, 229, 0.58);
       background: linear-gradient(135deg, rgba(103, 114, 229, 0.28), rgba(247, 198, 78, 0.1));
@@ -1160,7 +1155,7 @@
       content: "";
       position: absolute;
       inset: 26%;
-      background: url("../icon-512.png") center / contain no-repeat;
+      background: url("../icon-512.webp") center / contain no-repeat;
       opacity: 0.72;
       filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.35));
       pointer-events: none;
@@ -1538,7 +1533,7 @@
         </label>
       </div>
 
-      <img class="logo" id="logoImage" src="../icon-512.png" data-i18n-alt="appIcon" alt="AlertLinkGuard 应用图标" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='../icon.png'; return; } this.onerror=null;">
+      <img class="logo" id="logoImage" src="../icon-512.webp" data-i18n-alt="appIcon" alt="AlertLinkGuard 应用图标" onerror="if (this.dataset.fallback !== '1') { this.dataset.fallback = '1'; this.src='../icon.png'; return; } this.onerror=null;">
       <h1 data-i18n="title">AlertLinkGuard</h1>
       <p class="subtitle" data-i18n="subtitle">打开前先检查。识别可疑字符并评估链接的在线风险。</p>
 
@@ -1680,7 +1675,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="0" data-i18n-aria="galleryOpen" aria-label="打开截图">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/dark-theme-4k.png" alt="深色主题下的结果示例 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/dark-theme-4k.webp" alt="深色主题下的结果示例 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotDark">深色主题下的结果示例 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。</p>
@@ -1690,7 +1685,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="1" data-i18n-aria="galleryOpen" aria-label="打开截图">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/light-theme-4k.png" alt="浅色主题下的结果和统计 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/light-theme-4k.webp" alt="浅色主题下的结果和统计 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotLight">浅色主题下的结果和统计 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。</p>
@@ -1700,7 +1695,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="2" data-i18n-aria="galleryOpen" aria-label="打开截图">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/royal-gold-4k.png" alt="金色主题下的检查界面 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/royal-gold-4k.webp" alt="金色主题下的检查界面 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotRoyal">金色主题下的检查界面 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。</p>
@@ -1710,7 +1705,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="3" data-i18n-aria="galleryOpen" aria-label="打开截图">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/robot-buddy-4k.png" alt="危险链接警告 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/robot-buddy-4k.webp" alt="危险链接警告 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotRobot">危险链接警告 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。</p>
@@ -1720,7 +1715,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="4" data-i18n-aria="galleryOpen" aria-label="打开截图">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/obsidian-titan-4k.png" alt="菜单：套餐、语言、历史和设置 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/obsidian-titan-4k.webp" alt="菜单：套餐、语言、历史和设置 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotObsidian">菜单：套餐、语言、历史和设置 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。</p>
@@ -1730,7 +1725,7 @@
         <article class="shot-card">
           <button class="shot-link" type="button" data-gallery-index="5" data-i18n-aria="galleryOpen" aria-label="打开截图">
             <div class="shot-visual">
-              <img class="shot-image" src="../gallery/emerald-vault-4k.png" alt="标记的链接及分析详情 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
+              <img class="shot-image" src="../gallery/emerald-vault-4k.webp" alt="标记的链接及分析详情 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。" loading="lazy" decoding="async">
             </div>
           </button>
           <p class="shot-title" data-i18n="shotEmerald">标记的链接及分析详情 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。</p>
@@ -1791,11 +1786,9 @@
           <p class="support-donate-text" data-i18n="donateBlockText">您的支持可帮助 AlertLinkGuard 保持在线、改进威胁检测并更快发布安全更新。</p>
           <div class="donate-actions">
             <div class="stripe-buy-wrap" aria-label="Stripe">
-              <stripe-buy-button buy-button-id="buy_btn_1TY4XGLp0phqItOrBHA91ehK" publishable-key="pk_live_51H90BELp0phqItOr4WwDLvE5ZRhaBzQX1e8iTTKtSxMZ5tUnAIFSHs5R2doHLfqAPXTSgow2U3DMNRj6a4pY8wg600e2oNoCxZ">
-              </stripe-buy-button>
               <a class="donate-button stripe-button soon" id="donateCardLink" rel="noopener noreferrer" data-i18n="donateCard" aria-disabled="true" data-soon="即将推出">💳 银行卡</a>
             </div>
-            <button class="donate-button donate-button-with-logo soon" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="即将推出" aria-label="通过 Nova Payments 加密货币捐赠">
+            <button class="donate-button donate-button-with-logo soon" id="donateCryptoLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="即将推出" aria-label="通过 NOWPayments 加密货币捐赠">
               <span data-i18n="donateCryptoDonateLead">通过以下方式捐赠</span>
               <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
             </button>
@@ -1869,7 +1862,7 @@
         <h3 class="support-donate-title" data-i18n="donateBlockTitle">支持 AlertLinkGuard</h3>
         <div class="donate-actions">
           <a class="donate-button stripe-button soon" id="donateCardFooterLink" rel="noopener noreferrer" data-i18n="donateCard" aria-disabled="true" data-soon="即将推出">💳 银行卡</a>
-          <button class="donate-button donate-button-with-logo soon" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="即将推出" aria-label="通过 Nova Payments 加密货币捐赠">
+          <button class="donate-button donate-button-with-logo soon" id="donateCryptoFooterLink" type="button" data-i18n-aria="donateCryptoAria" disabled="" aria-disabled="true" data-soon="即将推出" aria-label="通过 NOWPayments 加密货币捐赠">
             <span data-i18n="donateCryptoDonateLead">通过以下方式捐赠</span>
             <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
           </button>
@@ -1883,7 +1876,7 @@
       <button class="modal-close" id="donateModalClose" type="button" aria-label="关闭加密支持选项">×</button>
       <h3 id="donateModalTitle">用加密货币支持</h3>
       <div class="modal-actions">
-        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria" style="display: none;" aria-label="通过 Nova Payments 加密货币捐赠">
+        <a class="donate-button donate-button-with-logo" id="donateCryptoDonateModalLink" target="_blank" rel="noopener noreferrer" data-i18n-aria="donateCryptoAria" style="display: none;" aria-label="通过 NOWPayments 加密货币捐赠">
           <span data-i18n="donateCryptoDonateLead">通过以下方式捐赠</span>
           <img src="https://nowpayments.io/images/embeds/donation-button-white.svg" alt="" loading="lazy" decoding="async">
         </a>
@@ -1893,8 +1886,8 @@
   </div>
 
   <script src="../gallery.js?v=20261003-circular"></script>
-  <script type="application/json" id="landingPageData">{"lang":"zh","copy":{"zh":{"title":"AlertLinkGuard","subtitle":"打开前先检查。识别可疑字符并评估链接的在线风险。","keywords":"AlertLinkGuard, 识别相似字符和隐藏字符, 在线检查链接、网站和域名风险, 比较文本和文档；编辑文本和代码, Alert Link Guard, alertlinkguard, alert link guard, Alertlinkguard, AlertLink Guard, Alert LinkGuard, Alert Link, Link Guard, Alert Guard, AlertLinkGard, Alert Link Gard, AlertLinkGaurd, Alert Link Gaurd, AlertLinkGuard app, Alert Link Guard scam scanner, Alert Link Guard 链接卫士, 警报链接卫士, 链接卫士","appStore":"在 App Store 下载","googlePlay":"在 Google Play 获取","appGallery":"在 AppGallery 查看","storeHint":"请在应用商店确认可用性和价格。","whyTitle":"做出更明智的决定","f1":"识别相似字符和隐藏字符","f2":"在线检查链接、网站和域名风险","f3":"每个地址都有明确结果","f4":"每个完整检查的地址消耗一次检查额度","f5":"比较文本和文档；编辑文本和代码","f6":"浅色、深色和彩色主题","studioTitle":"支持开发","studioText":"发送反馈或支持项目。","moreApps":"查看全部应用","donate":"支持 / 捐赠","donateBlockTitle":"支持 AlertLinkGuard","donateBlockText":"您的支持可帮助 AlertLinkGuard 保持在线、改进威胁检测并更快发布安全更新。","donateCrypto":"₿ 加密货币","donateCryptoAria":"通过 Nova Payments 加密货币捐赠","donateCard":"💳 银行卡","donateCryptoModalTitle":"用加密货币支持","donateCryptoModalClose":"关闭加密支持选项","donateCryptoDonateLead":"通过以下方式捐赠","donateCryptoDonate":"Nova payments","donateCryptoSignup":"创建钱包","donateCardSoon":"💳 银行卡 — 即将推出","galleryTitle":"查看 AlertLinkGuard 的实际效果","gallerySubtitle":"结果、警告、方案和菜单示例。","shotDark":"深色主题下的结果示例 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotLight":"浅色主题下的结果和统计 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotRoyal":"金色主题下的检查界面 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotRobot":"危险链接警告 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotObsidian":"菜单：套餐、语言、历史和设置 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotEmerald":"标记的链接及分析详情 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotHint":"应用界面示例；不同版本可能有所差异。","langLabel":"语言","langAria":"选择语言","pageTagline":"点击前先检查","pricingTitle":"选择方案","pricingSubtitle":"每个完整检查的地址消耗一次检查额度","pricingFreeBadge":"本地字符分析","pricingFreePlan":"Free","pricingFreePrice":"$0","pricingFreeSubprice":"在服务可用时，每 24 小时最多 2 次完整检查","pricingFreeDesc":"本地字符分析及有限的试用检查","pricingFreeFeature1":"在服务可用时，每 24 小时最多 2 次完整检查","pricingFreeFeature2":"本地字符分析","pricingFreeFeature3":"本地字符检查不消耗云端额度","pricingProBadge":"日常检查","pricingProPlan":"PRO","pricingProPrice":"$9.99 / $107.99","pricingProSubprice":"按月或按年订阅","pricingProDesc":"在线检查链接、网站和域名风险","pricingProFeature1":"每 24 小时最多 5 次完整检查","pricingProFeature2":"二维码扫描器","pricingProFeature3":"分析文件；提取的 URL 使用检查额度","pricingPlusBadge":"更多检查","pricingPlusPlan":"PRO+","pricingPlusPrice":"$19.99 / $214.99","pricingPlusSubprice":"按月或按年订阅","pricingPlusDesc":"每个地址都有明确结果","pricingPlusFeature1":"每 24 小时最多 15 次完整检查","pricingPlusFeature2":"二维码扫描器","pricingPlusFeature3":"比较文本和文档；编辑文本和代码","pricingMaxBadge":"最大额度","pricingMaxPlan":"PRO MAX","pricingMaxPrice":"$39.99 / $429.99","pricingMaxSubprice":"按月或按年订阅","pricingMaxDesc":"更大的每日额度及可选额外检查包","pricingMaxFeature1":"每 24 小时最多 30 次完整检查","pricingMaxFeature2":"二维码扫描器","pricingMaxFeature3":"包含 PRO+ 的全部功能","pricingNote":"价格和可用性因商店而异。从文件提取的地址也会消耗检查额度。","factsTitle":"了解检查结果","factsSubtitle":"每个地址都有明确结果","factValue1":"3 秒","factLabel1":"最后一次编辑后 3 秒启动自动检查；完整检查可能需要更长时间","factValue2":"28","factLabel2":"界面语言","factValue3":"在线 + 离线","factLabel3":"字符分析在本地进行；在线风险检查需要网络","factValue4":"3","factLabel4":"危险、检查时安全或无法确定","faqTitle":"常见问题","faqQ1":"检查什么内容？","faqA1":"打开前先检查。识别可疑字符并评估链接的在线风险。","faqQ2":"可以离线使用吗？","faqA2":"字符分析可离线使用。完整在线检查需要网络和可用检查额度。","faqQ3":"检查额度用完后怎么办？","faqA3":"字符分析仍可使用。未完成完整检查的地址会明确标记。","faqQ4":"安全结果能保证安全吗？","faqA4":"不能。结果反映检查时可获得的证据。无法确定不代表安全。","footer":"© 2026 AlertLinkGuard · AlertLinkGuard","footerRights":"版权所有。未经书面许可，不得复制文字、图片和代码。","privacyPolicy":"隐私政策","contactUs":"联系我们","shotChipDark":"安全","shotChipLight":"安全","shotChipRoyal":"套餐","shotChipRobot":"菜单","shotChipObsidian":"危险","shotChipEmerald":"分析","galleryHelp":"拖动、使用箭头或点击截图。无操作 10 秒后将恢复自动滚动。","galleryPrev":"上一张截图","galleryNext":"下一张截图","galleryClose":"关闭截图","galleryOpen":"打开截图","pricingMaxTopup":"可选购每包 10 次额外检查，支持时可重复购买。价格以商店为准。","adv1":"连续多项独立检查，而不是单一意见","adv2":"AI 只是其中一个环节，其结论会被交叉核对","adv3":"只为一件事而生：分辨真实地址与伪造地址","adv4":"诚实的回答：无法确定时会直接说明，而不是猜测","adv5":"检查链接时，链接中的参数、用户名和密码不会离开您的手机","appIcon":"AlertLinkGuard 应用图标","pricingFreeFeature4":"二维码扫描器","galleryZoomIn":"放大","galleryZoomOut":"缩小","galleryZoomReset":"适应屏幕","galleryCounter":"第 {current} 张，共 {total} 张","galleryViewerHelp":"滑动浏览截图。双指缩放、双击或使用 + 放大。拖动放大的图片可查看细节。","galleryImageUnavailable":"无法加载图片。"}},"soon":{"zh":"即将推出"},"copyEmail":{"zh":["复制","已复制"]},"eta":{"zh":"预计 {date} 前上架各应用商店"},"nameVariants":["Alert Link Guard","alertlinkguard","alert link guard","Alertlinkguard","AlertLink Guard","Alert LinkGuard","Alert Link","Link Guard","Alert Guard","AlertLinkGard","Alert Link Gard","AlertLinkGaurd","Alert Link Gaurd","AlertLinkGuard app","Alert Link Guard scam scanner","Алерт Линк Гард","АлертЛинкГард","алерт линк гард","Алерт Линк Гуард","Алерт Линк","Линк Гард","Алерт Лінк Гард","АлертЛінкГард","алерт лінк гард","Алерт Лінк","Лінк Гард","Алърт Линк Гард","Алерт Линк Гард","алерт линк гард","Линк Гард","أليرت لينك جارد","اليرت لينك غارد","لينك جارد","الرت لینک گارد","الرت‌لینک‌گارد","لینک گارد","अलर्ट लिंक गार्ड","अलर्टलिंकगार्ड","लिंक गार्ड","アラートリンクガード","アラート リンク ガード","リンクガード","얼러트링크가드","얼럿 링크 가드","알럿링크가드","링크가드","อเลิร์ทลิงก์การ์ด","อเลิร์ท ลิงก์ การ์ด","ลิงก์การ์ด","Alert Link Guard 链接卫士","警报链接卫士","链接卫士"]}</script>
-  <script src="../site.js?v=62e2d83e"></script>
+  <script type="application/json" id="landingPageData">{"lang":"zh","copy":{"zh":{"title":"AlertLinkGuard","subtitle":"打开前先检查。识别可疑字符并评估链接的在线风险。","keywords":"AlertLinkGuard, 识别相似字符和隐藏字符, 在线检查链接、网站和域名风险, 比较文本和文档；编辑文本和代码, Alert Link Guard, alertlinkguard, alert link guard, Alertlinkguard, AlertLink Guard, Alert LinkGuard, Alert Link, Link Guard, Alert Guard, AlertLinkGard, Alert Link Gard, AlertLinkGaurd, Alert Link Gaurd, AlertLinkGuard app, Alert Link Guard scam scanner, Alert Link Guard 链接卫士, 警报链接卫士, 链接卫士","appStore":"在 App Store 下载","googlePlay":"在 Google Play 获取","appGallery":"在 AppGallery 查看","storeHint":"请在应用商店确认可用性和价格。","whyTitle":"做出更明智的决定","f1":"识别相似字符和隐藏字符","f2":"在线检查链接、网站和域名风险","f3":"每个地址都有明确结果","f4":"每个完整检查的地址消耗一次检查额度","f5":"比较文本和文档；编辑文本和代码","f6":"浅色、深色和彩色主题","studioTitle":"支持开发","studioText":"发送反馈或支持项目。","moreApps":"查看全部应用","donate":"支持 / 捐赠","donateBlockTitle":"支持 AlertLinkGuard","donateBlockText":"您的支持可帮助 AlertLinkGuard 保持在线、改进威胁检测并更快发布安全更新。","donateCrypto":"₿ 加密货币","donateCryptoAria":"通过 NOWPayments 加密货币捐赠","donateCard":"💳 银行卡","donateCryptoModalTitle":"用加密货币支持","donateCryptoModalClose":"关闭加密支持选项","donateCryptoDonateLead":"通过以下方式捐赠","donateCryptoDonate":"NOWPayments","donateCryptoSignup":"创建钱包","donateCardSoon":"💳 银行卡 — 即将推出","galleryTitle":"查看 AlertLinkGuard 的实际效果","gallerySubtitle":"结果、警告、方案和菜单示例。","shotDark":"深色主题下的结果示例 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotLight":"浅色主题下的结果和统计 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotRoyal":"金色主题下的检查界面 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotRobot":"危险链接警告 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotObsidian":"菜单：套餐、语言、历史和设置 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotEmerald":"标记的链接及分析详情 — 此界面展示 AlertLinkGuard 如何在打开链接前帮助你做出更安全的决定。","shotHint":"应用界面示例；不同版本可能有所差异。","langLabel":"语言","langAria":"选择语言","pageTagline":"点击前先检查","pricingTitle":"选择方案","pricingSubtitle":"每个完整检查的地址消耗一次检查额度","pricingFreeBadge":"本地字符分析","pricingFreePlan":"Free","pricingFreePrice":"$0","pricingFreeSubprice":"在服务可用时，每 24 小时最多 2 次完整检查","pricingFreeDesc":"本地字符分析及有限的试用检查","pricingFreeFeature1":"在服务可用时，每 24 小时最多 2 次完整检查","pricingFreeFeature2":"本地字符分析","pricingFreeFeature3":"本地字符检查不消耗云端额度","pricingProBadge":"日常检查","pricingProPlan":"PRO","pricingProPrice":"$9.99 / $107.99","pricingProSubprice":"按月或按年订阅","pricingProDesc":"在线检查链接、网站和域名风险","pricingProFeature1":"每 24 小时最多 5 次完整检查","pricingProFeature2":"二维码扫描器","pricingProFeature3":"分析文件；提取的 URL 使用检查额度","pricingPlusBadge":"更多检查","pricingPlusPlan":"PRO+","pricingPlusPrice":"$19.99 / $214.99","pricingPlusSubprice":"按月或按年订阅","pricingPlusDesc":"每个地址都有明确结果","pricingPlusFeature1":"每 24 小时最多 15 次完整检查","pricingPlusFeature2":"二维码扫描器","pricingPlusFeature3":"比较文本和文档；编辑文本和代码","pricingMaxBadge":"最大额度","pricingMaxPlan":"PRO MAX","pricingMaxPrice":"$39.99 / $429.99","pricingMaxSubprice":"按月或按年订阅","pricingMaxDesc":"更大的每日额度及可选额外检查包","pricingMaxFeature1":"每 24 小时最多 30 次完整检查","pricingMaxFeature2":"二维码扫描器","pricingMaxFeature3":"包含 PRO+ 的全部功能","pricingNote":"价格和可用性因商店而异。从文件提取的地址也会消耗检查额度。","factsTitle":"了解检查结果","factsSubtitle":"每个地址都有明确结果","factValue1":"3 秒","factLabel1":"最后一次编辑后 3 秒启动自动检查；完整检查可能需要更长时间","factValue2":"28","factLabel2":"界面语言","factValue3":"在线 + 离线","factLabel3":"字符分析在本地进行；在线风险检查需要网络","factValue4":"3","factLabel4":"危险、检查时安全或无法确定","faqTitle":"常见问题","faqQ1":"检查什么内容？","faqA1":"打开前先检查。识别可疑字符并评估链接的在线风险。","faqQ2":"可以离线使用吗？","faqA2":"字符分析可离线使用。完整在线检查需要网络和可用检查额度。","faqQ3":"检查额度用完后怎么办？","faqA3":"字符分析仍可使用。未完成完整检查的地址会明确标记。","faqQ4":"安全结果能保证安全吗？","faqA4":"不能。结果反映检查时可获得的证据。无法确定不代表安全。","footer":"© 2026 AlertLinkGuard · AlertLinkGuard","footerRights":"版权所有。未经书面许可，不得复制文字、图片和代码。","privacyPolicy":"隐私政策","contactUs":"联系我们","shotChipDark":"安全","shotChipLight":"安全","shotChipRoyal":"套餐","shotChipRobot":"菜单","shotChipObsidian":"危险","shotChipEmerald":"分析","galleryHelp":"拖动、使用箭头或点击截图。无操作 10 秒后将恢复自动滚动。","galleryPrev":"上一张截图","galleryNext":"下一张截图","galleryClose":"关闭截图","galleryOpen":"打开截图","pricingMaxTopup":"可选购每包 10 次额外检查，支持时可重复购买。价格以商店为准。","adv1":"连续多项独立检查，而不是单一意见","adv2":"AI 只是其中一个环节，其结论会被交叉核对","adv3":"只为一件事而生：分辨真实地址与伪造地址","adv4":"诚实的回答：无法确定时会直接说明，而不是猜测","adv5":"检查链接时，链接中的参数、用户名和密码不会离开您的手机","appIcon":"AlertLinkGuard 应用图标","pricingFreeFeature4":"二维码扫描器","galleryZoomIn":"放大","galleryZoomOut":"缩小","galleryZoomReset":"适应屏幕","galleryCounter":"第 {current} 张，共 {total} 张","galleryViewerHelp":"滑动浏览截图。双指缩放、双击或使用 + 放大。拖动放大的图片可查看细节。","galleryImageUnavailable":"无法加载图片。"}},"soon":{"zh":"即将推出"},"copyEmail":{"zh":["复制","已复制"]},"eta":{"zh":"预计 {date} 前上架各应用商店"},"nameVariants":["Alert Link Guard","alertlinkguard","alert link guard","Alertlinkguard","AlertLink Guard","Alert LinkGuard","Alert Link","Link Guard","Alert Guard","AlertLinkGard","Alert Link Gard","AlertLinkGaurd","Alert Link Gaurd","AlertLinkGuard app","Alert Link Guard scam scanner","Алерт Линк Гард","АлертЛинкГард","алерт линк гард","Алерт Линк Гуард","Алерт Линк","Линк Гард","Алерт Лінк Гард","АлертЛінкГард","алерт лінк гард","Алерт Лінк","Лінк Гард","Алърт Линк Гард","Алерт Линк Гард","алерт линк гард","Линк Гард","أليرت لينك جارد","اليرت لينك غارد","لينك جارد","الرت لینک گارد","الرت‌لینک‌گارد","لینک گارد","अलर्ट लिंक गार्ड","अलर्टलिंकगार्ड","लिंक गार्ड","アラートリンクガード","アラート リンク ガード","リンクガード","얼러트링크가드","얼럿 링크 가드","알럿링크가드","링크가드","อเลิร์ทลิงก์การ์ด","อเลิร์ท ลิงก์ การ์ด","ลิงก์การ์ด","Alert Link Guard 链接卫士","警报链接卫士","链接卫士"]}</script>
+  <script src="../site.js?v=488a9e6e"></script>
 
 
 </body></html>
