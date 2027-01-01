@@ -8,7 +8,7 @@
 - /terms-of-use.html — terms of use (English); /<lang>/terms-of-use.html — the same terms in 27 other languages
 
 ## Key facts
-- AlertLinkGuard checks suspicious character substitution in URLs and text.
+- AlertLinkGuard finds look-alike and hidden characters in links, site addresses and text.
 - AlertLinkGuard includes QR scanning, file analysis, text comparison, document comparison, a text editor, and a code editor for reviewing risky content before opening it.
 - AlertLinkGuard supports dark mode and multiple color themes.
 - Core character analysis runs on-device.
