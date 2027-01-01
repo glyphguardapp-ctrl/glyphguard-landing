@@ -149,8 +149,10 @@ const STORE_LINKS = {
 
     const LANDING_ICON_LOCAL = SITE_ROOT + "icon-512.webp";
     const LANDING_ICON_ABS = new URL(SITE_ROOT + "site-icon-512.png?v=6", window.location.href).toString();
-    // Browser tab and search-result icon: the shield on the start-screen colour.
-    const SITE_ICON_LOCAL = SITE_ROOT + "site-icon-192.png?v=6";
+    // Browser tab and search results: the logo without a background. The start
+    // screen of an iPhone paints a transparent picture black, so it gets the
+    // logo on dark blue, like the picture of a shared link.
+    const TAB_ICON = new URL(SITE_ROOT + "site-icon-192.png?v=7", window.location.href).toString();
 
 
     function normalizeLang(raw) {
@@ -195,18 +197,21 @@ const STORE_LINKS = {
       setHref("donateCardFooterLink", STORE_LINKS.donate);
       setHref("donateCryptoDonateModalLink", STORE_LINKS.donateCrypto);
       setHref("donateCryptoSignupModalLink", STORE_LINKS.donateCryptoSignup);
-      applyPrivacyPolicyLink();
+      applyLegalLinks();
       applyStoresComingSoon();
     }
 
-    function applyPrivacyPolicyLink() {
-      // Generated pages: the policy in the same language sits next to the page.
-      if (PAGE_LANG) { setHref("privacyPolicyLink", "./privacy-policy.html"); return; }
-      // Keep local preview local, and carry the selected language to the
-      // policy. A delayed service-link refresh must not discard this choice.
-      const policy = new URL("./privacy-policy.html", window.location.href);
-      policy.searchParams.set("lang", normalizeLang(document.documentElement.lang));
-      setHref("privacyPolicyLink", policy.toString());
+    function applyLegalLinks() {
+      const pages = { privacyPolicyLink: "./privacy-policy.html", termsOfUseLink: "./terms-of-use.html" };
+      Object.entries(pages).forEach(([id, page]) => {
+        // Generated pages: the page in the same language sits next to this one.
+        if (PAGE_LANG) { setHref(id, page); return; }
+        // Keep local preview local, and carry the selected language to the
+        // page. A delayed service-link refresh must not discard this choice.
+        const address = new URL(page, window.location.href);
+        address.searchParams.set("lang", normalizeLang(document.documentElement.lang));
+        setHref(id, address.toString());
+      });
     }
 
     function updateDonateModalCopy(lang) {
@@ -282,13 +287,11 @@ const STORE_LINKS = {
     }
 
     function applyLandingIconTargets() {
-      const iconTargets = ["faviconPng", "shortcutFavicon", "appleTouchIcon"];
-      const useLocalIcon = window.location.protocol === "file:";
-      const iconHref = useLocalIcon ? SITE_ICON_LOCAL : LANDING_ICON_ABS;
+      const icons = { faviconPng: TAB_ICON, shortcutFavicon: TAB_ICON, appleTouchIcon: LANDING_ICON_ABS };
 
-      iconTargets.forEach((id) => {
+      Object.entries(icons).forEach(([id, href]) => {
         const node = document.getElementById(id);
-        if (node) node.setAttribute("href", iconHref);
+        if (node) node.setAttribute("href", href);
       });
 
       const logoImage = document.getElementById("logoImage");
@@ -357,7 +360,7 @@ const STORE_LINKS = {
       const next = new URL(window.location.href);
       next.searchParams.set("lang", selectedLang);
       if (!PAGE_LANG) window.history.replaceState({}, "", next.toString());
-      applyPrivacyPolicyLink();
+      applyLegalLinks();
       window.__alertLinkGuardGallery?.refreshCopy();
     }
 

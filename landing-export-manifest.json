@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "complete": true,
-  "generatedAt": "2026-12-27T23:26:11.707Z",
+  "generatedAt": "2027-01-01T17:04:42.841Z",
   "requiredEntries": [
     {
       "source": "landing/site/index.html",
@@ -228,6 +228,118 @@
       "destination": "ms/privacy-policy.html"
     },
     {
+      "source": "landing/site/terms-of-use.html",
+      "destination": "terms-of-use.html"
+    },
+    {
+      "source": "landing/site/ru/terms-of-use.html",
+      "destination": "ru/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/uk/terms-of-use.html",
+      "destination": "uk/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/bg/terms-of-use.html",
+      "destination": "bg/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/zh/terms-of-use.html",
+      "destination": "zh/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/es/terms-of-use.html",
+      "destination": "es/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/fr/terms-of-use.html",
+      "destination": "fr/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/ar/terms-of-use.html",
+      "destination": "ar/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/pt/terms-of-use.html",
+      "destination": "pt/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/de/terms-of-use.html",
+      "destination": "de/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/hi/terms-of-use.html",
+      "destination": "hi/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/ko/terms-of-use.html",
+      "destination": "ko/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/ja/terms-of-use.html",
+      "destination": "ja/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/it/terms-of-use.html",
+      "destination": "it/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/tr/terms-of-use.html",
+      "destination": "tr/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/id/terms-of-use.html",
+      "destination": "id/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/vi/terms-of-use.html",
+      "destination": "vi/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/th/terms-of-use.html",
+      "destination": "th/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/pl/terms-of-use.html",
+      "destination": "pl/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/nl/terms-of-use.html",
+      "destination": "nl/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/sv/terms-of-use.html",
+      "destination": "sv/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/no/terms-of-use.html",
+      "destination": "no/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/da/terms-of-use.html",
+      "destination": "da/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/cs/terms-of-use.html",
+      "destination": "cs/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/ro/terms-of-use.html",
+      "destination": "ro/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/hu/terms-of-use.html",
+      "destination": "hu/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/fa/terms-of-use.html",
+      "destination": "fa/terms-of-use.html"
+    },
+    {
+      "source": "landing/site/ms/terms-of-use.html",
+      "destination": "ms/terms-of-use.html"
+    },
+    {
       "source": "landing/site/site.js",
       "destination": "site.js"
     },
@@ -370,170 +482,170 @@
     {
       "source": "landing/site/index.html",
       "destination": "index.html",
-      "bytes": 83007,
-      "sha256": "293295c8f7667afbc1c3fefb47fa4f41cd0400ec9d1b8a9874ff76cf4ef9cddd"
+      "bytes": 83242,
+      "sha256": "45994d7a59bba2e7e21fc65e2bc4a3d55e3746d5b14d3f55d1005275d8171a17"
     },
     {
       "source": "landing/site/ru/index.html",
       "destination": "ru/index.html",
-      "bytes": 94038,
-      "sha256": "eee86d5efb27b3b365a026c151de4c1820b050be3ddcff59ff5654d58a75bae8"
+      "bytes": 94242,
+      "sha256": "43a447c38033fa11703c28f1f612d8b0bc4b3908e0df425b601eef0815376c63"
     },
     {
       "source": "landing/site/uk/index.html",
       "destination": "uk/index.html",
-      "bytes": 94413,
-      "sha256": "8329b5d8bfea01c18ae18e273c6b3b8e3cebe70b51c3d9f67b5e272bdc45d05c"
+      "bytes": 94605,
+      "sha256": "6eb8526b961b7db6278aaba91fd8a57afb6a845cca1c4d7c324433088d38b61b"
     },
     {
       "source": "landing/site/bg/index.html",
       "destination": "bg/index.html",
-      "bytes": 94617,
-      "sha256": "e6f4b6298394802e73465e213ce858d943bee2eb8c68d52a326bc0417806a740"
+      "bytes": 94811,
+      "sha256": "d743210671b5ee526d9fa249be7872ed115aa2746db198b715c0bfdef0237c67"
     },
     {
       "source": "landing/site/zh/index.html",
       "destination": "zh/index.html",
-      "bytes": 81069,
-      "sha256": "820114420a07b57018513e971f301a0e72d0293ff6948f2cc479b82e356adbc9"
+      "bytes": 81215,
+      "sha256": "99dece3084a9a6a9f97e6a93f3aaf5b10ca50c3468024a50173efad19e3fb468"
     },
     {
       "source": "landing/site/es/index.html",
       "destination": "es/index.html",
-      "bytes": 83732,
-      "sha256": "b2b945ee43d6755275aeb058d544568e99be019ef8fe97ab2b0693d43ac26cb8"
+      "bytes": 83886,
+      "sha256": "c55843de316353e879890ae006cf4b53927534b1f624b4e4770d1e30c729c9ea"
     },
     {
       "source": "landing/site/fr/index.html",
       "destination": "fr/index.html",
-      "bytes": 84854,
-      "sha256": "669e6a3f99d9caf13f75e097605bf37f590597d1fa434383c0742b788fe4d61c"
+      "bytes": 85028,
+      "sha256": "c66fd4967748cbb96d1c35a5b3e9a2dbc7c7baf738a5af37c1bf33dd2efa8ece"
     },
     {
       "source": "landing/site/ar/index.html",
       "destination": "ar/index.html",
-      "bytes": 88742,
-      "sha256": "48f4b61a2cbfbdb5bf0a43a280802e9b781ce0b39128cd8c358861218be0ad45"
+      "bytes": 88918,
+      "sha256": "8310cd295bddeef84b09fd590883286699a0a2abf8f2e62bd899704f4fe88b64"
     },
     {
       "source": "landing/site/pt/index.html",
       "destination": "pt/index.html",
-      "bytes": 83383,
-      "sha256": "f70fc27c2427e855e75e0e3b646521f0021062214e1fcaf0d063efc410f80ec1"
+      "bytes": 83531,
+      "sha256": "133f1bd0cf0b5c3c748403a94610229cbe0cd88535140f71d6b96f2ca0f7bb4f"
     },
     {
       "source": "landing/site/de/index.html",
       "destination": "de/index.html",
-      "bytes": 83787,
-      "sha256": "48914d6bc4205bda8b3bf000c1614cd22a2d6e54afeb763557698c6b7c529856"
+      "bytes": 83947,
+      "sha256": "fb6b3cb6f291f10f2a48db8f9d7583ff55a7ecd711b67ad8bb61c8d00c84417e"
     },
     {
       "source": "landing/site/hi/index.html",
       "destination": "hi/index.html",
-      "bytes": 101576,
-      "sha256": "c87e42e165e0139c386f83e5e0f9c2be44d213acf55b3ed8a1ae27d4d3a4d9f2"
+      "bytes": 101780,
+      "sha256": "a279d974bb014eda9f9f2fb282b4bd4329934fea139a8610414411f1dc84f9c8"
     },
     {
       "source": "landing/site/ko/index.html",
       "destination": "ko/index.html",
-      "bytes": 84829,
-      "sha256": "200e463a85cdc682d622721d48699c8f7655ca212fa0b7f9c878a3c53cd31928"
+      "bytes": 84975,
+      "sha256": "d31aceb867248232d3c757cdf0a6dc19025a5a26185841dcb08bf7100be744e0"
     },
     {
       "source": "landing/site/ja/index.html",
       "destination": "ja/index.html",
-      "bytes": 86860,
-      "sha256": "e354eb7bf479281081ae2acd2c5b1362c532fe0cb1a345db39611c14f1a3696f"
+      "bytes": 87006,
+      "sha256": "95d0fc33ab796124cfdc184ed60a770765c1e892a9a1d0cd9da5879ec406e779"
     },
     {
       "source": "landing/site/it/index.html",
       "destination": "it/index.html",
-      "bytes": 83356,
-      "sha256": "921aa8baf768857436cf36443dce6a68bd98105a7096c121dab2249f780ad45d"
+      "bytes": 83508,
+      "sha256": "b142a719bc727cef55655588e5fae67a38959206773b1eda378522bc837d9115"
     },
     {
       "source": "landing/site/tr/index.html",
       "destination": "tr/index.html",
-      "bytes": 84262,
-      "sha256": "c06d0756fed8bac09779311d5293c8a39184b46e42e34a408c68627b02a71115"
+      "bytes": 84426,
+      "sha256": "1e8116a0956f60aea1d1ee38beae7b7686fed106aa307bbc069cd4ad25e27cd0"
     },
     {
       "source": "landing/site/id/index.html",
       "destination": "id/index.html",
-      "bytes": 83025,
-      "sha256": "23641a0ce2b357d3b39bd4a2f3a30264d9f83ebc0df5bbecacedea5c55774217"
+      "bytes": 83187,
+      "sha256": "c1b55c9152737f25627a82ec36d5aaffda20ee06c2ca28084506ba07c6d51a39"
     },
     {
       "source": "landing/site/vi/index.html",
       "destination": "vi/index.html",
-      "bytes": 86965,
-      "sha256": "123c5fb73c30a12a7955778d1a7e4e6d4d240862dc2b4f67cd376bae4d870d1d"
+      "bytes": 87141,
+      "sha256": "e5e08ad1bc219ba14967ce95f8b0a85f9f09a6e0c674cce7ea81148c2614cd26"
     },
     {
       "source": "landing/site/th/index.html",
       "destination": "th/index.html",
-      "bytes": 101788,
-      "sha256": "9c4255b64538720185ca4412b9990e99f4671d0ad5ea8c66f7875b6819cdd1f9"
+      "bytes": 102012,
+      "sha256": "6749d285b3fad86846360a89e33dcd1e8d1dd28f0761ba45e1cb0133b0cb6a0a"
     },
     {
       "source": "landing/site/pl/index.html",
       "destination": "pl/index.html",
-      "bytes": 82825,
-      "sha256": "9e8bcb6600b1457d73851423d68b70540658d79e99228691cc386d217f6aa132"
+      "bytes": 82987,
+      "sha256": "91fd9210b37688ba9e326199bc16dd9dcd8b3172326ad818890654923d1efcd7"
     },
     {
       "source": "landing/site/nl/index.html",
       "destination": "nl/index.html",
-      "bytes": 83156,
-      "sha256": "6e8078cae1cda35abaf5c4603bd013175d7f8b1b79dbdebf5102e84f92368167"
+      "bytes": 83316,
+      "sha256": "53dbaac2ce903390579578f09513683fb6f83d6ce7b7ee49d7a6ba9e2f5e2b2c"
     },
     {
       "source": "landing/site/sv/index.html",
       "destination": "sv/index.html",
-      "bytes": 82989,
-      "sha256": "b068c60ead1577f6b55b985e2f60c01a355ee96a2b0c1e5c5343033ccca8f37a"
+      "bytes": 83143,
+      "sha256": "fcd107de431e3ea0bbb787ad99eba3d9487db9d0b4442657e68ad091ba407495"
     },
     {
       "source": "landing/site/no/index.html",
       "destination": "no/index.html",
-      "bytes": 82408,
-      "sha256": "5de2f8778330b5d02d1b7b8a4497b9c9d223c84512835a47bf36d83b7f39befe"
+      "bytes": 82562,
+      "sha256": "f50f891cda3b7786333200b5ffc9751eef2566a3d2213d3f0e0625d5e616feb3"
     },
     {
       "source": "landing/site/da/index.html",
       "destination": "da/index.html",
-      "bytes": 82358,
-      "sha256": "47c2423ef314624788b6ac0e78ce4e8aca750f7ae35d406f84a03683d8bd4854"
+      "bytes": 82512,
+      "sha256": "8bdb219b474dab37af49309c8994f4805046aa46ec24e7f8a49ac388aa7dc081"
     },
     {
       "source": "landing/site/cs/index.html",
       "destination": "cs/index.html",
-      "bytes": 83016,
-      "sha256": "dfd2f543b33a0e92874b068423d86000e0a4dcdfe90d6f38ed357475af8137a5"
+      "bytes": 83176,
+      "sha256": "ed7b3433b67c8122786ab482b1076df1eafa4189b7b4c400f547ab75c527c223"
     },
     {
       "source": "landing/site/ro/index.html",
       "destination": "ro/index.html",
-      "bytes": 84367,
-      "sha256": "747770879d38c802fb405e843a555cb56ef7feb81adb7b2b33a704833b32292a"
+      "bytes": 84533,
+      "sha256": "9f2d89a1a4bcfca3d4ff2119894f3022b24a21fb2d8ee2a53308c45ce4c7c3f1"
     },
     {
       "source": "landing/site/hu/index.html",
       "destination": "hu/index.html",
-      "bytes": 85514,
-      "sha256": "4aa54953d41c7107179dc37ba29eec28e7aa0baf238f20a42b5afd6276c8fa4d"
+      "bytes": 85690,
+      "sha256": "13ada620a3ce2d45224d2fefed0ec00ff76b8787b151b031030aaf1b0f4a9002"
     },
     {
       "source": "landing/site/fa/index.html",
       "destination": "fa/index.html",
-      "bytes": 91127,
-      "sha256": "bcd78e88f45dceef236f4453e388581b470ade34d599056f4bedf218df4c5002"
+      "bytes": 91299,
+      "sha256": "dd364014dda95a3d0071d46af66f55a5d1921b375b05afea88003070c180295a"
     },
     {
       "source": "landing/site/ms/index.html",
       "destination": "ms/index.html",
-      "bytes": 83084,
-      "sha256": "28fb6a3a5f535874373d0bc5e4279434ef3947a98a28d12e47ff1fd42d6dc74c"
+      "bytes": 83238,
+      "sha256": "fd30e9c9afccc742f6c452dc63cc39e502b0f6334f2b2280f50fd020aecdbf06"
     },
     {
       "source": "landing/site/privacy-policy.html",
@@ -704,16 +816,184 @@
       "sha256": "0910382d9edeb0d481c96b1a41539fda761f2f1128b27f48418be9058b04398b"
     },
     {
+      "source": "landing/site/terms-of-use.html",
+      "destination": "terms-of-use.html",
+      "bytes": 26709,
+      "sha256": "778ffa7b1c1595bbdc736acd7d3f165c5c1669f3f96b6463df87d0ac99700ae1"
+    },
+    {
+      "source": "landing/site/ru/terms-of-use.html",
+      "destination": "ru/terms-of-use.html",
+      "bytes": 30809,
+      "sha256": "321ed8f9ef29760120990676bbbabd22527e5ceba03030c7f7e37af45f7d6c81"
+    },
+    {
+      "source": "landing/site/uk/terms-of-use.html",
+      "destination": "uk/terms-of-use.html",
+      "bytes": 30914,
+      "sha256": "c7da2f50f446afc0a5e202c1c6230349bfa4b2f57c0d95a35058f16d05681a49"
+    },
+    {
+      "source": "landing/site/bg/terms-of-use.html",
+      "destination": "bg/terms-of-use.html",
+      "bytes": 31298,
+      "sha256": "83e56956d4e7f6dc21f9e81408e051af950fa4fa2f0d5cfaebe40cabc5267191"
+    },
+    {
+      "source": "landing/site/zh/terms-of-use.html",
+      "destination": "zh/terms-of-use.html",
+      "bytes": 24867,
+      "sha256": "a35945a1a957ef0d817bfbc0d95aa517e3df90e1aa4aedbd18fed0a87e83c78e"
+    },
+    {
+      "source": "landing/site/es/terms-of-use.html",
+      "destination": "es/terms-of-use.html",
+      "bytes": 25947,
+      "sha256": "1b408a2b4997470ea18638d74c84d6f19a110b704144cf72ad87b42eb97522c2"
+    },
+    {
+      "source": "landing/site/fr/terms-of-use.html",
+      "destination": "fr/terms-of-use.html",
+      "bytes": 27068,
+      "sha256": "14e0b503b526679bc46b366e840c6278cf6cc46c32c8ac843b57b36ee309fd00"
+    },
+    {
+      "source": "landing/site/ar/terms-of-use.html",
+      "destination": "ar/terms-of-use.html",
+      "bytes": 28912,
+      "sha256": "c6701e33226154950a56fbedd37c8f839390e8071ba537255b22595cdc1479a5"
+    },
+    {
+      "source": "landing/site/pt/terms-of-use.html",
+      "destination": "pt/terms-of-use.html",
+      "bytes": 25885,
+      "sha256": "1feaef93d5c6556f41301afe6f8edbcb035a0a34b8c02c70e2a8271ef4d9863b"
+    },
+    {
+      "source": "landing/site/de/terms-of-use.html",
+      "destination": "de/terms-of-use.html",
+      "bytes": 26437,
+      "sha256": "5046455483f8eb796c6ad4a94de315e0651e189ef5bc8976a8fca792a846d692"
+    },
+    {
+      "source": "landing/site/hi/terms-of-use.html",
+      "destination": "hi/terms-of-use.html",
+      "bytes": 36008,
+      "sha256": "73e351095985080c886affb47bf6524810ae25e5f51363717eff40c3d0f7b9b8"
+    },
+    {
+      "source": "landing/site/ko/terms-of-use.html",
+      "destination": "ko/terms-of-use.html",
+      "bytes": 26853,
+      "sha256": "52677f13e3c2e226f5bd88137466899d5ff546f00be11a3944077a9f1079b794"
+    },
+    {
+      "source": "landing/site/ja/terms-of-use.html",
+      "destination": "ja/terms-of-use.html",
+      "bytes": 28405,
+      "sha256": "4c78b8879114a708ae5b36b46641c99ec5b188fc9f91de660b80680ef5060699"
+    },
+    {
+      "source": "landing/site/it/terms-of-use.html",
+      "destination": "it/terms-of-use.html",
+      "bytes": 25691,
+      "sha256": "e303c128347874656b0f6229980e41397fe0494a04e07278313a91167b680a26"
+    },
+    {
+      "source": "landing/site/tr/terms-of-use.html",
+      "destination": "tr/terms-of-use.html",
+      "bytes": 25991,
+      "sha256": "d25d5da6db03ecb634cdb402787ed5b334a37e8f1c9092115e6f8b207aac4c66"
+    },
+    {
+      "source": "landing/site/id/terms-of-use.html",
+      "destination": "id/terms-of-use.html",
+      "bytes": 26230,
+      "sha256": "6465cd7757ddf80aba8e3342ac7c07f63fbd6174629f73f41a7158499323ae69"
+    },
+    {
+      "source": "landing/site/vi/terms-of-use.html",
+      "destination": "vi/terms-of-use.html",
+      "bytes": 28492,
+      "sha256": "1cec370a207fc4811503e33c434a52b33db6d43d22d56b74f6bd1b3b54610d4d"
+    },
+    {
+      "source": "landing/site/th/terms-of-use.html",
+      "destination": "th/terms-of-use.html",
+      "bytes": 36291,
+      "sha256": "da1b61aac4da2264db7c0c6ecf04285c5f9200765197ed9900200b7a0cd5c075"
+    },
+    {
+      "source": "landing/site/pl/terms-of-use.html",
+      "destination": "pl/terms-of-use.html",
+      "bytes": 25849,
+      "sha256": "2cd3a95fd29b669d0b9392341e2ae8403926412e13a63807e74c010a7cd16f19"
+    },
+    {
+      "source": "landing/site/nl/terms-of-use.html",
+      "destination": "nl/terms-of-use.html",
+      "bytes": 26003,
+      "sha256": "cbad6f2c4ffc32ca997a3ad1f72f7906303a2eb8b591d5033f565136918f30c8"
+    },
+    {
+      "source": "landing/site/sv/terms-of-use.html",
+      "destination": "sv/terms-of-use.html",
+      "bytes": 25967,
+      "sha256": "e25dbe13ac09549175bf896572609bb0300487dcdf9944bb24cac5629f56c168"
+    },
+    {
+      "source": "landing/site/no/terms-of-use.html",
+      "destination": "no/terms-of-use.html",
+      "bytes": 25645,
+      "sha256": "542607fba91d78bb1ef606e47e87e91332abc4c92869bf3a72ed4f7b778765c4"
+    },
+    {
+      "source": "landing/site/da/terms-of-use.html",
+      "destination": "da/terms-of-use.html",
+      "bytes": 25690,
+      "sha256": "301013868bf9257144a5f3e7a9f35445cc7b12c4ad12fbaa1694009a3d068f47"
+    },
+    {
+      "source": "landing/site/cs/terms-of-use.html",
+      "destination": "cs/terms-of-use.html",
+      "bytes": 25494,
+      "sha256": "163df698aa79d9ccea57d80ce96e9a45bf1fd00b071c81c3684982c339a84896"
+    },
+    {
+      "source": "landing/site/ro/terms-of-use.html",
+      "destination": "ro/terms-of-use.html",
+      "bytes": 26420,
+      "sha256": "aa2534feabe840d98b4d42e4934c526574ca01b062c45a1fad8cffe8fce3b61a"
+    },
+    {
+      "source": "landing/site/hu/terms-of-use.html",
+      "destination": "hu/terms-of-use.html",
+      "bytes": 26759,
+      "sha256": "9ac7cc8e987f9d3385d3a879d967c14b514f863999cf1237fc1436befa9ad3ba"
+    },
+    {
+      "source": "landing/site/fa/terms-of-use.html",
+      "destination": "fa/terms-of-use.html",
+      "bytes": 30427,
+      "sha256": "bbd26d048741caf864d53c2ebacc0e26ee7b905b00e9fe1e54e2972c75638964"
+    },
+    {
+      "source": "landing/site/ms/terms-of-use.html",
+      "destination": "ms/terms-of-use.html",
+      "bytes": 26384,
+      "sha256": "cd402b9537261e43c572c435c291f8625931eb7dfb54a5ddf6818446b509a118"
+    },
+    {
       "source": "landing/site/site.js",
       "destination": "site.js",
-      "bytes": 24103,
-      "sha256": "eb6134a5524a8c04a907625374188bd7f802db6e17be6688473cc5ba44788a12"
+      "bytes": 24269,
+      "sha256": "1700d45be9050ff9bf9c3c9290483f0c1447a7e91e6176225c8e1167ccd3ae83"
     },
     {
       "source": "landing/site/sitemap.xml",
       "destination": "sitemap.xml",
-      "bytes": 3844,
-      "sha256": "e96b88af87b0b291b999524e11b24ca7634e66f41515290e1e8007e72e3c00c6"
+      "bytes": 5857,
+      "sha256": "7d2e2c3723b2a459364a1352a6a1ea3b560775decc00234a1cf658b28e1f68d8"
     },
     {
       "source": "landing/github-pages/robots.txt",
@@ -724,8 +1004,8 @@
     {
       "source": "landing/github-pages/llms.txt",
       "destination": "llms.txt",
-      "bytes": 1612,
-      "sha256": "5f022bb03a4712b94c45f3494d5b06346cc99cdd363c062e97d283fcf73d8b14"
+      "bytes": 1728,
+      "sha256": "211f7ee118673179bfe6c7a9f395387f4d14f6497296fd3a84676e0d24348747"
     },
     {
       "source": "landing/github-pages/app-update.json",
@@ -796,14 +1076,14 @@
     {
       "source": "landing/github-pages/site-icon-192.png",
       "destination": "site-icon-192.png",
-      "bytes": 54909,
-      "sha256": "ab9606f45a39474e4d53b9bf09853b5145c8b703a68059cb1e01051a6dc5beff"
+      "bytes": 82648,
+      "sha256": "dc09cceb5e4d0a8882d6dc54fbca799bf0e38d860472d8bec777672c6780299c"
     },
     {
       "source": "landing/github-pages/site-icon-48.png",
       "destination": "site-icon-48.png",
-      "bytes": 4022,
-      "sha256": "e30c138c40cc211bdfb3cb34cce990692b4744a9112f21cfa0088e420619dbf4"
+      "bytes": 6396,
+      "sha256": "e119595211f55efbeb9ac8abacfad646090818084785f03231d8ba8a9eafee16"
     },
     {
       "source": "landing/store-buttons.html",
